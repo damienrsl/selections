@@ -1,7 +1,7 @@
 {
- "maj": "2026-11-29T07:40:06",
- "n_actifs": 2064,
- "n_total": 3342,
+ "maj": "2026-11-29T08:40:05",
+ "n_actifs": 1854,
+ "n_total": 3132,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,11 +10,10 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 50,
-  "nike": 234,
-  "nike_total_site": 4453,
+  "nike": 235,
+  "nike_total_site": 4459,
   "footshop": 0,
-  "4elementos.com": 200,
-  "4elementos.com_total": 494,
+  "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -26,9 +25,9 @@
   "smi_shopify_thedoublef.com": 7,
   "smi_shopify_thejacketmaker.com": 6,
   "nuit_carhartt.com": 109,
-  "nuit_citadium.com": 358,
+  "nuit_citadium.com": 305,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 96,
+  "nuit_footlocker.fr": 93,
   "nuit_footpatrol.fr": 256,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
@@ -41,8 +40,10 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5938 → 3342 (1480 hors marques, 1116 femme/enfant)",
-  "Photos locales Citadium/Courir : 276 (manquantes 172)"
+  "4 Elementos : Expecting value: line 1 column 1 (char 0)",
+  "Filtre marques du cœur + homme/unisexe : 5683 → 3132 (1448 hors marques, 1103 femme/enfant)",
+  "Liens SMI créés en fin de passage : 26/26",
+  "Photos locales Citadium/Courir : 231 (manquantes 172)"
  ],
  "a_activer": [
   {
@@ -235,7 +236,6 @@
   }
  ],
  "revendeurs_actifs": [
-  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -260,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5938,
-  "hors_marques": 1480,
-  "femme_enfant": 1116,
-  "apres": 3342,
+  "avant": 5683,
+  "hors_marques": 1448,
+  "femme_enfant": 1103,
+  "apres": 3132,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "hors marques · POLO RALPH LAUREN · Jogging POLO RALPH LAUREN ",
-   "femme/enfant · adidas · adidas Originals London '90's City Series' - size? exclusive Womens",
-   "femme/enfant · Autry · Wmns Sweatshirt Apparel",
-   "femme/enfant · Nike · W Air Max Craze",
-   "hors marques · Exclusives · All Over Print Towel Shirt - Black",
-   "hors marques · Pyrenex · Sweat matelassé Frida Milk",
-   "hors marques · Houston · Houston Mesh Cotton (U.S. Army Air Force) Print T-Shirt Navy",
-   "hors marques · RIER · Rier Denim Trousers Anthracite",
-   "hors marques · NULL · SAN DIEGO PADRES UNDER BAR '47 FOUNDATION TEE"
+   "femme/enfant · New Balance · New Balance 204L - Femme Chaussures",
+   "femme/enfant · Another Cotton Lab · Another Scribble Zipper",
+   "femme/enfant · adidas Originals · Wmns Adistar Control 5 Sneaker",
+   "femme/enfant · Studio Nicholson · Attis Drawstring Linen Pant in Spearmint",
+   "hors marques · Bode · Woodstock Stripe Trousers Multicolor",
+   "femme/enfant · tentree · Ashby Dress",
+   "femme/enfant · Nude Project · Amber Baby Tee Pink",
+   "hors marques · ANNE THOMAS · Anne Thomas - Ballerines Pavlova - Noir",
+   "femme/enfant · KEEN · Women's Vista Energy (Carbon Toe)  |  Magnet/Rhubarb"
   ]
  }
 }
