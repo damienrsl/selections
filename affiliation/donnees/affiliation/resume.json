@@ -1,7 +1,7 @@
 {
- "maj": "2026-11-29T06:40:08",
- "n_actifs": 2067,
- "n_total": 3345,
+ "maj": "2026-11-29T07:40:06",
+ "n_actifs": 2064,
+ "n_total": 3342,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,7 +11,7 @@
  "sources": {
   "uniqlo": 50,
   "nike": 234,
-  "nike_total_site": 4457,
+  "nike_total_site": 4453,
   "footshop": 0,
   "4elementos.com": 200,
   "4elementos.com_total": 494,
@@ -26,10 +26,10 @@
   "smi_shopify_thedoublef.com": 7,
   "smi_shopify_thejacketmaker.com": 6,
   "nuit_carhartt.com": 109,
-  "nuit_citadium.com": 301,
+  "nuit_citadium.com": 358,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 114,
-  "nuit_footpatrol.fr": 257,
+  "nuit_footlocker.fr": 96,
+  "nuit_footpatrol.fr": 256,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
   "snipes.com_total": 3827,
@@ -41,8 +41,8 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5900 → 3345 (1477 hors marques, 1078 femme/enfant)",
-  "Photos locales Citadium/Courir : 232 (manquantes 172)"
+  "Filtre marques du cœur + homme/unisexe : 5938 → 3342 (1480 hors marques, 1116 femme/enfant)",
+  "Photos locales Citadium/Courir : 276 (manquantes 172)"
  ],
  "a_activer": [
   {
@@ -260,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5900,
-  "hors_marques": 1477,
-  "femme_enfant": 1078,
-  "apres": 3345,
+  "avant": 5938,
+  "hors_marques": 1480,
+  "femme_enfant": 1116,
+  "apres": 3342,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "hors marques · POLO RALPH LAUREN · Casquette POLO RALPH LAUREN ",
-   "hors marques · Another Cotton Lab · Everyday Wide Fit Track Pant",
-   "femme/enfant · adidas Originals · Wmns Samba OG Sneaker",
-   "femme/enfant · Studio Nicholson · Acuna Pleated Pant in Espresso",
-   "hors marques · MSFTSrep · Camicia Uomo/men`s Shirt",
-   "femme/enfant · tentree · Robins Shirt",
-   "femme/enfant · Nude Project · Cherina Body Black",
-   "hors marques · Warehouse & Co · Warehouse & Co - Chemise The King Of Madras JG16 - Marine",
-   "femme/enfant · KEEN · Women's San Jose 6\" Boot (Soft Toe)  |  Gingerbread/Off White"
+   "hors marques · POLO RALPH LAUREN · Jogging POLO RALPH LAUREN ",
+   "femme/enfant · adidas · adidas Originals London '90's City Series' - size? exclusive Womens",
+   "femme/enfant · Autry · Wmns Sweatshirt Apparel",
+   "femme/enfant · Nike · W Air Max Craze",
+   "hors marques · Exclusives · All Over Print Towel Shirt - Black",
+   "hors marques · Pyrenex · Sweat matelassé Frida Milk",
+   "hors marques · Houston · Houston Mesh Cotton (U.S. Army Air Force) Print T-Shirt Navy",
+   "hors marques · RIER · Rier Denim Trousers Anthracite",
+   "hors marques · NULL · SAN DIEGO PADRES UNDER BAR '47 FOUNDATION TEE"
   ]
  }
 }
