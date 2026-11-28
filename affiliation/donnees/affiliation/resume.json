@@ -1,7 +1,7 @@
 {
- "maj": "2026-11-29T05:40:06",
- "n_actifs": 1904,
- "n_total": 3182,
+ "maj": "2026-11-29T06:40:08",
+ "n_actifs": 2067,
+ "n_total": 3345,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,10 +10,11 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 50,
-  "nike": 231,
-  "nike_total_site": 4461,
+  "nike": 234,
+  "nike_total_site": 4457,
   "footshop": 0,
-  "4elementos.com": 0,
+  "4elementos.com": 200,
+  "4elementos.com_total": 494,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -27,8 +28,8 @@
   "nuit_carhartt.com": 109,
   "nuit_citadium.com": 301,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 144,
-  "nuit_footpatrol.fr": 253,
+  "nuit_footlocker.fr": 114,
+  "nuit_footpatrol.fr": 257,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
   "snipes.com_total": 3827,
@@ -40,9 +41,7 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "4 Elementos : Expecting value: line 1 column 1 (char 0)",
-  "Filtre marques du cœur + homme/unisexe : 5723 → 3182 (1440 hors marques, 1101 femme/enfant)",
-  "Liens SMI créés en fin de passage : 6/6",
+  "Filtre marques du cœur + homme/unisexe : 5900 → 3345 (1477 hors marques, 1078 femme/enfant)",
   "Photos locales Citadium/Courir : 232 (manquantes 172)"
  ],
  "a_activer": [
@@ -236,6 +235,7 @@
   }
  ],
  "revendeurs_actifs": [
+  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -260,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5723,
-  "hors_marques": 1440,
-  "femme_enfant": 1101,
-  "apres": 3182,
+  "avant": 5900,
+  "hors_marques": 1477,
+  "femme_enfant": 1078,
+  "apres": 3345,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Converse · Converse Ctas Ox - Femme Chaussures",
-   "hors marques · 125mm x SNIPES · City Trackjacket 125mm x SNIPES",
-   "hors marques · Daily Paper · Twill Shorts Apparel",
-   "femme/enfant · adidas · Women's Superstar Lo Pro",
-   "hors marques · Magliano · Men's Piccolo Paradiso Longsleeve T-Shirt Rose",
-   "hors marques · Rave · 4028 Mule Padmores x Rave Acid Lime",
-   "femme/enfant · Nude Project · Vegas Long-Sleeve Tee",
-   "hors marques · 2100 GAZEX · Merci x Caramel - Housse De Couette En Gaze De Coton - Rose De Bagatelle",
-   "hors marques · KEEN · Men's Koven Waterproof Hiking Boot  |  Bison/Mars Red"
+   "hors marques · POLO RALPH LAUREN · Casquette POLO RALPH LAUREN ",
+   "hors marques · Another Cotton Lab · Everyday Wide Fit Track Pant",
+   "femme/enfant · adidas Originals · Wmns Samba OG Sneaker",
+   "femme/enfant · Studio Nicholson · Acuna Pleated Pant in Espresso",
+   "hors marques · MSFTSrep · Camicia Uomo/men`s Shirt",
+   "femme/enfant · tentree · Robins Shirt",
+   "femme/enfant · Nude Project · Cherina Body Black",
+   "hors marques · Warehouse & Co · Warehouse & Co - Chemise The King Of Madras JG16 - Marine",
+   "femme/enfant · KEEN · Women's San Jose 6\" Boot (Soft Toe)  |  Gingerbread/Off White"
   ]
  }
 }
