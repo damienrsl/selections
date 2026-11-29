@@ -1,7 +1,7 @@
 {
- "maj": "2026-11-29T23:40:05",
- "n_actifs": 1979,
- "n_total": 3256,
+ "maj": "2026-11-30T00:40:05",
+ "n_actifs": 1812,
+ "n_total": 3089,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -13,8 +13,7 @@
   "nike": 244,
   "nike_total_site": 4433,
   "footshop": 0,
-  "4elementos.com": 200,
-  "4elementos.com_total": 493,
+  "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -32,16 +31,17 @@
   "nuit_footpatrol.fr": 255,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
-  "snipes.com_total": 3795,
+  "snipes.com_total": 3785,
   "solebox.com": 400,
-  "solebox.com_total": 2689,
+  "solebox.com_total": 2668,
   "scrap_revendeurs": 10,
   "tout_scrap": 2500,
   "tout_boutiques": 76
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5816 → 3256 (1473 hors marques, 1087 femme/enfant)",
+  "4 Elementos : Expecting value: line 1 column 1 (char 0)",
+  "Filtre marques du cœur + homme/unisexe : 5616 → 3089 (1444 hors marques, 1083 femme/enfant)",
   "Photos locales Citadium/Courir : 196 (manquantes 171)"
  ],
  "a_activer": [
@@ -235,7 +235,6 @@
   }
  ],
  "revendeurs_actifs": [
-  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -260,21 +259,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5816,
-  "hors_marques": 1473,
-  "femme_enfant": 1087,
-  "apres": 3256,
+  "avant": 5616,
+  "hors_marques": 1444,
+  "femme_enfant": 1083,
+  "apres": 3089,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · LEVI'S · Doudoune LEVI'S ",
-   "femme/enfant · UGG · UGG Lowmel Women's",
-   "femme/enfant · adidas Originals · Wmns Samba OG Sneaker",
-   "femme/enfant · Studio Nicholson · Vega Shirt in Black",
-   "hors marques · MSFTSrep · Camicia Uomo/men`s Shirt",
-   "femme/enfant · tentree · Overlook Dress",
-   "femme/enfant · Nude Project · Husky Long-Sleeve Tee Ivory",
-   "hors marques · SKALL STUDIO · Skall Studio - Blouse Louise - Rayures bleu clair/blanc",
-   "femme/enfant · KEEN · Women's Vista Energy (Carbon Toe)  |  Magnet/Rhubarb"
+   "femme/enfant · Birkenstock · Birkenstock Gizeh - Femme Tongues et Sandales",
+   "femme/enfant · adidas Originals · Mega Ghostride",
+   "hors marques · Ugg · Heritage Utility Axoid Crackle Sneaker",
+   "hors marques · Slam Jam · Diagonal Yuma Anorak Brown",
+   "hors marques · CLOT x PRONOUNCE · Hand Scratched Whisker Washed Denim Pants (Blue)",
+   "hors marques · Awake NY · Argyle Knit Cardigan Brown",
+   "femme/enfant · Nude Project · Vegas Long-Sleeve Tee",
+   "hors marques · ANNE THOMAS · Anne Thomas - Ballerines Pavlova - Noir",
+   "hors marques · KEEN · Men's PNW Hoodie  |  Olivine"
   ]
  }
 }
