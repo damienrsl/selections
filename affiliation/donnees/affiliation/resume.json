@@ -1,7 +1,7 @@
 {
- "maj": "2026-11-29T20:40:06",
- "n_actifs": 1984,
- "n_total": 3261,
+ "maj": "2026-11-29T21:40:05",
+ "n_actifs": 1979,
+ "n_total": 3256,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,8 +10,8 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 44,
-  "nike": 250,
-  "nike_total_site": 4442,
+  "nike": 243,
+  "nike_total_site": 4438,
   "footshop": 0,
   "4elementos.com": 200,
   "4elementos.com_total": 494,
@@ -28,7 +28,7 @@
   "nuit_carhartt.com": 109,
   "nuit_citadium.com": 253,
   "nuit_courir.com": 199,
-  "nuit_footlocker.fr": 96,
+  "nuit_footlocker.fr": 77,
   "nuit_footpatrol.fr": 255,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
@@ -41,8 +41,7 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5841 → 3261 (1473 hors marques, 1107 femme/enfant)",
-  "Liens SMI créés en fin de passage : 1/1",
+  "Filtre marques du cœur + homme/unisexe : 5815 → 3256 (1473 hors marques, 1086 femme/enfant)",
   "Photos locales Citadium/Courir : 196 (manquantes 171)"
  ],
  "a_activer": [
@@ -261,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5841,
+  "avant": 5815,
   "hors_marques": 1473,
-  "femme_enfant": 1107,
-  "apres": 3261,
+  "femme_enfant": 1086,
+  "apres": 3256,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "hors marques · Dragon Ball Z · Dragon Ball Z Tee Shirt Goku Super Saiyan",
-   "femme/enfant · adidas · adidas Originals x Care Bears Handball Spezial Women's",
-   "hors marques · Marni · Shirt Apparel",
-   "hors marques · Han Kjobenhavn · Sweat Shorts",
-   "femme/enfant · New Era Cap · New York Yankees Womens MLB Black Chino Trousers",
-   "femme/enfant · Deus Ex Machina · Allusions Pant - Black Rinse Wash",
+   "femme/enfant · LEVI'S · Doudoune LEVI'S ",
+   "femme/enfant · adidas · adidas Originals Handball Spezial Women's",
+   "femme/enfant · Birkenstock · Wmns Highwood Moc Lace Low LEVE (narrow) Sneaker Female Pink",
+   "femme/enfant · OFFLINE · Acuna Cotton Pant in Ice",
+   "femme/enfant · Nike · Nike WMNS Total 90",
+   "hors marques · Deus Womens · Memorial Day Run Jacket - Poinsettia Red",
    "femme/enfant · lemontsaintmichel.fr · ALBAN – SAC EN RIPSTOP",
-   "hors marques · Warehouse & Co · Warehouse & Co - T shirt Long Sleeve 5914 - Sumikuro",
-   "hors marques · KEEN · Men's PNW Hoodie  |  Black"
+   "hors marques · BENSIMON · Bensimon - Baskets Romy B79 - Marine",
+   "hors marques · NULL · ATLANTA BRAVES CAP SHADOW '47 FOUNDATION TEE"
   ]
  }
 }
