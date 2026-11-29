@@ -1,7 +1,7 @@
 {
- "maj": "2026-11-29T09:40:04",
- "n_actifs": 2043,
- "n_total": 3321,
+ "maj": "2026-11-29T10:40:05",
+ "n_actifs": 2059,
+ "n_total": 3337,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,8 +10,8 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 50,
-  "nike": 235,
-  "nike_total_site": 4455,
+  "nike": 234,
+  "nike_total_site": 4459,
   "footshop": 0,
   "4elementos.com": 200,
   "4elementos.com_total": 494,
@@ -26,7 +26,7 @@
   "smi_shopify_thedoublef.com": 7,
   "smi_shopify_thejacketmaker.com": 6,
   "nuit_carhartt.com": 109,
-  "nuit_citadium.com": 310,
+  "nuit_citadium.com": 352,
   "nuit_courir.com": 200,
   "nuit_footlocker.fr": 96,
   "nuit_footpatrol.fr": 256,
@@ -41,9 +41,8 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5891 → 3321 (1474 hors marques, 1096 femme/enfant)",
-  "Liens SMI créés en fin de passage : 2/2",
-  "Photos locales Citadium/Courir : 253 (manquantes 172)"
+  "Filtre marques du cœur + homme/unisexe : 5932 → 3337 (1479 hors marques, 1116 femme/enfant)",
+  "Photos locales Citadium/Courir : 271 (manquantes 172)"
  ],
  "a_activer": [
   {
@@ -261,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5891,
-  "hors_marques": 1474,
-  "femme_enfant": 1096,
-  "apres": 3321,
+  "avant": 5932,
+  "hors_marques": 1479,
+  "femme_enfant": 1116,
+  "apres": 3337,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "hors marques · Ugg · Ugg Heritage Lace Up Slipper",
-   "femme/enfant · adidas · adidas Originals Samba Jane Women's",
-   "femme/enfant · Autry · Wmns Reelwind Low Sneaker",
-   "femme/enfant · Nike · Nike WMNS Total 90 (Black/Coconut Milk-Gum Dark Brown)",
-   "hors marques · 032c · 032c ''PLEASE, STEAM'' OVERSIZED SHIRT",
-   "hors marques · Deus Womens · Project Mayhem Moto Tank - Thunder",
-   "femme/enfant · NUDE PROJECT · Typa Day Shorts Ash",
-   "hors marques · Christian Wijnants · Christian Wijnants - Chemise Tiola - Marron",
-   "hors marques · KEEN · Men's Hike More Hoodie  |  Blue Spruce"
+   "femme/enfant · LEVI'S · Jean LEVI'S 501® '90s",
+   "femme/enfant · adidas · adidas Originals Glasgow '90's City Series'- size? exclusive Womens",
+   "femme/enfant · Dr. Martens · Wmns Temara Loafer Sneaker",
+   "femme/enfant · adidas · W Equipment Bodysuits",
+   "hors marques · 247 · 247 Tote Bag - Black",
+   "hors marques · Pyrenex · Sweat matelassé Frida Crepuscule",
+   "hors marques · Houston · Houston Mesh Cotton (U.S. Army Air Force) Print T-Shirt Off White",
+   "hors marques · RIER · Rier Losange Mini Plombe",
+   "hors marques · NULL · ATLANTA BRAVES CAP SHADOW '47 FOUNDATION TEE"
   ]
  }
 }
