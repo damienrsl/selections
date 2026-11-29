@@ -1,7 +1,7 @@
 {
- "maj": "2026-11-29T13:40:05",
- "n_actifs": 1914,
- "n_total": 3192,
+ "maj": "2026-11-29T14:40:05",
+ "n_actifs": 1911,
+ "n_total": 3189,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,7 +11,7 @@
  "sources": {
   "uniqlo": 50,
   "nike": 234,
-  "nike_total_site": 4458,
+  "nike_total_site": 4459,
   "footshop": 0,
   "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
@@ -25,10 +25,10 @@
   "smi_shopify_thedoublef.com": 7,
   "smi_shopify_thejacketmaker.com": 6,
   "nuit_carhartt.com": 109,
-  "nuit_citadium.com": 307,
+  "nuit_citadium.com": 361,
   "nuit_courir.com": 200,
   "nuit_footlocker.fr": 144,
-  "nuit_footpatrol.fr": 256,
+  "nuit_footpatrol.fr": 257,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
   "snipes.com_total": 3795,
@@ -41,8 +41,8 @@
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
   "4 Elementos : Expecting value: line 1 column 1 (char 0)",
-  "Filtre marques du cœur + homme/unisexe : 5735 → 3192 (1444 hors marques, 1099 femme/enfant)",
-  "Photos locales Citadium/Courir : 240 (manquantes 172)"
+  "Filtre marques du cœur + homme/unisexe : 5790 → 3189 (1448 hors marques, 1153 femme/enfant)",
+  "Photos locales Citadium/Courir : 286 (manquantes 172)"
  ],
  "a_activer": [
   {
@@ -259,21 +259,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5735,
-  "hors_marques": 1444,
-  "femme_enfant": 1099,
-  "apres": 3192,
+  "avant": 5790,
+  "hors_marques": 1448,
+  "femme_enfant": 1153,
+  "apres": 3189,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Asics · Asics GEL-CUMULUS 16 - Femme Chaussures",
-   "femme/enfant · Karl Kani · Signature Baggy Denim Pants",
-   "hors marques · Crocs · Trailbreak 2 Tech Boot",
-   "femme/enfant · Studio Nicholson · Capel Twill Drawstring Pant in Black",
-   "hors marques · Sequel · Open Collar Shirt White",
-   "hors marques · tentree · Gibsons Tote Pack",
-   "femme/enfant · Nude Project · Amber Baby Tee White",
-   "hors marques · ANNE THOMAS · Anne Thomas - Ballerines Pavlova - Noir",
-   "hors marques · KEEN · Men's Hike More Hoodie  |  Blue Spruce"
+   "femme/enfant · adidas · adidas Taekwondo Mei Ballet - Femme Chaussures",
+   "femme/enfant · ASICS · ASICS GEL-CUMULUS 16 Women's",
+   "femme/enfant · Converse · Wmns Chuck Taylor All Star Canvas LTD Sneaker",
+   "hors marques · Han Kjobenhavn · Track Top",
+   "hors marques · Exclusives · All Over Print Towel Shirt - Black",
+   "hors marques · Pyrenex · Sweat matelassé Frida Crepuscule",
+   "femme/enfant · Nisolo · Lidia Whipstitch Loafer Pearl",
+   "hors marques · BENSIMON · Bensimon - Baskets Stella B79 - Blanc",
+   "femme/enfant · KEEN · Women's Sparta 2 ESD (Aluminum Toe)  |  Drizzle/Papaya"
   ]
  }
 }
