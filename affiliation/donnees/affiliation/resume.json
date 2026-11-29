@@ -1,7 +1,7 @@
 {
- "maj": "2026-11-30T01:40:05",
- "n_actifs": 1964,
- "n_total": 3241,
+ "maj": "2026-11-30T02:40:05",
+ "n_actifs": 1987,
+ "n_total": 3264,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,7 +11,7 @@
  "sources": {
   "uniqlo": 44,
   "nike": 244,
-  "nike_total_site": 4427,
+  "nike_total_site": 4425,
   "footshop": 0,
   "4elementos.com": 200,
   "4elementos.com_total": 493,
@@ -26,9 +26,9 @@
   "smi_shopify_thedoublef.com": 7,
   "smi_shopify_thejacketmaker.com": 6,
   "nuit_carhartt.com": 109,
-  "nuit_citadium.com": 246,
+  "nuit_citadium.com": 250,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 96,
+  "nuit_footlocker.fr": 111,
   "nuit_footpatrol.fr": 251,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
@@ -41,9 +41,8 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5825 → 3241 (1479 hors marques, 1105 femme/enfant)",
-  "Liens SMI créés en fin de passage : 5/5",
-  "Photos locales Citadium/Courir : 189 (manquantes 171)"
+  "Filtre marques du cœur + homme/unisexe : 5844 → 3264 (1472 hors marques, 1108 femme/enfant)",
+  "Photos locales Citadium/Courir : 207 (manquantes 171)"
  ],
  "a_activer": [
   {
@@ -261,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5825,
-  "hors_marques": 1479,
-  "femme_enfant": 1105,
-  "apres": 3241,
+  "avant": 5844,
+  "hors_marques": 1472,
+  "femme_enfant": 1108,
+  "apres": 3264,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "hors marques · Ugg · Ugg Tazz ll Cheetah",
-   "femme/enfant · adidas · adidas Originals x Care Bears Handball Spezial Women's",
-   "hors marques · _J.L-A.L_ · Tracer Derby Sneaker",
-   "hors marques · Han Kjobenhavn · Cropped Sweatpants",
-   "hors marques · Justoverthetop · Doudoune à capuche Grand Froid Bleu délavé Dakhla",
-   "hors marques · Deus Ex Machina · La Magie Short - Dirty Denim",
-   "hors marques · ARMEDANGELS · LARISAANA",
-   "hors marques · BENSIMON · Bensimon - Baskets Romy B79 - Kaki",
-   "femme/enfant · KEEN · Women's San Jose 6\" Waterproof Boot (Aluminum Toe)  |  Almond/Gum"
+   "hors marques · Puma · Puma Suede",
+   "femme/enfant · Nike · Nike Air Force 1 Low Women's",
+   "hors marques · Marni · Trousers Apparel",
+   "hors marques · Han Kjobenhavn · Sweat Shorts",
+   "femme/enfant · New Era Cap · New York Yankees Womens MLB Black Chino Trousers",
+   "femme/enfant · Deus Ex Machina · Allusions Pant - Black Rinse Wash",
+   "femme/enfant · lemontsaintmichel.fr · ALBAN – SAC EN RIPSTOP",
+   "hors marques · Warehouse & Co · Warehouse & Co - T shirt Long Sleeve 5914 - Sumikuro",
+   "hors marques · KEEN · Men's PNW Hoodie  |  Black"
   ]
  }
 }
