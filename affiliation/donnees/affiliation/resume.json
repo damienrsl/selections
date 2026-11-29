@@ -1,7 +1,7 @@
 {
- "maj": "2026-11-29T17:40:05",
- "n_actifs": 2073,
- "n_total": 3351,
+ "maj": "2026-11-29T18:40:05",
+ "n_actifs": 2072,
+ "n_total": 3350,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,7 +11,7 @@
  "sources": {
   "uniqlo": 44,
   "nike": 247,
-  "nike_total_site": 4448,
+  "nike_total_site": 4446,
   "footshop": 0,
   "4elementos.com": 200,
   "4elementos.com_total": 494,
@@ -34,14 +34,14 @@
   "snipes.com": 400,
   "snipes.com_total": 3795,
   "solebox.com": 400,
-  "solebox.com_total": 2702,
+  "solebox.com_total": 2689,
   "scrap_revendeurs": 10,
   "tout_scrap": 2500,
   "tout_boutiques": 76
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5949 → 3351 (1477 hors marques, 1121 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5949 → 3350 (1480 hors marques, 1119 femme/enfant)",
   "Photos locales Citadium/Courir : 286 (manquantes 172)"
  ],
  "a_activer": [
@@ -261,20 +261,20 @@
  ],
  "filtres": {
   "avant": 5949,
-  "hors_marques": 1477,
-  "femme_enfant": 1121,
-  "apres": 3351,
+  "hors_marques": 1480,
+  "femme_enfant": 1119,
+  "apres": 3350,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
    "femme/enfant · ADIDAS · Baskets ADIDAS GAZELLE ADV",
-   "femme/enfant · Keen · Keen Jasper Women's",
+   "femme/enfant · ASICS · ASICS GEL-CUMULUS 16 Women's",
    "femme/enfant · Converse · Wmns Chuck Taylor All Star Canvas LTD Sneaker",
-   "femme/enfant · adidas · W Equipment Shorts",
-   "hors marques · SC25 · Front Pocket Cargo Short - Tobacco",
-   "hors marques · Pyrenex · Doudoune d'intérieur Alva Milk",
-   "femme/enfant · Brixton · Odessa Cowboy Hat - Italian Clay",
-   "hors marques · RIER · Rier Polar Jersey Roundneck Plombe",
-   "hors marques · NULL · PHILADELPHIA PHILLIES HEATER '47 FOUNDATION TEE"
+   "hors marques · Han Kjobenhavn · Artwork Tee",
+   "hors marques · SS25 Other · Realtree® Camo Cargo Pant - Camo",
+   "femme/enfant · Organic Basics · Soft Knit Rib Mini Skirt",
+   "femme/enfant · Brixton · Odessa Cowboy Hat - Natural",
+   "hors marques · RIER · Rier Fleece Hoodie Orange",
+   "hors marques · NULL · NEW YORK YANKEES UNDER BAR '47 FOUNDATION TEE"
   ]
  }
 }
