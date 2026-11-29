@@ -1,7 +1,7 @@
 {
- "maj": "2026-11-29T14:40:05",
- "n_actifs": 1911,
- "n_total": 3189,
+ "maj": "2026-11-29T15:40:05",
+ "n_actifs": 2018,
+ "n_total": 3296,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -9,11 +9,12 @@
  },
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
-  "uniqlo": 50,
+  "uniqlo": 44,
   "nike": 234,
-  "nike_total_site": 4459,
+  "nike_total_site": 4454,
   "footshop": 0,
-  "4elementos.com": 0,
+  "4elementos.com": 200,
+  "4elementos.com_total": 494,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -25,7 +26,7 @@
   "smi_shopify_thedoublef.com": 7,
   "smi_shopify_thejacketmaker.com": 6,
   "nuit_carhartt.com": 109,
-  "nuit_citadium.com": 361,
+  "nuit_citadium.com": 305,
   "nuit_courir.com": 200,
   "nuit_footlocker.fr": 144,
   "nuit_footpatrol.fr": 257,
@@ -40,9 +41,8 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "4 Elementos : Expecting value: line 1 column 1 (char 0)",
-  "Filtre marques du cœur + homme/unisexe : 5790 → 3189 (1448 hors marques, 1153 femme/enfant)",
-  "Photos locales Citadium/Courir : 286 (manquantes 172)"
+  "Filtre marques du cœur + homme/unisexe : 5928 → 3296 (1479 hors marques, 1153 femme/enfant)",
+  "Photos locales Citadium/Courir : 236 (manquantes 172)"
  ],
  "a_activer": [
   {
@@ -235,6 +235,7 @@
   }
  ],
  "revendeurs_actifs": [
+  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -259,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5790,
-  "hors_marques": 1448,
+  "avant": 5928,
+  "hors_marques": 1479,
   "femme_enfant": 1153,
-  "apres": 3189,
+  "apres": 3296,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · adidas · adidas Taekwondo Mei Ballet - Femme Chaussures",
-   "femme/enfant · ASICS · ASICS GEL-CUMULUS 16 Women's",
-   "femme/enfant · Converse · Wmns Chuck Taylor All Star Canvas LTD Sneaker",
-   "hors marques · Han Kjobenhavn · Track Top",
-   "hors marques · Exclusives · All Over Print Towel Shirt - Black",
-   "hors marques · Pyrenex · Sweat matelassé Frida Crepuscule",
-   "femme/enfant · Nisolo · Lidia Whipstitch Loafer Pearl",
-   "hors marques · BENSIMON · Bensimon - Baskets Stella B79 - Blanc",
-   "femme/enfant · KEEN · Women's Sparta 2 ESD (Aluminum Toe)  |  Drizzle/Papaya"
+   "hors marques · Ugg · Ugg Tazz ll",
+   "femme/enfant · Nike · Nike Air Rift Women's",
+   "femme/enfant · adidas Originals · x Wales Bonner Wmns Low Profile Sequin Sneaker",
+   "femme/enfant · Reebok · Women's High-Rise Leggings",
+   "femme/enfant · Girls Of Dust · Girls Of Dust Johnny Top - Aztek Brown",
+   "femme/enfant · Organic Basics · Active Leggings",
+   "femme/enfant · Brixton · Sherpa Surplus Bomber Jacket - Olive Surplus",
+   "hors marques · RIER · Rier Polar Jogging Shirt Camoscio",
+   "hors marques · NULL · SAN DIEGO PADRES UNDER BAR '47 FOUNDATION TEE"
   ]
  }
 }
