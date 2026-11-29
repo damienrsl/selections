@@ -1,7 +1,7 @@
 {
- "maj": "2026-11-30T07:48:04",
- "n_actifs": 1859,
- "n_total": 3136,
+ "maj": "2026-11-30T08:40:05",
+ "n_actifs": 1979,
+ "n_total": 3256,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,7 +10,8 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 44,
-  "nike": 0,
+  "nike": 242,
+  "nike_total_site": 4413,
   "footshop": 0,
   "4elementos.com": 200,
   "4elementos.com_total": 493,
@@ -39,8 +40,8 @@
   "tout_boutiques": 76
  },
  "notes": [
-  "Nike : Command '['/Users/damienroussel/.local/share/damienprime/cerveau/ssh', 'python3 ~/tokn/outils/nike-wall.py 8']' timed out after 300 seconds",
-  "Filtre marques du cœur + homme/unisexe : 5601 → 3136 (1489 hors marques, 976 femme/enfant)",
+  "Nike : HTTP Error 400: Bad Request",
+  "Filtre marques du cœur + homme/unisexe : 5843 → 3256 (1489 hors marques, 1098 femme/enfant)",
   "Photos locales Citadium/Courir : 207 (manquantes 171)"
  ],
  "a_activer": [
@@ -245,6 +246,7 @@
   "Michele Franzese Moda",
   "Mous",
   "New Era Cap FR",
+  "Nike",
   "Padel Market",
   "Reebok",
   "Reebok FR",
@@ -258,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5601,
+  "avant": 5843,
   "hors_marques": 1489,
-  "femme_enfant": 976,
-  "apres": 3136,
+  "femme_enfant": 1098,
+  "apres": 3256,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Nike · Nike Moon Shoe Women's",
-   "hors marques · Karl Kani · Jeans Distressed Denim Jorts",
-   "hors marques · Sunflower · Adam Shirt Apparel",
-   "hors marques · Soulland · Veer Pants",
-   "hors marques · CLOT · Puzzle Cardigan (Black)",
-   "hors marques · The Attico · The Attico Rem Mule 105mm - Black",
-   "hors marques · Wax London · Didcot - Blue Double-Weave Seersucker Short-Sleeve Shirt",
-   "hors marques · Trunk · Trunk Dufour Suede Chukka Boot: Beige",
-   "femme/enfant · KEEN · Women's UNEEK 360 Sneaker  |  Vapor/Star White"
+   "femme/enfant · New Era · New Era 9twenty Women Script Dodgers Corduroy",
+   "hors marques · Rockport · Rockport Umbwe Hiker Boot",
+   "femme/enfant · Autry · Wmns Medalist Low Sneaker",
+   "hors marques · Han Kjobenhavn · Track Top",
+   "hors marques · FW25 · Smart Bomber - Nero",
+   "hors marques · Deus Ex Machina · Hiro Padded Vest - Black",
+   "femme/enfant · Nisolo · Lidia Whipstitch Loafer Pearl",
+   "hors marques · RIER · Rier Losange Mini Plombe",
+   "hors marques · NULL · SAN DIEGO PADRES UNDER BAR '47 FOUNDATION TEE"
   ]
  }
 }
