@@ -1,7 +1,7 @@
 {
- "maj": "2026-11-29T15:40:05",
- "n_actifs": 2018,
- "n_total": 3296,
+ "maj": "2026-11-29T16:40:04",
+ "n_actifs": 2073,
+ "n_total": 3351,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,7 +11,7 @@
  "sources": {
   "uniqlo": 44,
   "nike": 234,
-  "nike_total_site": 4454,
+  "nike_total_site": 4448,
   "footshop": 0,
   "4elementos.com": 200,
   "4elementos.com_total": 494,
@@ -26,7 +26,7 @@
   "smi_shopify_thedoublef.com": 7,
   "smi_shopify_thejacketmaker.com": 6,
   "nuit_carhartt.com": 109,
-  "nuit_citadium.com": 305,
+  "nuit_citadium.com": 307,
   "nuit_courir.com": 200,
   "nuit_footlocker.fr": 144,
   "nuit_footpatrol.fr": 257,
@@ -41,8 +41,8 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5928 → 3296 (1479 hors marques, 1153 femme/enfant)",
-  "Photos locales Citadium/Courir : 236 (manquantes 172)"
+  "Filtre marques du cœur + homme/unisexe : 5930 → 3351 (1477 hors marques, 1102 femme/enfant)",
+  "Photos locales Citadium/Courir : 240 (manquantes 172)"
  ],
  "a_activer": [
   {
@@ -260,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5928,
-  "hors_marques": 1479,
-  "femme_enfant": 1153,
-  "apres": 3296,
+  "avant": 5930,
+  "hors_marques": 1477,
+  "femme_enfant": 1102,
+  "apres": 3351,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "hors marques · Ugg · Ugg Tazz ll",
-   "femme/enfant · Nike · Nike Air Rift Women's",
-   "femme/enfant · adidas Originals · x Wales Bonner Wmns Low Profile Sequin Sneaker",
-   "femme/enfant · Reebok · Women's High-Rise Leggings",
-   "femme/enfant · Girls Of Dust · Girls Of Dust Johnny Top - Aztek Brown",
-   "femme/enfant · Organic Basics · Active Leggings",
-   "femme/enfant · Brixton · Sherpa Surplus Bomber Jacket - Olive Surplus",
-   "hors marques · RIER · Rier Polar Jogging Shirt Camoscio",
-   "hors marques · NULL · SAN DIEGO PADRES UNDER BAR '47 FOUNDATION TEE"
+   "hors marques · Dragon Ball Z · Dragon Ball Z Tee Shirt Goku Super Saiyan",
+   "femme/enfant · adidas · adidas Originals Japan Women's",
+   "femme/enfant · Crocs · Wmns Terre Tech Low Shoe",
+   "femme/enfant · adidas · Cut Out Bra Medium Support",
+   "hors marques · Justoverthetop · Doudoune à capuche Grand Froid Bleu délavé Dakhla",
+   "hors marques · Deus Ex Machina · Stringer Walk Pant - Anthracite",
+   "femme/enfant · Nisolo · Lidia Whipstitch Loafer Lilac",
+   "hors marques · RIER · Rier Losange Mini Plombe",
+   "hors marques · NULL · PHILADELPHIA PHILLIES UNDER BAR '47 FOUNDATION TEE"
   ]
  }
 }
