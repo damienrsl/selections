@@ -1,7 +1,7 @@
 {
- "maj": "2026-11-29T10:40:05",
- "n_actifs": 2059,
- "n_total": 3337,
+ "maj": "2026-11-29T11:40:04",
+ "n_actifs": 2077,
+ "n_total": 3355,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,7 +11,7 @@
  "sources": {
   "uniqlo": 50,
   "nike": 234,
-  "nike_total_site": 4459,
+  "nike_total_site": 4458,
   "footshop": 0,
   "4elementos.com": 200,
   "4elementos.com_total": 494,
@@ -26,13 +26,13 @@
   "smi_shopify_thedoublef.com": 7,
   "smi_shopify_thejacketmaker.com": 6,
   "nuit_carhartt.com": 109,
-  "nuit_citadium.com": 352,
+  "nuit_citadium.com": 361,
   "nuit_courir.com": 200,
   "nuit_footlocker.fr": 96,
   "nuit_footpatrol.fr": 256,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
-  "snipes.com_total": 3827,
+  "snipes.com_total": 3795,
   "solebox.com": 400,
   "solebox.com_total": 2702,
   "scrap_revendeurs": 10,
@@ -41,8 +41,9 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5932 → 3337 (1479 hors marques, 1116 femme/enfant)",
-  "Photos locales Citadium/Courir : 271 (manquantes 172)"
+  "Filtre marques du cœur + homme/unisexe : 5941 → 3355 (1477 hors marques, 1109 femme/enfant)",
+  "Liens SMI créés en fin de passage : 13/13",
+  "Photos locales Citadium/Courir : 286 (manquantes 172)"
  ],
  "a_activer": [
   {
@@ -260,20 +261,20 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5932,
-  "hors_marques": 1479,
-  "femme_enfant": 1116,
-  "apres": 3337,
+  "avant": 5941,
+  "hors_marques": 1477,
+  "femme_enfant": 1109,
+  "apres": 3355,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · LEVI'S · Jean LEVI'S 501® '90s",
-   "femme/enfant · adidas · adidas Originals Glasgow '90's City Series'- size? exclusive Womens",
-   "femme/enfant · Dr. Martens · Wmns Temara Loafer Sneaker",
-   "femme/enfant · adidas · W Equipment Bodysuits",
-   "hors marques · 247 · 247 Tote Bag - Black",
-   "hors marques · Pyrenex · Sweat matelassé Frida Crepuscule",
-   "hors marques · Houston · Houston Mesh Cotton (U.S. Army Air Force) Print T-Shirt Off White",
-   "hors marques · RIER · Rier Losange Mini Plombe",
+   "femme/enfant · CARHARTT WIP · Veste CARHARTT WIP W' OG Detroit Jacket",
+   "hors marques · Fred Perry · Fred Perry Branded Slides",
+   "femme/enfant · adidas Originals · x Sporty & Rich Wmns Windbreaker Apparel",
+   "femme/enfant · adidas · W Equipment Shorts",
+   "hors marques · 247 · 247 Arc-1 Runner - Flat White Purple Fade",
+   "hors marques · Deus Ex Machina USA · Tommy Surf Shirt - Black",
+   "femme/enfant · Nisolo · Lidia Whipstitch Loafer Lilac",
+   "hors marques · 2100 GAZEX · Plaid en gaze de coton - Brun Haussmann",
    "hors marques · NULL · ATLANTA BRAVES CAP SHADOW '47 FOUNDATION TEE"
   ]
  }
