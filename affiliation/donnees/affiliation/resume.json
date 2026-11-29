@@ -1,7 +1,7 @@
 {
- "maj": "2026-11-29T18:40:05",
- "n_actifs": 2072,
- "n_total": 3350,
+ "maj": "2026-11-29T19:40:04",
+ "n_actifs": 2025,
+ "n_total": 3303,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,7 +11,7 @@
  "sources": {
   "uniqlo": 44,
   "nike": 247,
-  "nike_total_site": 4446,
+  "nike_total_site": 4442,
   "footshop": 0,
   "4elementos.com": 200,
   "4elementos.com_total": 494,
@@ -26,10 +26,10 @@
   "smi_shopify_thedoublef.com": 7,
   "smi_shopify_thejacketmaker.com": 6,
   "nuit_carhartt.com": 109,
-  "nuit_citadium.com": 361,
+  "nuit_citadium.com": 311,
   "nuit_courir.com": 200,
   "nuit_footlocker.fr": 96,
-  "nuit_footpatrol.fr": 257,
+  "nuit_footpatrol.fr": 256,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
   "snipes.com_total": 3795,
@@ -41,8 +41,8 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5949 → 3350 (1480 hors marques, 1119 femme/enfant)",
-  "Photos locales Citadium/Courir : 286 (manquantes 172)"
+  "Filtre marques du cœur + homme/unisexe : 5898 → 3303 (1478 hors marques, 1117 femme/enfant)",
+  "Photos locales Citadium/Courir : 239 (manquantes 172)"
  ],
  "a_activer": [
   {
@@ -260,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5949,
-  "hors_marques": 1480,
-  "femme_enfant": 1119,
-  "apres": 3350,
+  "avant": 5898,
+  "hors_marques": 1478,
+  "femme_enfant": 1117,
+  "apres": 3303,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · ADIDAS · Baskets ADIDAS GAZELLE ADV",
-   "femme/enfant · ASICS · ASICS GEL-CUMULUS 16 Women's",
-   "femme/enfant · Converse · Wmns Chuck Taylor All Star Canvas LTD Sneaker",
-   "hors marques · Han Kjobenhavn · Artwork Tee",
-   "hors marques · SS25 Other · Realtree® Camo Cargo Pant - Camo",
-   "femme/enfant · Organic Basics · Soft Knit Rib Mini Skirt",
-   "femme/enfant · Brixton · Odessa Cowboy Hat - Natural",
-   "hors marques · RIER · Rier Fleece Hoodie Orange",
-   "hors marques · NULL · NEW YORK YANKEES UNDER BAR '47 FOUNDATION TEE"
+   "femme/enfant · LEVI'S · Veste LEVI'S ",
+   "femme/enfant · adidas · adidas Originals London '90's City Series' - size? exclusive Womens",
+   "femme/enfant · Converse · Wmns Run Star Trainer Ruffle Sneaker",
+   "femme/enfant · adidas · W Equipment Bodysuits",
+   "hors marques · 247 · 247 Tote Bag - Black",
+   "hors marques · Pyrenex · Sweat matelassé Frida Crepuscule",
+   "hors marques · Houston · Houston Mesh Cotton (U.S. Army Air Force) Print T-Shirt Off White",
+   "hors marques · RIER · Rier Losange Mini Plombe",
+   "hors marques · NULL · ATLANTA BRAVES CAP SHADOW '47 FOUNDATION TEE"
   ]
  }
 }
