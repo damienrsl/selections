@@ -1,7 +1,7 @@
 {
- "maj": "2026-11-30T03:40:06",
- "n_actifs": 1982,
- "n_total": 3259,
+ "maj": "2026-11-30T04:46:39",
+ "n_actifs": 1819,
+ "n_total": 3096,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,10 +11,9 @@
  "sources": {
   "uniqlo": 44,
   "nike": 243,
-  "nike_total_site": 4424,
+  "nike_total_site": 4420,
   "footshop": 0,
-  "4elementos.com": 200,
-  "4elementos.com_total": 493,
+  "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -41,7 +40,9 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5844 → 3259 (1478 hors marques, 1107 femme/enfant)",
+  "Footshop/Diggeur : [Errno 54] Connection reset by peer",
+  "4 Elementos : Command '['/Users/damienroussel/.local/share/damienprime/cerveau/ssh', \"curl -s -A 'Mozilla/5.0' -m 40 'https://4element",
+  "Filtre marques du cœur + homme/unisexe : 5644 → 3096 (1445 hors marques, 1103 femme/enfant)",
   "Photos locales Citadium/Courir : 207 (manquantes 171)"
  ],
  "a_activer": [
@@ -235,7 +236,6 @@
   }
  ],
  "revendeurs_actifs": [
-  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -260,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5844,
-  "hors_marques": 1478,
-  "femme_enfant": 1107,
-  "apres": 3259,
+  "avant": 5644,
+  "hors_marques": 1445,
+  "femme_enfant": 1103,
+  "apres": 3096,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "hors marques · Puma · Puma Suede Bloom",
-   "femme/enfant · adidas · adidas Originals x Care Bears Handball Spezial Women's",
-   "hors marques · _J.L-A.L_ · Sinh Jacket Apparel",
-   "hors marques · Maharishi · Tonal Tiger Hooded Sweat",
-   "hors marques · 247 · 247 Arc-1 Runner - Yellow",
-   "hors marques · Deus Ex Machina · Stringer Walk Pant - Anthracite",
-   "hors marques · ARMEDANGELS · FRANKAA MAARLEN STRIPE",
-   "hors marques · BENSIMON · Bensimon - Baskets Stella B79 - Blanc",
-   "hors marques · NULL · PHILADELPHIA PHILLIES CARTOON '47 FOUNDATION HOOD"
+   "femme/enfant · adidas · adidas Superstar St - Femme Chaussures",
+   "hors marques · Halo · Sorona Half Zip",
+   "hors marques · Crocs · Trailbreak 2 Tech Boot",
+   "femme/enfant · Studio Nicholson · Karya Short in Parchment",
+   "femme/enfant · Undercover · Women's Silk Japanese Paper Camisole Dress Black Stripe",
+   "femme/enfant · tentree · Overlook Dress",
+   "femme/enfant · Nude Project · Cherina Body Black",
+   "hors marques · Warehouse & Co · Warehouse & Co - T shirt Long Sleeve 5914 - Sumikuro",
+   "femme/enfant · KEEN · Women's San Jose 6\" Waterproof Boot (Aluminum Toe)  |  Almond/Gum"
   ]
  }
 }
