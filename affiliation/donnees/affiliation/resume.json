@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-29T21:40:05",
+ "maj": "2026-11-29T22:40:04",
  "n_actifs": 1979,
  "n_total": 3256,
  "n_tout": 2500,
@@ -10,11 +10,11 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 44,
-  "nike": 243,
+  "nike": 244,
   "nike_total_site": 4438,
   "footshop": 0,
   "4elementos.com": 200,
-  "4elementos.com_total": 494,
+  "4elementos.com_total": 493,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -41,7 +41,7 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5815 → 3256 (1473 hors marques, 1086 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5816 → 3256 (1473 hors marques, 1087 femme/enfant)",
   "Photos locales Citadium/Courir : 196 (manquantes 171)"
  ],
  "a_activer": [
@@ -260,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5815,
+  "avant": 5816,
   "hors_marques": 1473,
-  "femme_enfant": 1086,
+  "femme_enfant": 1087,
   "apres": 3256,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
    "femme/enfant · LEVI'S · Doudoune LEVI'S ",
-   "femme/enfant · adidas · adidas Originals Handball Spezial Women's",
-   "femme/enfant · Birkenstock · Wmns Highwood Moc Lace Low LEVE (narrow) Sneaker Female Pink",
-   "femme/enfant · OFFLINE · Acuna Cotton Pant in Ice",
-   "femme/enfant · Nike · Nike WMNS Total 90",
-   "hors marques · Deus Womens · Memorial Day Run Jacket - Poinsettia Red",
-   "femme/enfant · lemontsaintmichel.fr · ALBAN – SAC EN RIPSTOP",
-   "hors marques · BENSIMON · Bensimon - Baskets Romy B79 - Marine",
-   "hors marques · NULL · ATLANTA BRAVES CAP SHADOW '47 FOUNDATION TEE"
+   "femme/enfant · UGG · UGG Lowmel Women's",
+   "femme/enfant · adidas Originals · Wmns Samba OG Sneaker",
+   "femme/enfant · Studio Nicholson · Vega Shirt in Black",
+   "hors marques · MSFTSrep · Camicia Uomo/men`s Shirt",
+   "femme/enfant · tentree · Overlook Dress",
+   "femme/enfant · Nude Project · Husky Long-Sleeve Tee Ivory",
+   "hors marques · SKALL STUDIO · Skall Studio - Blouse Louise - Rayures bleu clair/blanc",
+   "femme/enfant · KEEN · Women's Vista Energy (Carbon Toe)  |  Magnet/Rhubarb"
   ]
  }
 }
