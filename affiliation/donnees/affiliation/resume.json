@@ -1,7 +1,7 @@
 {
- "maj": "2026-11-29T19:40:04",
- "n_actifs": 2025,
- "n_total": 3303,
+ "maj": "2026-11-29T20:40:06",
+ "n_actifs": 1984,
+ "n_total": 3261,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,7 +10,7 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 44,
-  "nike": 247,
+  "nike": 250,
   "nike_total_site": 4442,
   "footshop": 0,
   "4elementos.com": 200,
@@ -26,10 +26,10 @@
   "smi_shopify_thedoublef.com": 7,
   "smi_shopify_thejacketmaker.com": 6,
   "nuit_carhartt.com": 109,
-  "nuit_citadium.com": 311,
-  "nuit_courir.com": 200,
+  "nuit_citadium.com": 253,
+  "nuit_courir.com": 199,
   "nuit_footlocker.fr": 96,
-  "nuit_footpatrol.fr": 256,
+  "nuit_footpatrol.fr": 255,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
   "snipes.com_total": 3795,
@@ -41,8 +41,9 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5898 → 3303 (1478 hors marques, 1117 femme/enfant)",
-  "Photos locales Citadium/Courir : 239 (manquantes 172)"
+  "Filtre marques du cœur + homme/unisexe : 5841 → 3261 (1473 hors marques, 1107 femme/enfant)",
+  "Liens SMI créés en fin de passage : 1/1",
+  "Photos locales Citadium/Courir : 196 (manquantes 171)"
  ],
  "a_activer": [
   {
@@ -260,21 +261,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5898,
-  "hors_marques": 1478,
-  "femme_enfant": 1117,
-  "apres": 3303,
+  "avant": 5841,
+  "hors_marques": 1473,
+  "femme_enfant": 1107,
+  "apres": 3261,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · LEVI'S · Veste LEVI'S ",
-   "femme/enfant · adidas · adidas Originals London '90's City Series' - size? exclusive Womens",
-   "femme/enfant · Converse · Wmns Run Star Trainer Ruffle Sneaker",
-   "femme/enfant · adidas · W Equipment Bodysuits",
-   "hors marques · 247 · 247 Tote Bag - Black",
-   "hors marques · Pyrenex · Sweat matelassé Frida Crepuscule",
-   "hors marques · Houston · Houston Mesh Cotton (U.S. Army Air Force) Print T-Shirt Off White",
-   "hors marques · RIER · Rier Losange Mini Plombe",
-   "hors marques · NULL · ATLANTA BRAVES CAP SHADOW '47 FOUNDATION TEE"
+   "hors marques · Dragon Ball Z · Dragon Ball Z Tee Shirt Goku Super Saiyan",
+   "femme/enfant · adidas · adidas Originals x Care Bears Handball Spezial Women's",
+   "hors marques · Marni · Shirt Apparel",
+   "hors marques · Han Kjobenhavn · Sweat Shorts",
+   "femme/enfant · New Era Cap · New York Yankees Womens MLB Black Chino Trousers",
+   "femme/enfant · Deus Ex Machina · Allusions Pant - Black Rinse Wash",
+   "femme/enfant · lemontsaintmichel.fr · ALBAN – SAC EN RIPSTOP",
+   "hors marques · Warehouse & Co · Warehouse & Co - T shirt Long Sleeve 5914 - Sumikuro",
+   "hors marques · KEEN · Men's PNW Hoodie  |  Black"
   ]
  }
 }
