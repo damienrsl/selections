@@ -1,7 +1,7 @@
 {
- "maj": "2026-11-30T02:40:05",
- "n_actifs": 1987,
- "n_total": 3264,
+ "maj": "2026-11-30T03:40:06",
+ "n_actifs": 1982,
+ "n_total": 3259,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,8 +10,8 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 44,
-  "nike": 244,
-  "nike_total_site": 4425,
+  "nike": 243,
+  "nike_total_site": 4424,
   "footshop": 0,
   "4elementos.com": 200,
   "4elementos.com_total": 493,
@@ -29,7 +29,7 @@
   "nuit_citadium.com": 250,
   "nuit_courir.com": 200,
   "nuit_footlocker.fr": 111,
-  "nuit_footpatrol.fr": 251,
+  "nuit_footpatrol.fr": 252,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
   "snipes.com_total": 3785,
@@ -41,7 +41,7 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5844 → 3264 (1472 hors marques, 1108 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5844 → 3259 (1478 hors marques, 1107 femme/enfant)",
   "Photos locales Citadium/Courir : 207 (manquantes 171)"
  ],
  "a_activer": [
@@ -261,20 +261,20 @@
  ],
  "filtres": {
   "avant": 5844,
-  "hors_marques": 1472,
-  "femme_enfant": 1108,
-  "apres": 3264,
+  "hors_marques": 1478,
+  "femme_enfant": 1107,
+  "apres": 3259,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "hors marques · Puma · Puma Suede",
-   "femme/enfant · Nike · Nike Air Force 1 Low Women's",
-   "hors marques · Marni · Trousers Apparel",
-   "hors marques · Han Kjobenhavn · Sweat Shorts",
-   "femme/enfant · New Era Cap · New York Yankees Womens MLB Black Chino Trousers",
-   "femme/enfant · Deus Ex Machina · Allusions Pant - Black Rinse Wash",
-   "femme/enfant · lemontsaintmichel.fr · ALBAN – SAC EN RIPSTOP",
-   "hors marques · Warehouse & Co · Warehouse & Co - T shirt Long Sleeve 5914 - Sumikuro",
-   "hors marques · KEEN · Men's PNW Hoodie  |  Black"
+   "hors marques · Puma · Puma Suede Bloom",
+   "femme/enfant · adidas · adidas Originals x Care Bears Handball Spezial Women's",
+   "hors marques · _J.L-A.L_ · Sinh Jacket Apparel",
+   "hors marques · Maharishi · Tonal Tiger Hooded Sweat",
+   "hors marques · 247 · 247 Arc-1 Runner - Yellow",
+   "hors marques · Deus Ex Machina · Stringer Walk Pant - Anthracite",
+   "hors marques · ARMEDANGELS · FRANKAA MAARLEN STRIPE",
+   "hors marques · BENSIMON · Bensimon - Baskets Stella B79 - Blanc",
+   "hors marques · NULL · PHILADELPHIA PHILLIES CARTOON '47 FOUNDATION HOOD"
   ]
  }
 }
