@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-29T16:40:04",
+ "maj": "2026-11-29T17:40:05",
  "n_actifs": 2073,
  "n_total": 3351,
  "n_tout": 2500,
@@ -10,7 +10,7 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 44,
-  "nike": 234,
+  "nike": 247,
   "nike_total_site": 4448,
   "footshop": 0,
   "4elementos.com": 200,
@@ -26,9 +26,9 @@
   "smi_shopify_thedoublef.com": 7,
   "smi_shopify_thejacketmaker.com": 6,
   "nuit_carhartt.com": 109,
-  "nuit_citadium.com": 307,
+  "nuit_citadium.com": 361,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 144,
+  "nuit_footlocker.fr": 96,
   "nuit_footpatrol.fr": 257,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
@@ -41,8 +41,8 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5930 → 3351 (1477 hors marques, 1102 femme/enfant)",
-  "Photos locales Citadium/Courir : 240 (manquantes 172)"
+  "Filtre marques du cœur + homme/unisexe : 5949 → 3351 (1477 hors marques, 1121 femme/enfant)",
+  "Photos locales Citadium/Courir : 286 (manquantes 172)"
  ],
  "a_activer": [
   {
@@ -260,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5930,
+  "avant": 5949,
   "hors_marques": 1477,
-  "femme_enfant": 1102,
+  "femme_enfant": 1121,
   "apres": 3351,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "hors marques · Dragon Ball Z · Dragon Ball Z Tee Shirt Goku Super Saiyan",
-   "femme/enfant · adidas · adidas Originals Japan Women's",
-   "femme/enfant · Crocs · Wmns Terre Tech Low Shoe",
-   "femme/enfant · adidas · Cut Out Bra Medium Support",
-   "hors marques · Justoverthetop · Doudoune à capuche Grand Froid Bleu délavé Dakhla",
-   "hors marques · Deus Ex Machina · Stringer Walk Pant - Anthracite",
-   "femme/enfant · Nisolo · Lidia Whipstitch Loafer Lilac",
-   "hors marques · RIER · Rier Losange Mini Plombe",
-   "hors marques · NULL · PHILADELPHIA PHILLIES UNDER BAR '47 FOUNDATION TEE"
+   "femme/enfant · ADIDAS · Baskets ADIDAS GAZELLE ADV",
+   "femme/enfant · Keen · Keen Jasper Women's",
+   "femme/enfant · Converse · Wmns Chuck Taylor All Star Canvas LTD Sneaker",
+   "femme/enfant · adidas · W Equipment Shorts",
+   "hors marques · SC25 · Front Pocket Cargo Short - Tobacco",
+   "hors marques · Pyrenex · Doudoune d'intérieur Alva Milk",
+   "femme/enfant · Brixton · Odessa Cowboy Hat - Italian Clay",
+   "hors marques · RIER · Rier Polar Jersey Roundneck Plombe",
+   "hors marques · NULL · PHILADELPHIA PHILLIES HEATER '47 FOUNDATION TEE"
   ]
  }
 }
