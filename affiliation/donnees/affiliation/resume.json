@@ -1,7 +1,7 @@
 {
- "maj": "2026-11-30T19:40:05",
- "n_actifs": 2061,
- "n_total": 3338,
+ "maj": "2026-11-30T20:40:04",
+ "n_actifs": 2054,
+ "n_total": 3332,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,7 +11,7 @@
  "sources": {
   "uniqlo": 48,
   "nike": 243,
-  "nike_total_site": 4425,
+  "nike_total_site": 4416,
   "footshop": 0,
   "4elementos.com": 200,
   "4elementos.com_total": 491,
@@ -27,9 +27,9 @@
   "smi_shopify_thejacketmaker.com": 6,
   "nuit_carhartt.com": 110,
   "nuit_citadium.com": 359,
-  "nuit_courir.com": 199,
-  "nuit_footlocker.fr": 96,
-  "nuit_footpatrol.fr": 248,
+  "nuit_courir.com": 200,
+  "nuit_footlocker.fr": 48,
+  "nuit_footpatrol.fr": 245,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
   "snipes.com_total": 3696,
@@ -41,9 +41,9 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5938 → 3338 (1497 hors marques, 1103 femme/enfant)",
-  "Liens SMI créés en fin de passage : 3/3",
-  "Photos locales Citadium/Courir : 288 (manquantes 170)"
+  "Filtre marques du cœur + homme/unisexe : 5888 → 3332 (1501 hors marques, 1055 femme/enfant)",
+  "Liens SMI créés en fin de passage : 19/19",
+  "Photos locales Citadium/Courir : 288 (manquantes 171)"
  ],
  "a_activer": [
   {
@@ -261,21 +261,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5938,
-  "hors_marques": 1497,
-  "femme_enfant": 1103,
-  "apres": 3338,
+  "avant": 5888,
+  "hors_marques": 1501,
+  "femme_enfant": 1055,
+  "apres": 3332,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "hors marques · POLO RALPH LAUREN · casquette POLO RALPH LAUREN ",
-   "hors marques · Alte Systems · Alte Systems Augment 1/4 Zip Sweatshirt",
-   "femme/enfant · Crocs · Wmns Terre Tech Low Shoe",
-   "femme/enfant · Nike · W Air Max Craze",
-   "hors marques · 247 · 247 Tote Bag - Black",
-   "hors marques · Deus Ex Machina · Hear & Now Stripe Pant - Gravel Grey",
-   "femme/enfant · Nisolo · Lidia Whipstitch Loafer Lilac",
-   "hors marques · BENSIMON · Bensimon - Baskets Romy B79 - Kaki",
-   "femme/enfant · KEEN · Women's San Jose 6\" Boot (Soft Toe)  |  Gingerbread/Off White"
+   "femme/enfant · LEVI'S · Jean LEVI'S 501® '90s",
+   "femme/enfant · Converse · Chuck Taylor All Star",
+   "hors marques · Billionaire Boys Club · Astro Denim Pant Apparel",
+   "femme/enfant · Studio Nicholson · Vega Shirt in Black",
+   "femme/enfant · Thinking MU · Vestido marrón flower Helen",
+   "femme/enfant · tentree · Arcadian Dress",
+   "femme/enfant · NUDE PROJECT · Typa Day Shorts Ash",
+   "hors marques · Warehouse & Co · Warehouse & Co - T shirt Long Sleeve 5914 - Sumikuro",
+   "femme/enfant · KEEN · Women's Sparta 2 ESD (Aluminum Toe)  |  Drizzle/Papaya"
   ]
  }
 }
