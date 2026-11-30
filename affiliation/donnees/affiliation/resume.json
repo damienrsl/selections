@@ -1,7 +1,7 @@
 {
- "maj": "2026-11-30T15:40:06",
- "n_actifs": 2063,
- "n_total": 3342,
+ "maj": "2026-11-30T16:40:05",
+ "n_actifs": 2068,
+ "n_total": 3347,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,8 +10,8 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 48,
-  "nike": 242,
-  "nike_total_site": 4424,
+  "nike": 243,
+  "nike_total_site": 4423,
   "footshop": 0,
   "4elementos.com": 200,
   "4elementos.com_total": 493,
@@ -29,7 +29,7 @@
   "nuit_citadium.com": 359,
   "nuit_courir.com": 200,
   "nuit_footlocker.fr": 96,
-  "nuit_footpatrol.fr": 248,
+  "nuit_footpatrol.fr": 252,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
   "snipes.com_total": 3704,
@@ -41,8 +41,7 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5938 → 3342 (1491 hors marques, 1105 femme/enfant)",
-  "Liens SMI créés en fin de passage : 3/3",
+  "Filtre marques du cœur + homme/unisexe : 5943 → 3347 (1491 hors marques, 1105 femme/enfant)",
   "Photos locales Citadium/Courir : 288 (manquantes 172)"
  ],
  "a_activer": [
@@ -261,14 +260,14 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5938,
+  "avant": 5943,
   "hors_marques": 1491,
   "femme_enfant": 1105,
-  "apres": 3342,
+  "apres": 3347,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
    "femme/enfant · THE NORTH FACE · Polaire THE NORTH FACE ",
-   "hors marques · PUMA · PUMA Klim",
+   "hors marques · Fred Perry · Fred Perry Branded Slides",
    "femme/enfant · adidas Originals · Wmns EQT Half Tights Apparel",
    "femme/enfant · Nike · W Air Max Craze",
    "hors marques · Exclusives · All Over Print Towel Shirt - Black",
