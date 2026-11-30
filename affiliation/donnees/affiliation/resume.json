@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-01T00:40:06",
- "n_actifs": 1984,
- "n_total": 3263,
+ "maj": "2026-12-01T01:40:06",
+ "n_actifs": 1999,
+ "n_total": 3278,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -26,24 +26,23 @@
   "smi_shopify_thedoublef.com": 7,
   "smi_shopify_thejacketmaker.com": 6,
   "nuit_carhartt.com": 111,
-  "nuit_citadium.com": 308,
+  "nuit_citadium.com": 307,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 96,
+  "nuit_footlocker.fr": 100,
   "nuit_footpatrol.fr": 246,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
-  "snipes.com_total": 3696,
+  "snipes.com_total": 3673,
   "solebox.com": 400,
-  "solebox.com_total": 2589,
+  "solebox.com_total": 2574,
   "scrap_revendeurs": 10,
   "tout_scrap": 2500,
   "tout_boutiques": 76
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5873 → 3263 (1492 hors marques, 1118 femme/enfant)",
-  "Liens SMI créés en fin de passage : 114/114",
-  "Photos locales Citadium/Courir : 240 (manquantes 171)"
+  "Filtre marques du cœur + homme/unisexe : 5876 → 3278 (1487 hors marques, 1111 femme/enfant)",
+  "Photos locales Citadium/Courir : 249 (manquantes 171)"
  ],
  "a_activer": [
   {
@@ -261,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5873,
-  "hors_marques": 1492,
-  "femme_enfant": 1118,
-  "apres": 3263,
+  "avant": 5876,
+  "hors_marques": 1487,
+  "femme_enfant": 1111,
+  "apres": 3278,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · LEVI'S · Pull LEVI'S ",
-   "femme/enfant · adidas · adidas Originals London '90's City Series' - size? exclusive Womens",
-   "femme/enfant · Converse · Wmns Run Star Trainer Ruffle Sneaker",
-   "femme/enfant · Adidas · Adidas Ghost Sprint W",
-   "hors marques · SC24 · Permanent Vacation Pocket T-Shirt - Royal Blue",
+   "hors marques · Under Armour · Under Armour Tee Shirt Side Logo",
+   "hors marques · PUMA · PUMA Klim",
+   "femme/enfant · adidas Originals · x Sporty & Rich Wmns Windbreaker Apparel",
+   "femme/enfant · adidas · W Equipment Shorts",
+   "hors marques · SC25 · Front Pocket Cargo Short - Tobacco",
    "hors marques · Pyrenex · Doudoune d'intérieur Alva Milk",
-   "hors marques · Houston · Houston Mesh Cotton (U.S. Army Air Force) Print T-Shirt Navy",
-   "hors marques · 2100 GAZEX · Plaid en gaze de coton - Brun Haussmann",
-   "femme/enfant · KEEN · Women's Sparta 2 ESD (Aluminum Toe)  |  Drizzle/Papaya"
+   "femme/enfant · Brixton · Odessa Cowboy Hat - Italian Clay",
+   "hors marques · RIER · Rier Polar Jersey Roundneck Plombe",
+   "hors marques · NULL · PHILADELPHIA PHILLIES HEATER '47 FOUNDATION TEE"
   ]
  }
 }
