@@ -1,7 +1,7 @@
 {
- "maj": "2026-11-30T12:40:05",
- "n_actifs": 1935,
- "n_total": 3213,
+ "maj": "2026-11-30T13:40:05",
+ "n_actifs": 2047,
+ "n_total": 3325,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,9 +11,10 @@
  "sources": {
   "uniqlo": 44,
   "nike": 242,
-  "nike_total_site": 4423,
+  "nike_total_site": 4420,
   "footshop": 0,
-  "4elementos.com": 0,
+  "4elementos.com": 200,
+  "4elementos.com_total": 493,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -27,7 +28,7 @@
   "nuit_carhartt.com": 110,
   "nuit_citadium.com": 359,
   "nuit_courir.com": 199,
-  "nuit_footlocker.fr": 192,
+  "nuit_footlocker.fr": 112,
   "nuit_footpatrol.fr": 250,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
@@ -40,9 +41,8 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "4 Elementos : Expecting value: line 1 column 1 (char 0)",
-  "Filtre marques du cœur + homme/unisexe : 5831 → 3213 (1468 hors marques, 1150 femme/enfant)",
-  "Liens SMI créés en fin de passage : 20/20",
+  "Filtre marques du cœur + homme/unisexe : 5951 → 3325 (1504 hors marques, 1122 femme/enfant)",
+  "Liens SMI créés en fin de passage : 30/30",
   "Photos locales Citadium/Courir : 288 (manquantes 171)"
  ],
  "a_activer": [
@@ -236,6 +236,7 @@
   }
  ],
  "revendeurs_actifs": [
+  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -260,21 +261,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5831,
-  "hors_marques": 1468,
-  "femme_enfant": 1150,
-  "apres": 3213,
+  "avant": 5951,
+  "hors_marques": 1504,
+  "femme_enfant": 1122,
+  "apres": 3325,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Puma · Puma Speedcat Ballet Nova - Femme Chaussures",
-   "hors marques · Home Grown · Home Grown International T-Shirt",
-   "hors marques · Soulland · Fadi Pants Apparel",
-   "hors marques · Farah Japan · Farah Japan Wide Straight Work Pants",
-   "hors marques · Soulland · Soulland Kit Denim - Black",
-   "hors marques · Organic Basics · Weekend Shorts",
-   "femme/enfant · Brixton · Sherpa Surplus Bomber Jacket - Olive Surplus",
+   "femme/enfant · CARHARTT WIP · Chaussettes CARHARTT WIP MAINE SOCKS",
+   "femme/enfant · adidas · adidas Originals Samba Jane Women's",
+   "femme/enfant · Autry · Wmns Windspin Low Pony Nylon Sneaker",
+   "hors marques · Courreges · Courreges Football Jersey Tank Top",
+   "hors marques · Aries · Aries Aged Column Camo Sweatshort  - Pink",
+   "femme/enfant · Organic Basics · Active Leggings",
+   "femme/enfant · Brixton · Post Playa E-Waist Short - Off White/Blue Tile",
    "femme/enfant · Our Legacy · Our Legacy Robe Overcoat Onyx Black Tech Sateen",
-   "hors marques · NULL · NEW YORK YANKEES HEATER '47 FOUNDATION TEE"
+   "hors marques · NULL · NEW YORK YANKEES UNDER BAR '47 FOUNDATION TEE"
   ]
  }
 }
