@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-01T03:40:07",
- "n_actifs": 1774,
- "n_total": 3052,
+ "maj": "2026-12-01T04:40:06",
+ "n_actifs": 1937,
+ "n_total": 3215,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,9 +11,10 @@
  "sources": {
   "uniqlo": 51,
   "nike": 290,
-  "nike_total_site": 4390,
+  "nike_total_site": 4389,
   "footshop": 0,
-  "4elementos.com": 0,
+  "4elementos.com": 200,
+  "4elementos.com_total": 491,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -40,8 +41,7 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "4 Elementos : Expecting value: line 1 column 1 (char 0)",
-  "Filtre marques du cœur + homme/unisexe : 5674 → 3052 (1456 hors marques, 1166 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5874 → 3215 (1489 hors marques, 1170 femme/enfant)",
   "Photos locales Citadium/Courir : 190 (manquantes 171)"
  ],
  "a_activer": [
@@ -235,6 +235,7 @@
   }
  ],
  "revendeurs_actifs": [
+  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -259,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5674,
-  "hors_marques": 1456,
-  "femme_enfant": 1166,
-  "apres": 3052,
+  "avant": 5874,
+  "hors_marques": 1489,
+  "femme_enfant": 1170,
+  "apres": 3215,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · THE NORTH FACE · Polaire THE NORTH FACE GLACIER FLCE JKT",
-   "femme/enfant · Nike · Nike Shox Z Calistra Women's",
-   "femme/enfant · Autry · Wmns Windspin Low Sneaker Female Pink",
-   "hors marques · Farah Japan · Farah Japan Wide Straight Work Pants",
-   "hors marques · Gimaguas · Gimaguas Jason Shorts - Olive",
-   "femme/enfant · Organic Basics · Mesh Off-Shoulder Bodysuit",
-   "femme/enfant · Brixton · The Mercer Wide Leg Trouser Pant - Chalk Pink",
-   "hors marques · RIER · Rier Polar Jersey Roundneck Plombe",
-   "hors marques · NULL · ATLANTA BRAVES CAP SHADOW '47 FOUNDATION TEE"
+   "hors marques · POLO RALPH LAUREN · Chemise POLO RALPH LAUREN ",
+   "femme/enfant · Keen · Keen Uneek Women's",
+   "femme/enfant · adidas Originals · Germany DFB 2026 Home Jersey, cropped",
+   "hors marques · Medicom · Bearbrick Smurf 400% Accessories",
+   "femme/enfant · MISBHV · Pantalones cortos MISBHV Women's Monogram High Waisted Biker Shorts para mujer",
+   "femme/enfant · Organic Basics · Soft Touch Veil Triangle Bralette",
+   "hors marques · Stan Ray · Hunters Jacket (Navy Heather)",
+   "hors marques · Jil Sander · Jil Sander+ Shorts Navy",
+   "hors marques · NULL · ATLANTA BRAVES HEATER '47 FOUNDATION TEE"
   ]
  }
 }
