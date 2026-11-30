@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-01T01:40:06",
- "n_actifs": 1999,
- "n_total": 3278,
+ "maj": "2026-12-01T02:40:06",
+ "n_actifs": 1893,
+ "n_total": 3172,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -9,12 +9,11 @@
  },
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
-  "uniqlo": 48,
-  "nike": 229,
-  "nike_total_site": 4394,
+  "uniqlo": 51,
+  "nike": 290,
+  "nike_total_site": 4390,
   "footshop": 0,
-  "4elementos.com": 200,
-  "4elementos.com_total": 491,
+  "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -26,10 +25,10 @@
   "smi_shopify_thedoublef.com": 7,
   "smi_shopify_thejacketmaker.com": 6,
   "nuit_carhartt.com": 111,
-  "nuit_citadium.com": 307,
+  "nuit_citadium.com": 358,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 100,
-  "nuit_footpatrol.fr": 246,
+  "nuit_footlocker.fr": 116,
+  "nuit_footpatrol.fr": 245,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
   "snipes.com_total": 3673,
@@ -41,8 +40,10 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5876 → 3278 (1487 hors marques, 1111 femme/enfant)",
-  "Photos locales Citadium/Courir : 249 (manquantes 171)"
+  "4 Elementos : Expecting value: line 1 column 1 (char 0)",
+  "Filtre marques du cœur + homme/unisexe : 5806 → 3172 (1460 hors marques, 1174 femme/enfant)",
+  "Liens SMI créés en fin de passage : 11/11",
+  "Photos locales Citadium/Courir : 287 (manquantes 171)"
  ],
  "a_activer": [
   {
@@ -235,7 +236,6 @@
   }
  ],
  "revendeurs_actifs": [
-  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -260,20 +260,20 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5876,
-  "hors_marques": 1487,
-  "femme_enfant": 1111,
-  "apres": 3278,
+  "avant": 5806,
+  "hors_marques": 1460,
+  "femme_enfant": 1174,
+  "apres": 3172,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "hors marques · Under Armour · Under Armour Tee Shirt Side Logo",
-   "hors marques · PUMA · PUMA Klim",
-   "femme/enfant · adidas Originals · x Sporty & Rich Wmns Windbreaker Apparel",
-   "femme/enfant · adidas · W Equipment Shorts",
-   "hors marques · SC25 · Front Pocket Cargo Short - Tobacco",
-   "hors marques · Pyrenex · Doudoune d'intérieur Alva Milk",
-   "femme/enfant · Brixton · Odessa Cowboy Hat - Italian Clay",
-   "hors marques · RIER · Rier Polar Jersey Roundneck Plombe",
+   "femme/enfant · ADIDAS · Gilet ADIDAS ",
+   "femme/enfant · adidas · adidas Originals x Care Bears Handball Spezial Women's",
+   "femme/enfant · adidas Originals · Wmns EQT Leggings Apparel",
+   "femme/enfant · Reebok · Women's High-Rise Leggings",
+   "femme/enfant · Girls Of Dust · Girls Of Dust Cork Vest - Ecru",
+   "femme/enfant · Organic Basics · Solar Swim Cheeky Bikini Bottom",
+   "femme/enfant · Brixton · Post Playa E-Waist Short - Navy/White Collage",
+   "femme/enfant · Our Legacy · Our Legacy Robe Overcoat Onyx Black Tech Sateen",
    "hors marques · NULL · PHILADELPHIA PHILLIES HEATER '47 FOUNDATION TEE"
   ]
  }
