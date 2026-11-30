@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-01T02:40:06",
- "n_actifs": 1893,
- "n_total": 3172,
+ "maj": "2026-12-01T03:40:07",
+ "n_actifs": 1774,
+ "n_total": 3052,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -24,10 +24,10 @@
   "smi_shopify_stadiumgoods.com": 14,
   "smi_shopify_thedoublef.com": 7,
   "smi_shopify_thejacketmaker.com": 6,
-  "nuit_carhartt.com": 111,
-  "nuit_citadium.com": 358,
+  "nuit_carhartt.com": 110,
+  "nuit_citadium.com": 244,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 116,
+  "nuit_footlocker.fr": 99,
   "nuit_footpatrol.fr": 245,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
@@ -41,9 +41,8 @@
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
   "4 Elementos : Expecting value: line 1 column 1 (char 0)",
-  "Filtre marques du cœur + homme/unisexe : 5806 → 3172 (1460 hors marques, 1174 femme/enfant)",
-  "Liens SMI créés en fin de passage : 11/11",
-  "Photos locales Citadium/Courir : 287 (manquantes 171)"
+  "Filtre marques du cœur + homme/unisexe : 5674 → 3052 (1456 hors marques, 1166 femme/enfant)",
+  "Photos locales Citadium/Courir : 190 (manquantes 171)"
  ],
  "a_activer": [
   {
@@ -260,21 +259,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5806,
-  "hors_marques": 1460,
-  "femme_enfant": 1174,
-  "apres": 3172,
+  "avant": 5674,
+  "hors_marques": 1456,
+  "femme_enfant": 1166,
+  "apres": 3052,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · ADIDAS · Gilet ADIDAS ",
-   "femme/enfant · adidas · adidas Originals x Care Bears Handball Spezial Women's",
-   "femme/enfant · adidas Originals · Wmns EQT Leggings Apparel",
-   "femme/enfant · Reebok · Women's High-Rise Leggings",
-   "femme/enfant · Girls Of Dust · Girls Of Dust Cork Vest - Ecru",
-   "femme/enfant · Organic Basics · Solar Swim Cheeky Bikini Bottom",
-   "femme/enfant · Brixton · Post Playa E-Waist Short - Navy/White Collage",
-   "femme/enfant · Our Legacy · Our Legacy Robe Overcoat Onyx Black Tech Sateen",
-   "hors marques · NULL · PHILADELPHIA PHILLIES HEATER '47 FOUNDATION TEE"
+   "femme/enfant · THE NORTH FACE · Polaire THE NORTH FACE GLACIER FLCE JKT",
+   "femme/enfant · Nike · Nike Shox Z Calistra Women's",
+   "femme/enfant · Autry · Wmns Windspin Low Sneaker Female Pink",
+   "hors marques · Farah Japan · Farah Japan Wide Straight Work Pants",
+   "hors marques · Gimaguas · Gimaguas Jason Shorts - Olive",
+   "femme/enfant · Organic Basics · Mesh Off-Shoulder Bodysuit",
+   "femme/enfant · Brixton · The Mercer Wide Leg Trouser Pant - Chalk Pink",
+   "hors marques · RIER · Rier Polar Jersey Roundneck Plombe",
+   "hors marques · NULL · ATLANTA BRAVES CAP SHADOW '47 FOUNDATION TEE"
   ]
  }
 }
