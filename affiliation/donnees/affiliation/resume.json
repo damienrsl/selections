@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-01T04:40:06",
- "n_actifs": 1937,
- "n_total": 3215,
+ "maj": "2026-12-01T05:40:05",
+ "n_actifs": 1952,
+ "n_total": 3230,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,7 +11,7 @@
  "sources": {
   "uniqlo": 51,
   "nike": 290,
-  "nike_total_site": 4389,
+  "nike_total_site": 4386,
   "footshop": 0,
   "4elementos.com": 200,
   "4elementos.com_total": 491,
@@ -26,9 +26,9 @@
   "smi_shopify_thedoublef.com": 7,
   "smi_shopify_thejacketmaker.com": 6,
   "nuit_carhartt.com": 110,
-  "nuit_citadium.com": 244,
+  "nuit_citadium.com": 250,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 99,
+  "nuit_footlocker.fr": 96,
   "nuit_footpatrol.fr": 245,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
@@ -41,8 +41,9 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5874 → 3215 (1489 hors marques, 1170 femme/enfant)",
-  "Photos locales Citadium/Courir : 190 (manquantes 171)"
+  "Filtre marques du cœur + homme/unisexe : 5877 → 3230 (1486 hors marques, 1161 femme/enfant)",
+  "Liens SMI créés en fin de passage : 1/1",
+  "Photos locales Citadium/Courir : 203 (manquantes 171)"
  ],
  "a_activer": [
   {
@@ -260,21 +261,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5874,
-  "hors_marques": 1489,
-  "femme_enfant": 1170,
-  "apres": 3215,
+  "avant": 5877,
+  "hors_marques": 1486,
+  "femme_enfant": 1161,
+  "apres": 3230,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "hors marques · POLO RALPH LAUREN · Chemise POLO RALPH LAUREN ",
-   "femme/enfant · Keen · Keen Uneek Women's",
-   "femme/enfant · adidas Originals · Germany DFB 2026 Home Jersey, cropped",
-   "hors marques · Medicom · Bearbrick Smurf 400% Accessories",
-   "femme/enfant · MISBHV · Pantalones cortos MISBHV Women's Monogram High Waisted Biker Shorts para mujer",
-   "femme/enfant · Organic Basics · Soft Touch Veil Triangle Bralette",
-   "hors marques · Stan Ray · Hunters Jacket (Navy Heather)",
-   "hors marques · Jil Sander · Jil Sander+ Shorts Navy",
-   "hors marques · NULL · ATLANTA BRAVES HEATER '47 FOUNDATION TEE"
+   "femme/enfant · ADIDAS · Veste ADIDAS ",
+   "femme/enfant · Clarks Originals · Clarks Originals Wallabee Women's",
+   "hors marques · Off-White · Diagonal Full Zip Hoodie",
+   "femme/enfant · Reebok · Women's Lawn Club T-Shirt",
+   "femme/enfant · Chaco · Chaco Women's Lowdown Sandals - Teal Rose",
+   "hors marques · Organic Basics · Track Zip Jacket",
+   "hors marques · ARMEDANGELS · VAESSAA",
+   "hors marques · Margaret Howell · Margaret Howell MHL Graphic Striped Crew Black / Charcoal",
+   "hors marques · NULL · LOS ANGELES DODGERS HEATER '47 FOUNDATION TEE"
   ]
  }
 }
