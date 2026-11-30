@@ -1,7 +1,7 @@
 {
- "maj": "2026-11-30T16:40:05",
- "n_actifs": 2068,
- "n_total": 3347,
+ "maj": "2026-11-30T17:40:06",
+ "n_actifs": 1904,
+ "n_total": 3182,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,10 +11,9 @@
  "sources": {
   "uniqlo": 48,
   "nike": 243,
-  "nike_total_site": 4423,
+  "nike_total_site": 4428,
   "footshop": 0,
-  "4elementos.com": 200,
-  "4elementos.com_total": 493,
+  "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -41,8 +40,9 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5943 → 3347 (1491 hors marques, 1105 femme/enfant)",
-  "Photos locales Citadium/Courir : 288 (manquantes 172)"
+  "4 Elementos : Expecting value: line 1 column 1 (char 0)",
+  "Filtre marques du cœur + homme/unisexe : 5743 → 3182 (1459 hors marques, 1102 femme/enfant)",
+  "Photos locales Citadium/Courir : 288 (manquantes 171)"
  ],
  "a_activer": [
   {
@@ -235,7 +235,6 @@
   }
  ],
  "revendeurs_actifs": [
-  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -260,21 +259,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5943,
-  "hors_marques": 1491,
-  "femme_enfant": 1105,
-  "apres": 3347,
+  "avant": 5743,
+  "hors_marques": 1459,
+  "femme_enfant": 1102,
+  "apres": 3182,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · THE NORTH FACE · Polaire THE NORTH FACE ",
-   "hors marques · Fred Perry · Fred Perry Branded Slides",
-   "femme/enfant · adidas Originals · Wmns EQT Half Tights Apparel",
-   "femme/enfant · Nike · W Air Max Craze",
-   "hors marques · Exclusives · All Over Print Towel Shirt - Black",
-   "hors marques · Pyrenex · Sweat matelassé Frida Milk",
-   "hors marques · Houston · Houston Mesh Cotton (U.S. Army Air Force) Print T-Shirt Navy",
-   "hors marques · RIER · Rier Denim Trousers Anthracite",
-   "hors marques · NULL · SAN DIEGO PADRES UNDER BAR '47 FOUNDATION TEE"
+   "hors marques · Polo Ralph Lauren · Polo Ralph Lauren Open Masters",
+   "femme/enfant · Another Cotton Lab · Another Scribble Zipper",
+   "hors marques · Daily Paper · Twill Shorts Apparel",
+   "femme/enfant · Studio Nicholson · Elkin Jacket in Alabaster",
+   "femme/enfant · Thinking MU · Vestido marrón flower Helen",
+   "femme/enfant · tentree · Robins Shirt",
+   "femme/enfant · Nude Project · Husky Long-Sleeve Tee Black",
+   "hors marques · Warehouse & Co · Warehouse & Co - Pantalon 1990 - Check",
+   "hors marques · KEEN · Men's Hike More Hoodie  |  Blue Spruce"
   ]
  }
 }
