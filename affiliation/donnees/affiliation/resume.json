@@ -1,7 +1,7 @@
 {
- "maj": "2026-11-30T10:40:05",
- "n_actifs": 1848,
- "n_total": 3126,
+ "maj": "2026-11-30T11:40:05",
+ "n_actifs": 1888,
+ "n_total": 3167,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,7 +11,7 @@
  "sources": {
   "uniqlo": 44,
   "nike": 242,
-  "nike_total_site": 4412,
+  "nike_total_site": 4423,
   "footshop": 0,
   "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
@@ -24,11 +24,11 @@
   "smi_shopify_stadiumgoods.com": 14,
   "smi_shopify_thedoublef.com": 7,
   "smi_shopify_thejacketmaker.com": 6,
-  "nuit_carhartt.com": 109,
-  "nuit_citadium.com": 297,
+  "nuit_carhartt.com": 110,
+  "nuit_citadium.com": 359,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 94,
-  "nuit_footpatrol.fr": 252,
+  "nuit_footlocker.fr": 96,
+  "nuit_footpatrol.fr": 250,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
   "snipes.com_total": 3733,
@@ -41,8 +41,9 @@
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
   "4 Elementos : Expecting value: line 1 column 1 (char 0)",
-  "Filtre marques du cœur + homme/unisexe : 5673 → 3126 (1459 hors marques, 1088 femme/enfant)",
-  "Photos locales Citadium/Courir : 241 (manquantes 172)"
+  "Filtre marques du cœur + homme/unisexe : 5736 → 3167 (1467 hors marques, 1102 femme/enfant)",
+  "Liens SMI créés en fin de passage : 62/62",
+  "Photos locales Citadium/Courir : 288 (manquantes 172)"
  ],
  "a_activer": [
   {
@@ -259,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5673,
-  "hors_marques": 1459,
-  "femme_enfant": 1088,
-  "apres": 3126,
+  "avant": 5736,
+  "hors_marques": 1467,
+  "femme_enfant": 1102,
+  "apres": 3167,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · adidas · adidas Samba Jane - Femme Chaussures",
-   "femme/enfant · Karl Kani · Rinsed Cropped Denim Jacket",
-   "hors marques · Billionaire Boys Club · Diamonds & Dollars Oversized SS Denim Shirt Apparel",
-   "femme/enfant · Studio Nicholson · Attis Drawstring Linen Pant in Spearmint",
-   "hors marques · KANGHYUK · 2.5 Pyramid Embossed Shirt Black",
-   "femme/enfant · tentree · Stoney Dress",
-   "femme/enfant · Nude Project · Husky Long-Sleeve Tee Black",
-   "hors marques · Warehouse & Co · Warehouse & Co - Chemise The King Of Madras JG16 - Marine",
-   "femme/enfant · KEEN · Women's Sparta 2 ESD (Aluminum Toe)  |  Drizzle/Papaya"
+   "hors marques · Ugg · Ugg Lo Lowmel",
+   "femme/enfant · UGG · UGG Lowmel Women's",
+   "femme/enfant · New Balance · Wmns 204L (U204L6A6) Sneaker",
+   "hors marques · C2H4 · Distressed Panelled Vagrant Crewneck",
+   "hors marques · Deus Ex Machina · Mephistopheles Jacket - Vintage Indigo",
+   "femme/enfant · Deus Ex Machina · Sunset Bomber - Black",
+   "hors marques · Pop Trading Company · Pop Hewitt Suit Jacket Coastal Fjord",
+   "hors marques · BENSIMON · Bensimon - Baskets Stella B79 - Blanc",
+   "hors marques · NULL · SAN DIEGO PADRES UNDER BAR '47 FOUNDATION TEE"
   ]
  }
 }
