@@ -1,7 +1,7 @@
 {
- "maj": "2026-11-30T20:40:04",
- "n_actifs": 2054,
- "n_total": 3332,
+ "maj": "2026-11-30T21:40:05",
+ "n_actifs": 1860,
+ "n_total": 3137,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,11 +10,10 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 48,
-  "nike": 243,
-  "nike_total_site": 4416,
+  "nike": 241,
+  "nike_total_site": 4411,
   "footshop": 0,
-  "4elementos.com": 200,
-  "4elementos.com_total": 491,
+  "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -25,10 +24,10 @@
   "smi_shopify_stadiumgoods.com": 14,
   "smi_shopify_thedoublef.com": 7,
   "smi_shopify_thejacketmaker.com": 6,
-  "nuit_carhartt.com": 110,
-  "nuit_citadium.com": 359,
+  "nuit_carhartt.com": 109,
+  "nuit_citadium.com": 310,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 48,
+  "nuit_footlocker.fr": 96,
   "nuit_footpatrol.fr": 245,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
@@ -41,9 +40,10 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5888 → 3332 (1501 hors marques, 1055 femme/enfant)",
-  "Liens SMI créés en fin de passage : 19/19",
-  "Photos locales Citadium/Courir : 288 (manquantes 171)"
+  "4 Elementos : Expecting value: line 1 column 1 (char 0)",
+  "Filtre marques du cœur + homme/unisexe : 5684 → 3137 (1461 hors marques, 1086 femme/enfant)",
+  "Liens SMI créés en fin de passage : 5/5",
+  "Photos locales Citadium/Courir : 252 (manquantes 171)"
  ],
  "a_activer": [
   {
@@ -236,7 +236,6 @@
   }
  ],
  "revendeurs_actifs": [
-  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -261,20 +260,20 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5888,
-  "hors_marques": 1501,
-  "femme_enfant": 1055,
-  "apres": 3332,
+  "avant": 5684,
+  "hors_marques": 1461,
+  "femme_enfant": 1086,
+  "apres": 3137,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · LEVI'S · Jean LEVI'S 501® '90s",
+   "femme/enfant · Puma · Puma Speedcat - Femme Chaussures",
    "femme/enfant · Converse · Chuck Taylor All Star",
-   "hors marques · Billionaire Boys Club · Astro Denim Pant Apparel",
-   "femme/enfant · Studio Nicholson · Vega Shirt in Black",
-   "femme/enfant · Thinking MU · Vestido marrón flower Helen",
-   "femme/enfant · tentree · Arcadian Dress",
-   "femme/enfant · NUDE PROJECT · Typa Day Shorts Ash",
-   "hors marques · Warehouse & Co · Warehouse & Co - T shirt Long Sleeve 5914 - Sumikuro",
+   "hors marques · Daily Paper · Overload Hoodie Apparel",
+   "femme/enfant · Studio Nicholson · Attis Drawstring Linen Pant in Spearmint",
+   "hors marques · KANGHYUK · 2.5 Pyramid Embossed Shirt Black",
+   "femme/enfant · tentree · Stoney Dress",
+   "femme/enfant · Nude Project · Husky Long-Sleeve Tee Black",
+   "hors marques · Warehouse & Co · Warehouse & Co - Chemise The King Of Madras JG16 - Marine",
    "femme/enfant · KEEN · Women's Sparta 2 ESD (Aluminum Toe)  |  Drizzle/Papaya"
   ]
  }
