@@ -1,7 +1,7 @@
 {
- "maj": "2026-11-30T17:40:06",
- "n_actifs": 1904,
- "n_total": 3182,
+ "maj": "2026-11-30T18:40:00",
+ "n_actifs": 1901,
+ "n_total": 3179,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,8 +10,8 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 48,
-  "nike": 243,
-  "nike_total_site": 4428,
+  "nike": 242,
+  "nike_total_site": 4423,
   "footshop": 0,
   "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
@@ -26,9 +26,9 @@
   "smi_shopify_thejacketmaker.com": 6,
   "nuit_carhartt.com": 110,
   "nuit_citadium.com": 359,
-  "nuit_courir.com": 200,
+  "nuit_courir.com": 199,
   "nuit_footlocker.fr": 96,
-  "nuit_footpatrol.fr": 252,
+  "nuit_footpatrol.fr": 249,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
   "snipes.com_total": 3704,
@@ -41,7 +41,8 @@
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
   "4 Elementos : Expecting value: line 1 column 1 (char 0)",
-  "Filtre marques du cœur + homme/unisexe : 5743 → 3182 (1459 hors marques, 1102 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5738 → 3179 (1458 hors marques, 1101 femme/enfant)",
+  "Liens SMI créés en fin de passage : 1/1",
   "Photos locales Citadium/Courir : 288 (manquantes 171)"
  ],
  "a_activer": [
@@ -259,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5743,
-  "hors_marques": 1459,
-  "femme_enfant": 1102,
-  "apres": 3182,
+  "avant": 5738,
+  "hors_marques": 1458,
+  "femme_enfant": 1101,
+  "apres": 3179,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
    "hors marques · Polo Ralph Lauren · Polo Ralph Lauren Open Masters",
    "femme/enfant · Another Cotton Lab · Another Scribble Zipper",
-   "hors marques · Daily Paper · Twill Shorts Apparel",
-   "femme/enfant · Studio Nicholson · Elkin Jacket in Alabaster",
-   "femme/enfant · Thinking MU · Vestido marrón flower Helen",
-   "femme/enfant · tentree · Robins Shirt",
-   "femme/enfant · Nude Project · Husky Long-Sleeve Tee Black",
-   "hors marques · Warehouse & Co · Warehouse & Co - Pantalon 1990 - Check",
-   "hors marques · KEEN · Men's Hike More Hoodie  |  Blue Spruce"
+   "femme/enfant · adidas Originals · Wmns Tokyo Mary Jane Sneaker",
+   "femme/enfant · OFFLINE · Acuna Cotton Pant in Ice",
+   "femme/enfant · Nike · Nike WMNS Total 90",
+   "hors marques · Deus Womens · Memorial Day Run Jacket - Poinsettia Red",
+   "femme/enfant · lemontsaintmichel.fr · ALBAN – SAC EN RIPSTOP",
+   "hors marques · BENSIMON · Bensimon - Baskets Romy B79 - Marine",
+   "hors marques · NULL · ATLANTA BRAVES CAP SHADOW '47 FOUNDATION TEE"
   ]
  }
 }
