@@ -1,7 +1,7 @@
 {
- "maj": "2026-11-30T11:40:05",
- "n_actifs": 1888,
- "n_total": 3167,
+ "maj": "2026-11-30T12:40:05",
+ "n_actifs": 1935,
+ "n_total": 3213,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -26,12 +26,12 @@
   "smi_shopify_thejacketmaker.com": 6,
   "nuit_carhartt.com": 110,
   "nuit_citadium.com": 359,
-  "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 96,
+  "nuit_courir.com": 199,
+  "nuit_footlocker.fr": 192,
   "nuit_footpatrol.fr": 250,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
-  "snipes.com_total": 3733,
+  "snipes.com_total": 3704,
   "solebox.com": 400,
   "solebox.com_total": 2622,
   "scrap_revendeurs": 10,
@@ -41,9 +41,9 @@
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
   "4 Elementos : Expecting value: line 1 column 1 (char 0)",
-  "Filtre marques du cœur + homme/unisexe : 5736 → 3167 (1467 hors marques, 1102 femme/enfant)",
-  "Liens SMI créés en fin de passage : 62/62",
-  "Photos locales Citadium/Courir : 288 (manquantes 172)"
+  "Filtre marques du cœur + homme/unisexe : 5831 → 3213 (1468 hors marques, 1150 femme/enfant)",
+  "Liens SMI créés en fin de passage : 20/20",
+  "Photos locales Citadium/Courir : 288 (manquantes 171)"
  ],
  "a_activer": [
   {
@@ -260,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5736,
-  "hors_marques": 1467,
-  "femme_enfant": 1102,
-  "apres": 3167,
+  "avant": 5831,
+  "hors_marques": 1468,
+  "femme_enfant": 1150,
+  "apres": 3213,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "hors marques · Ugg · Ugg Lo Lowmel",
-   "femme/enfant · UGG · UGG Lowmel Women's",
-   "femme/enfant · New Balance · Wmns 204L (U204L6A6) Sneaker",
-   "hors marques · C2H4 · Distressed Panelled Vagrant Crewneck",
-   "hors marques · Deus Ex Machina · Mephistopheles Jacket - Vintage Indigo",
-   "femme/enfant · Deus Ex Machina · Sunset Bomber - Black",
-   "hors marques · Pop Trading Company · Pop Hewitt Suit Jacket Coastal Fjord",
-   "hors marques · BENSIMON · Bensimon - Baskets Stella B79 - Blanc",
-   "hors marques · NULL · SAN DIEGO PADRES UNDER BAR '47 FOUNDATION TEE"
+   "femme/enfant · Puma · Puma Speedcat Ballet Nova - Femme Chaussures",
+   "hors marques · Home Grown · Home Grown International T-Shirt",
+   "hors marques · Soulland · Fadi Pants Apparel",
+   "hors marques · Farah Japan · Farah Japan Wide Straight Work Pants",
+   "hors marques · Soulland · Soulland Kit Denim - Black",
+   "hors marques · Organic Basics · Weekend Shorts",
+   "femme/enfant · Brixton · Sherpa Surplus Bomber Jacket - Olive Surplus",
+   "femme/enfant · Our Legacy · Our Legacy Robe Overcoat Onyx Black Tech Sateen",
+   "hors marques · NULL · NEW YORK YANKEES HEATER '47 FOUNDATION TEE"
   ]
  }
 }
