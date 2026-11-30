@@ -1,7 +1,7 @@
 {
- "maj": "2026-11-30T22:40:06",
- "n_actifs": 1872,
- "n_total": 3149,
+ "maj": "2026-11-30T23:40:05",
+ "n_actifs": 2013,
+ "n_total": 3290,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,10 +10,11 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 48,
-  "nike": 289,
-  "nike_total_site": 4393,
+  "nike": 231,
+  "nike_total_site": 4394,
   "footshop": 0,
-  "4elementos.com": 0,
+  "4elementos.com": 200,
+  "4elementos.com_total": 491,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -40,8 +41,7 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "4 Elementos : Expecting value: line 1 column 1 (char 0)",
-  "Filtre marques du cœur + homme/unisexe : 5732 → 3149 (1461 hors marques, 1122 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5874 → 3290 (1495 hors marques, 1089 femme/enfant)",
   "Photos locales Citadium/Courir : 252 (manquantes 171)"
  ],
  "a_activer": [
@@ -235,6 +235,7 @@
   }
  ],
  "revendeurs_actifs": [
+  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -259,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5732,
-  "hors_marques": 1461,
-  "femme_enfant": 1122,
-  "apres": 3149,
+  "avant": 5874,
+  "hors_marques": 1495,
+  "femme_enfant": 1089,
+  "apres": 3290,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
    "hors marques · Ugg · Ugg Tazz ll",
-   "hors marques · Keen · Keen Jasper Split",
-   "femme/enfant · Autry · Wmns Windspin Low Sneaker",
-   "femme/enfant · adidas · Cut Out Bra Medium Support",
-   "hors marques · Justoverthetop · Doudoune légère sans manches Rouge Mali",
-   "hors marques · Deus Ex Machina · Stringer Walk Pant - Dirty White",
-   "hors marques · Pop Trading Company · Pop Hewitt Suit Jacket Coastal Fjord",
-   "hors marques · BENSIMON · Bensimon - Baskets Romy B79 - Marine",
-   "femme/enfant · KEEN · Women's Sparta 2 ESD (Aluminum Toe)  |  Drizzle/Papaya"
+   "hors marques · Home Grown · Home Grown Marker Jacket",
+   "femme/enfant · adidas Originals · x Taqwa Bint Ali Wmns Megaride Mary-Jane Sneaker",
+   "hors marques · Han Kjobenhavn · Cropped Sweatpants",
+   "hors marques · Justoverthetop · Doudoune à capuche Grand Froid Bleu délavé Dakhla",
+   "hors marques · Deus Ex Machina · La Magie Short - Dirty Denim",
+   "hors marques · ARMEDANGELS · LARISAANA",
+   "hors marques · BENSIMON · Bensimon - Baskets Romy B79 - Kaki",
+   "femme/enfant · KEEN · Women's San Jose 6\" Waterproof Boot (Aluminum Toe)  |  Almond/Gum"
   ]
  }
 }
