@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-02T02:40:05",
- "n_actifs": 2012,
- "n_total": 3286,
+ "maj": "2026-12-02T03:40:05",
+ "n_actifs": 2020,
+ "n_total": 3293,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,8 +10,8 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 184,
-  "nike": 121,
-  "nike_total_site": 1227,
+  "nike": 129,
+  "nike_total_site": 1182,
   "footshop": 0,
   "4elementos.com": 200,
   "4elementos.com_total": 488,
@@ -25,10 +25,10 @@
   "smi_shopify_stadiumgoods.com": 14,
   "smi_shopify_thedoublef.com": 7,
   "smi_shopify_thejacketmaker.com": 6,
-  "nuit_carhartt.com": 106,
+  "nuit_carhartt.com": 105,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 96,
+  "nuit_footlocker.fr": 144,
   "nuit_footpatrol.fr": 213,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
@@ -41,8 +41,7 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5806 → 3286 (1496 hors marques, 1024 femme/enfant)",
-  "Liens SMI créés en fin de passage : 10/10",
+  "Filtre marques du cœur + homme/unisexe : 5861 → 3293 (1496 hors marques, 1072 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 171)"
  ],
  "a_activer": [
@@ -261,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5806,
+  "avant": 5861,
   "hors_marques": 1496,
-  "femme_enfant": 1024,
-  "apres": 3286,
+  "femme_enfant": 1072,
+  "apres": 3293,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Nike · Nike P-6000 - Femme Chaussures",
-   "femme/enfant · Nike · Tennis Classics CS",
-   "hors marques · Aspesi · Flow Pants Apparel",
-   "femme/enfant · Guess USA · Women's Vintage Denim Top Light Wash",
-   "hors marques · SC24 · Luggage Tag Hoodie - Jet Black",
-   "hors marques · MP5 · Calot Burgundy / Gold",
-   "femme/enfant · Brixton · Porto Straw Fedora - Natural",
-   "hors marques · 2100 GAZEX · Merci - Drap-Housse En Gaze De Coton - Brun Haussmann",
-   "femme/enfant · KEEN · Women's Koven Waterproof Shoe  |  Magnet/Violet Quartz"
+   "femme/enfant · Nike · Nike Zoom Vomero Plus - Femme Chaussures",
+   "hors marques · Keen · Keen Jasper Split",
+   "hors marques · GR10K · Knit Sweater Apparel",
+   "femme/enfant · Carhartt WIP · W Jens Pant Clark",
+   "hors marques · Deus Ex Machina · Lost Weekend Pant - Washed Indigo",
+   "femme/enfant · Deus Ex Machina · Allusions Pant - Black Rinse Wash",
+   "femme/enfant · Brixton · The Jett Lightweight Cargo Wide Leg Pant - Olive Stone",
+   "hors marques · BENSIMON · Bensimon - Baskets Romy B79 - Kaki",
+   "hors marques · NULL · ATLANTA BRAVES CAP SHADOW '47 FOUNDATION TEE"
   ]
  }
 }
