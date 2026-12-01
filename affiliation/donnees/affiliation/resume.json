@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-01T09:42:01",
- "n_actifs": 1777,
- "n_total": 3055,
+ "maj": "2026-12-01T18:40:06",
+ "n_actifs": 1871,
+ "n_total": 3149,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -9,9 +9,9 @@
  },
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
-  "uniqlo": 51,
-  "nike": 291,
-  "nike_total_site": 4372,
+  "uniqlo": 177,
+  "nike": 164,
+  "nike_total_site": 2978,
   "footshop": 0,
   "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
@@ -31,9 +31,9 @@
   "nuit_footpatrol.fr": 247,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
-  "snipes.com_total": 3652,
+  "snipes.com_total": 3621,
   "solebox.com": 400,
-  "solebox.com_total": 2563,
+  "solebox.com_total": 1752,
   "scrap_revendeurs": 10,
   "tout_scrap": 2500,
   "tout_boutiques": 76
@@ -41,7 +41,8 @@
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
   "4 Elementos : Expecting value: line 1 column 1 (char 0)",
-  "Filtre marques du cœur + homme/unisexe : 5681 → 3055 (1463 hors marques, 1163 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5680 → 3149 (1465 hors marques, 1066 femme/enfant)",
+  "Liens SMI créés en fin de passage : 123/123",
   "Photos locales Citadium/Courir : 194 (manquantes 171)"
  ],
  "a_activer": [
@@ -259,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5681,
-  "hors_marques": 1463,
-  "femme_enfant": 1163,
-  "apres": 3055,
+  "avant": 5680,
+  "hors_marques": 1465,
+  "femme_enfant": 1066,
+  "apres": 3149,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · LEVI'S · Jean LEVI'S 501® '90s",
-   "femme/enfant · Jordan · Jordan Air 11 Retro Low 'Mother's Day' Women's",
-   "femme/enfant · Autry · Wmns Windspin Sneaker",
-   "hors marques · Courreges · Courreges Football Jersey Tank Top",
-   "hors marques · Aries · Aries Aged Column Camo Sweatshort  - Pink",
-   "femme/enfant · Organic Basics · Active Leggings",
-   "femme/enfant · Brixton · Post Playa E-Waist Short - Off White/Blue Tile",
-   "femme/enfant · Our Legacy · Our Legacy Robe Overcoat Onyx Black Tech Sateen",
-   "hors marques · NULL · NEW YORK YANKEES UNDER BAR '47 FOUNDATION TEE"
+   "hors marques · Puma · Puma Caven 2.0 - Homme Chaussures",
+   "femme/enfant · True Religion · Wide Belt Joey Low Rise Short Flap",
+   "hors marques · Ambush · Ballchain T-Shirt Apparel",
+   "hors marques · Slam Jam · Diagonal Yuma Anorak Brown",
+   "hors marques · Aries · Mohair Cable Stripe Sweater Multicolor",
+   "hors marques · Basketcase Gallery · BC Zip-up Hoodie Washed Brown",
+   "femme/enfant · Nude Project · Rally Tee",
+   "hors marques · 2100 GAZEX · Merci x Caramel - Housse De Couette En Gaze De Coton - Blanc De Meudon",
+   "hors marques · KEEN · Men's Koven Waterproof Hiking Shoe  |  Dark Olive/Symphonic Sunset"
   ]
  }
 }
