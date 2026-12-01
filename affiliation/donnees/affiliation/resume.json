@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-02T06:40:06",
- "n_actifs": 2044,
- "n_total": 3323,
+ "maj": "2026-12-02T07:40:06",
+ "n_actifs": 2037,
+ "n_total": 3317,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,7 +10,7 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 184,
-  "nike": 128,
+  "nike": 122,
   "nike_total_site": 1181,
   "footshop": 0,
   "4elementos.com": 200,
@@ -28,21 +28,22 @@
   "nuit_carhartt.com": 111,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 98,
-  "nuit_footpatrol.fr": 236,
+  "nuit_footlocker.fr": 144,
+  "nuit_footpatrol.fr": 235,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
-  "snipes.com_total": 1630,
+  "snipes.com_total": 1599,
   "solebox.com": 400,
-  "solebox.com_total": 1752,
+  "solebox.com_total": 1747,
   "scrap_revendeurs": 10,
   "tout_scrap": 2500,
   "tout_boutiques": 76
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5843 → 3323 (1494 hors marques, 1026 femme/enfant)",
-  "Photos locales Citadium/Courir : 194 (manquantes 171)"
+  "Filtre marques du cœur + homme/unisexe : 5882 → 3317 (1495 hors marques, 1070 femme/enfant)",
+  "Liens SMI créés en fin de passage : 4/4",
+  "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
   {
@@ -260,21 +261,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5843,
-  "hors_marques": 1494,
-  "femme_enfant": 1026,
-  "apres": 3323,
+  "avant": 5882,
+  "hors_marques": 1495,
+  "femme_enfant": 1070,
+  "apres": 3317,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Nike · Nike P-6000 - Femme Chaussures",
-   "femme/enfant · Nike · Tennis Classics CS",
-   "hors marques · Aspesi · Flow Pants Apparel",
-   "femme/enfant · Guess USA · Women's Vintage Denim Top Light Wash",
-   "hors marques · SC24 · Luggage Tag Hoodie - Jet Black",
-   "hors marques · MP5 · Calot Burgundy / Gold",
-   "femme/enfant · Brixton · Porto Straw Fedora - Natural",
-   "hors marques · 2100 GAZEX · Merci - Drap-Housse En Gaze De Coton - Brun Haussmann",
-   "femme/enfant · KEEN · Women's Koven Waterproof Shoe  |  Magnet/Violet Quartz"
+   "femme/enfant · Nike · Nike Air Max Tuned 1 Tartan - Femme Chaussures",
+   "femme/enfant · adidas · adidas Originals Handball Spezial Women's",
+   "hors marques · UNDERCOVER · Pants Apparel",
+   "femme/enfant · Nike · Nike WMNS Air Footscape Woven",
+   "hors marques · 032c · 032c ''PLEASE, STEAM'' OVERSIZED SHIRT",
+   "hors marques · Deus Womens · Memorial Day Run Jacket - Poinsettia Red",
+   "femme/enfant · NUDE PROJECT · Type Shit Tee Grey",
+   "hors marques · SOCQUE · Socque - Slipper Lucca - Camel",
+   "femme/enfant · KEEN · Women's Sparta 2 ESD (Aluminum Toe)  |  Drizzle/Papaya"
   ]
  }
 }
