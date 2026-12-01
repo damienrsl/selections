@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-02T04:40:05",
- "n_actifs": 2051,
- "n_total": 3324,
+ "maj": "2026-12-02T05:40:06",
+ "n_actifs": 2044,
+ "n_total": 3317,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,7 +10,7 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 184,
-  "nike": 137,
+  "nike": 128,
   "nike_total_site": 1183,
   "footshop": 0,
   "4elementos.com": 200,
@@ -41,8 +41,7 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5844 → 3324 (1494 hors marques, 1026 femme/enfant)",
-  "Liens SMI créés en fin de passage : 20/20",
+  "Filtre marques du cœur + homme/unisexe : 5835 → 3317 (1494 hors marques, 1024 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 171)"
  ],
  "a_activer": [
@@ -261,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5844,
+  "avant": 5835,
   "hors_marques": 1494,
-  "femme_enfant": 1026,
-  "apres": 3324,
+  "femme_enfant": 1024,
+  "apres": 3317,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · On · On Cloudtilt Remix - Femme Chaussures",
+   "femme/enfant · On · On Cloudtilt - Femme Chaussures",
    "femme/enfant · Nike · Tennis Classics CS",
-   "hors marques · Aspesi · Flow Pants Apparel",
-   "femme/enfant · Guess USA · Women's Vintage Denim Top Light Wash",
-   "hors marques · SC24 · Luggage Tag Hoodie - Jet Black",
-   "hors marques · MP5 · Calot Burgundy / Gold",
-   "femme/enfant · Brixton · Porto Straw Fedora - Natural",
-   "hors marques · 2100 GAZEX · Merci - Drap-Housse En Gaze De Coton - Brun Haussmann",
-   "femme/enfant · KEEN · Women's Koven Waterproof Shoe  |  Magnet/Violet Quartz"
+   "hors marques · Ambush · Scholarship Longsleeve Apparel",
+   "hors marques · OAMC Peacemaker · Men's Combat Shorts Ice Flow",
+   "hors marques · Aries · Aries Aged Temple Camo Sweat - Desert",
+   "hors marques · Connie Costas · Bitch Beanie Black",
+   "femme/enfant · Nude Project · Rally Mesh Long-Sleeve Tee Ash",
+   "hors marques · Momoni · Momoni - Pantalon Jacques - Beige",
+   "hors marques · KEEN · Men's PNW Hoodie  |  Olivine"
   ]
  }
 }
