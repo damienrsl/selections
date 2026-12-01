@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-02T01:40:06",
- "n_actifs": 1998,
- "n_total": 3272,
+ "maj": "2026-12-02T02:40:05",
+ "n_actifs": 2012,
+ "n_total": 3286,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -9,9 +9,9 @@
  },
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
-  "uniqlo": 177,
-  "nike": 104,
-  "nike_total_site": 1262,
+  "uniqlo": 184,
+  "nike": 121,
+  "nike_total_site": 1227,
   "footshop": 0,
   "4elementos.com": 200,
   "4elementos.com_total": 488,
@@ -41,7 +41,8 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5782 → 3272 (1496 hors marques, 1014 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5806 → 3286 (1496 hors marques, 1024 femme/enfant)",
+  "Liens SMI créés en fin de passage : 10/10",
   "Photos locales Citadium/Courir : 194 (manquantes 171)"
  ],
  "a_activer": [
@@ -260,21 +261,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5782,
+  "avant": 5806,
   "hors_marques": 1496,
-  "femme_enfant": 1014,
-  "apres": 3272,
+  "femme_enfant": 1024,
+  "apres": 3286,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · On · On Cloudtilt Remix - Femme Chaussures",
-   "femme/enfant · Nike · Sportswear Chill Knit Rib Full-Zip Cardigan",
-   "femme/enfant · Autry · Wmns Windspin Low Pony Nylon Sneaker",
-   "hors marques · OAMC Peacemaker · Padded Waistbag Ice Flow",
-   "hors marques · Brain Dead · Brain Dead Skull Climber Short - Natural",
-   "hors marques · Awake NY · Canvas Logo Messenger Bag Camo",
-   "femme/enfant · KUNDO · K- 56 Eta Raw Uncut Diamond Ring",
-   "hors marques · Merci · Merci - Housse Canapé Convertible - Bleu Pétrole",
-   "femme/enfant · KEEN · Women's UNEEK 360 Sneaker  |  Vapor/Star White"
+   "femme/enfant · Nike · Nike P-6000 - Femme Chaussures",
+   "femme/enfant · Nike · Tennis Classics CS",
+   "hors marques · Aspesi · Flow Pants Apparel",
+   "femme/enfant · Guess USA · Women's Vintage Denim Top Light Wash",
+   "hors marques · SC24 · Luggage Tag Hoodie - Jet Black",
+   "hors marques · MP5 · Calot Burgundy / Gold",
+   "femme/enfant · Brixton · Porto Straw Fedora - Natural",
+   "hors marques · 2100 GAZEX · Merci - Drap-Housse En Gaze De Coton - Brun Haussmann",
+   "femme/enfant · KEEN · Women's Koven Waterproof Shoe  |  Magnet/Violet Quartz"
   ]
  }
 }
