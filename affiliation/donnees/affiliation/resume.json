@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-01T18:40:06",
- "n_actifs": 1871,
- "n_total": 3149,
+ "maj": "2026-12-01T19:40:06",
+ "n_actifs": 2047,
+ "n_total": 3320,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,10 +10,11 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 177,
-  "nike": 164,
-  "nike_total_site": 2978,
+  "nike": 117,
+  "nike_total_site": 1438,
   "footshop": 0,
-  "4elementos.com": 0,
+  "4elementos.com": 200,
+  "4elementos.com_total": 489,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -24,11 +25,11 @@
   "smi_shopify_stadiumgoods.com": 14,
   "smi_shopify_thedoublef.com": 7,
   "smi_shopify_thejacketmaker.com": 6,
-  "nuit_carhartt.com": 110,
+  "nuit_carhartt.com": 105,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
   "nuit_footlocker.fr": 96,
-  "nuit_footpatrol.fr": 247,
+  "nuit_footpatrol.fr": 240,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
   "snipes.com_total": 3621,
@@ -40,9 +41,8 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "4 Elementos : Expecting value: line 1 column 1 (char 0)",
-  "Filtre marques du cœur + homme/unisexe : 5680 → 3149 (1465 hors marques, 1066 femme/enfant)",
-  "Liens SMI créés en fin de passage : 123/123",
+  "Filtre marques du cœur + homme/unisexe : 5821 → 3320 (1492 hors marques, 1009 femme/enfant)",
+  "Liens SMI créés en fin de passage : 2/2",
   "Photos locales Citadium/Courir : 194 (manquantes 171)"
  ],
  "a_activer": [
@@ -236,6 +236,7 @@
   }
  ],
  "revendeurs_actifs": [
+  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -260,21 +261,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5680,
-  "hors_marques": 1465,
-  "femme_enfant": 1066,
-  "apres": 3149,
+  "avant": 5821,
+  "hors_marques": 1492,
+  "femme_enfant": 1009,
+  "apres": 3320,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "hors marques · Puma · Puma Caven 2.0 - Homme Chaussures",
-   "femme/enfant · True Religion · Wide Belt Joey Low Rise Short Flap",
-   "hors marques · Ambush · Ballchain T-Shirt Apparel",
-   "hors marques · Slam Jam · Diagonal Yuma Anorak Brown",
-   "hors marques · Aries · Mohair Cable Stripe Sweater Multicolor",
-   "hors marques · Basketcase Gallery · BC Zip-up Hoodie Washed Brown",
-   "femme/enfant · Nude Project · Rally Tee",
-   "hors marques · 2100 GAZEX · Merci x Caramel - Housse De Couette En Gaze De Coton - Blanc De Meudon",
-   "hors marques · KEEN · Men's Koven Waterproof Hiking Shoe  |  Dark Olive/Symphonic Sunset"
+   "femme/enfant · Timberland · Timberland 3 Eye Authentic Boat Shoe Women's",
+   "hors marques · 2Y STUDIOS · Adrik Basic Baggy Jeans",
+   "hors marques · Aspesi · Sem II Shirt Microstripe Apparel",
+   "femme/enfant · Our Legacy · Women's Cami Tank Top Washed",
+   "femme/enfant · GANNI A/S · Stripe Cotton Pleated Mini Skirt",
+   "hors marques · Magic Castles · Crochet Knit Shirt Cacao Gradien",
+   "femme/enfant · lemontsaintmichel.fr · GIGI – CARDIGAN",
+   "hors marques · Trunk · Trunk Duke Cotton 5 Pocket Trousers: Navy",
+   "femme/enfant · KEEN · Women's UNEEK 360 Sneaker  |  Vapor/Star White"
   ]
  }
 }
