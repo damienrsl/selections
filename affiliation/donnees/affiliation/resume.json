@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-01T23:40:06",
- "n_actifs": 2001,
- "n_total": 3275,
+ "maj": "2026-12-02T00:40:07",
+ "n_actifs": 1993,
+ "n_total": 3267,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,7 +10,7 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 177,
-  "nike": 114,
+  "nike": 101,
   "nike_total_site": 1377,
   "footshop": 0,
   "4elementos.com": 200,
@@ -32,7 +32,7 @@
   "nuit_footpatrol.fr": 213,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
-  "snipes.com_total": 3621,
+  "snipes.com_total": 1630,
   "solebox.com": 400,
   "solebox.com_total": 1752,
   "scrap_revendeurs": 10,
@@ -41,8 +41,7 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5792 → 3275 (1496 hors marques, 1021 femme/enfant)",
-  "Liens SMI créés en fin de passage : 1/1",
+  "Filtre marques du cœur + homme/unisexe : 5779 → 3267 (1494 hors marques, 1018 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 171)"
  ],
  "a_activer": [
@@ -261,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5792,
-  "hors_marques": 1496,
-  "femme_enfant": 1021,
-  "apres": 3275,
+  "avant": 5779,
+  "hors_marques": 1494,
+  "femme_enfant": 1018,
+  "apres": 3267,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
    "femme/enfant · Nike · Nike V5 Rnr - Femme Chaussures",
-   "femme/enfant · Converse · Chuck Taylor All Star Lift",
-   "hors marques · Aspesi · Flow Pants Apparel",
-   "hors marques · OAMC Peacemaker · Men's Long Liner Ice Flow",
-   "hors marques · Aries · Aries Aged Temple Camo Sweatshort - Desert",
-   "hors marques · MP5 · Calot Black / Black",
-   "femme/enfant · Nude Project · Rally Tee",
-   "hors marques · 2100 GAZEX · Merci x Caramel - Housse De Couette En Gaze De Coton - Rose De Bagatelle",
-   "hors marques · KEEN · Men's PNW Hoodie  |  Black"
+   "femme/enfant · Smoke Rise · PANTS Relaxed Utility Pants",
+   "femme/enfant · Autry · Wmns Windspin Sneaker",
+   "hors marques · Phipps · Treescape Blanket Multicolor",
+   "hors marques · 247 · 247 Technical Cargo Pant - Terrain",
+   "hors marques · MP5 · Calot Grey / White",
+   "hors marques · YEHUAFAN · Brushed Wool Coat",
+   "hors marques · 2100 GAZEX · Merci - Drap-Housse En Gaze De Coton - Brun Haussmann",
+   "femme/enfant · KEEN · Women's Koven Waterproof Boot  |  Chipmunk/Violet Quartz"
   ]
  }
 }
