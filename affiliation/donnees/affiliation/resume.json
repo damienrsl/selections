@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-01T21:40:06",
- "n_actifs": 2012,
- "n_total": 3285,
+ "maj": "2026-12-01T22:40:06",
+ "n_actifs": 2041,
+ "n_total": 3315,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,8 +10,8 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 177,
-  "nike": 114,
-  "nike_total_site": 1396,
+  "nike": 112,
+  "nike_total_site": 1372,
   "footshop": 0,
   "4elementos.com": 200,
   "4elementos.com_total": 489,
@@ -25,10 +25,10 @@
   "smi_shopify_stadiumgoods.com": 14,
   "smi_shopify_thedoublef.com": 7,
   "smi_shopify_thejacketmaker.com": 6,
-  "nuit_carhartt.com": 105,
+  "nuit_carhartt.com": 106,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 96,
+  "nuit_footlocker.fr": 144,
   "nuit_footpatrol.fr": 213,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
@@ -41,7 +41,8 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5791 → 3285 (1490 hors marques, 1016 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5838 → 3315 (1503 hors marques, 1020 femme/enfant)",
+  "Liens SMI créés en fin de passage : 18/18",
   "Photos locales Citadium/Courir : 194 (manquantes 171)"
  ],
  "a_activer": [
@@ -260,21 +261,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5791,
-  "hors_marques": 1490,
-  "femme_enfant": 1016,
-  "apres": 3285,
+  "avant": 5838,
+  "hors_marques": 1503,
+  "femme_enfant": 1020,
+  "apres": 3315,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Nike · Nike V5 Rnr - Femme Chaussures",
-   "femme/enfant · Converse · Chuck Taylor All Star Lift",
-   "hors marques · Aspesi · Bowl Shorts Apparel",
-   "hors marques · OAMC Peacemaker · Padded Waistbag Ice Flow",
-   "hors marques · Coming Of Age · Coming Of Age Short Sleeve Hoodie - White",
-   "hors marques · MP5 · Calot Grey / White",
-   "femme/enfant · Brixton · Porto Straw Fedora - Natural",
-   "hors marques · 2100 GAZEX · Merci x Caramel - Drap-Housse En Gaze De Coton - Gris Fusain",
-   "femme/enfant · KEEN · Women's Vista Energy (Carbon Toe)  |  Magnet/Rhubarb"
+   "femme/enfant · Nike · Nike P-6000 - Femme Chaussures",
+   "femme/enfant · Nike · Sportswear Chill Knit Rib Full-Zip Cardigan",
+   "hors marques · GR10K · Replicated Pants Apparel",
+   "femme/enfant · Nike · Women's Mid-Rise Pleated Skirt Chalk",
+   "hors marques · Aries · Aries Aged Temple Camo Sweat - Desert",
+   "hors marques · MP5 · Calot Black / Black",
+   "hors marques · CLAE · MONROE VENICE",
+   "hors marques · 2100 GAZEX · Merci x Caramel - Housse De Couette En Gaze De Coton - Blanc De Meudon",
+   "hors marques · KEEN · Men's Koven Waterproof Hiking Boot  |  Bison/Mars Red"
   ]
  }
 }
