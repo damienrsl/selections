@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-02T05:40:06",
+ "maj": "2026-12-02T06:40:06",
  "n_actifs": 2044,
- "n_total": 3317,
+ "n_total": 3323,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,7 +11,7 @@
  "sources": {
   "uniqlo": 184,
   "nike": 128,
-  "nike_total_site": 1183,
+  "nike_total_site": 1181,
   "footshop": 0,
   "4elementos.com": 200,
   "4elementos.com_total": 488,
@@ -25,10 +25,10 @@
   "smi_shopify_stadiumgoods.com": 14,
   "smi_shopify_thedoublef.com": 7,
   "smi_shopify_thejacketmaker.com": 6,
-  "nuit_carhartt.com": 105,
+  "nuit_carhartt.com": 111,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 96,
+  "nuit_footlocker.fr": 98,
   "nuit_footpatrol.fr": 236,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
@@ -41,7 +41,7 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5835 → 3317 (1494 hors marques, 1024 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5843 → 3323 (1494 hors marques, 1026 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 171)"
  ],
  "a_activer": [
@@ -260,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5835,
+  "avant": 5843,
   "hors_marques": 1494,
-  "femme_enfant": 1024,
-  "apres": 3317,
+  "femme_enfant": 1026,
+  "apres": 3323,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · On · On Cloudtilt - Femme Chaussures",
+   "femme/enfant · Nike · Nike P-6000 - Femme Chaussures",
    "femme/enfant · Nike · Tennis Classics CS",
-   "hors marques · Ambush · Scholarship Longsleeve Apparel",
-   "hors marques · OAMC Peacemaker · Men's Combat Shorts Ice Flow",
-   "hors marques · Aries · Aries Aged Temple Camo Sweat - Desert",
-   "hors marques · Connie Costas · Bitch Beanie Black",
-   "femme/enfant · Nude Project · Rally Mesh Long-Sleeve Tee Ash",
-   "hors marques · Momoni · Momoni - Pantalon Jacques - Beige",
-   "hors marques · KEEN · Men's PNW Hoodie  |  Olivine"
+   "hors marques · Aspesi · Flow Pants Apparel",
+   "femme/enfant · Guess USA · Women's Vintage Denim Top Light Wash",
+   "hors marques · SC24 · Luggage Tag Hoodie - Jet Black",
+   "hors marques · MP5 · Calot Burgundy / Gold",
+   "femme/enfant · Brixton · Porto Straw Fedora - Natural",
+   "hors marques · 2100 GAZEX · Merci - Drap-Housse En Gaze De Coton - Brun Haussmann",
+   "femme/enfant · KEEN · Women's Koven Waterproof Shoe  |  Magnet/Violet Quartz"
   ]
  }
 }
