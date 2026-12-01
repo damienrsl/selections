@@ -1,20 +1,19 @@
 {
- "maj": "2026-12-01T05:40:05",
- "n_actifs": 1952,
- "n_total": 3230,
+ "maj": "2026-12-01T09:42:01",
+ "n_actifs": 1777,
+ "n_total": 3055,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
-  "publiques": 576
+  "publiques": 575
  },
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 51,
-  "nike": 290,
-  "nike_total_site": 4386,
+  "nike": 291,
+  "nike_total_site": 4372,
   "footshop": 0,
-  "4elementos.com": 200,
-  "4elementos.com_total": 491,
+  "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -26,24 +25,24 @@
   "smi_shopify_thedoublef.com": 7,
   "smi_shopify_thejacketmaker.com": 6,
   "nuit_carhartt.com": 110,
-  "nuit_citadium.com": 250,
+  "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
   "nuit_footlocker.fr": 96,
-  "nuit_footpatrol.fr": 245,
+  "nuit_footpatrol.fr": 247,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
-  "snipes.com_total": 3673,
+  "snipes.com_total": 3652,
   "solebox.com": 400,
-  "solebox.com_total": 2574,
+  "solebox.com_total": 2563,
   "scrap_revendeurs": 10,
   "tout_scrap": 2500,
   "tout_boutiques": 76
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5877 → 3230 (1486 hors marques, 1161 femme/enfant)",
-  "Liens SMI créés en fin de passage : 1/1",
-  "Photos locales Citadium/Courir : 203 (manquantes 171)"
+  "4 Elementos : Expecting value: line 1 column 1 (char 0)",
+  "Filtre marques du cœur + homme/unisexe : 5681 → 3055 (1463 hors marques, 1163 femme/enfant)",
+  "Photos locales Citadium/Courir : 194 (manquantes 171)"
  ],
  "a_activer": [
   {
@@ -236,7 +235,6 @@
   }
  ],
  "revendeurs_actifs": [
-  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -261,21 +259,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5877,
-  "hors_marques": 1486,
-  "femme_enfant": 1161,
-  "apres": 3230,
+  "avant": 5681,
+  "hors_marques": 1463,
+  "femme_enfant": 1163,
+  "apres": 3055,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · ADIDAS · Veste ADIDAS ",
-   "femme/enfant · Clarks Originals · Clarks Originals Wallabee Women's",
-   "hors marques · Off-White · Diagonal Full Zip Hoodie",
-   "femme/enfant · Reebok · Women's Lawn Club T-Shirt",
-   "femme/enfant · Chaco · Chaco Women's Lowdown Sandals - Teal Rose",
-   "hors marques · Organic Basics · Track Zip Jacket",
-   "hors marques · ARMEDANGELS · VAESSAA",
-   "hors marques · Margaret Howell · Margaret Howell MHL Graphic Striped Crew Black / Charcoal",
-   "hors marques · NULL · LOS ANGELES DODGERS HEATER '47 FOUNDATION TEE"
+   "femme/enfant · LEVI'S · Jean LEVI'S 501® '90s",
+   "femme/enfant · Jordan · Jordan Air 11 Retro Low 'Mother's Day' Women's",
+   "femme/enfant · Autry · Wmns Windspin Sneaker",
+   "hors marques · Courreges · Courreges Football Jersey Tank Top",
+   "hors marques · Aries · Aries Aged Column Camo Sweatshort  - Pink",
+   "femme/enfant · Organic Basics · Active Leggings",
+   "femme/enfant · Brixton · Post Playa E-Waist Short - Off White/Blue Tile",
+   "femme/enfant · Our Legacy · Our Legacy Robe Overcoat Onyx Black Tech Sateen",
+   "hors marques · NULL · NEW YORK YANKEES UNDER BAR '47 FOUNDATION TEE"
   ]
  }
 }
