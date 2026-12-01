@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-02T07:40:06",
- "n_actifs": 2037,
- "n_total": 3317,
+ "maj": "2026-12-02T08:40:06",
+ "n_actifs": 2036,
+ "n_total": 3315,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,8 +10,8 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 184,
-  "nike": 122,
-  "nike_total_site": 1181,
+  "nike": 126,
+  "nike_total_site": 1183,
   "footshop": 0,
   "4elementos.com": 200,
   "4elementos.com_total": 488,
@@ -25,11 +25,11 @@
   "smi_shopify_stadiumgoods.com": 14,
   "smi_shopify_thedoublef.com": 7,
   "smi_shopify_thejacketmaker.com": 6,
-  "nuit_carhartt.com": 111,
+  "nuit_carhartt.com": 110,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 144,
-  "nuit_footpatrol.fr": 235,
+  "nuit_footlocker.fr": 92,
+  "nuit_footpatrol.fr": 230,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
   "snipes.com_total": 1599,
@@ -41,8 +41,7 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5882 → 3317 (1495 hors marques, 1070 femme/enfant)",
-  "Liens SMI créés en fin de passage : 4/4",
+  "Filtre marques du cœur + homme/unisexe : 5828 → 3315 (1491 hors marques, 1022 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -261,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5882,
-  "hors_marques": 1495,
-  "femme_enfant": 1070,
-  "apres": 3317,
+  "avant": 5828,
+  "hors_marques": 1491,
+  "femme_enfant": 1022,
+  "apres": 3315,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Nike · Nike Air Max Tuned 1 Tartan - Femme Chaussures",
-   "femme/enfant · adidas · adidas Originals Handball Spezial Women's",
-   "hors marques · UNDERCOVER · Pants Apparel",
-   "femme/enfant · Nike · Nike WMNS Air Footscape Woven",
-   "hors marques · 032c · 032c ''PLEASE, STEAM'' OVERSIZED SHIRT",
-   "hors marques · Deus Womens · Memorial Day Run Jacket - Poinsettia Red",
-   "femme/enfant · NUDE PROJECT · Type Shit Tee Grey",
-   "hors marques · SOCQUE · Socque - Slipper Lucca - Camel",
-   "femme/enfant · KEEN · Women's Sparta 2 ESD (Aluminum Toe)  |  Drizzle/Papaya"
+   "femme/enfant · adidas · adidas Handball Spezial Loafer - Femme Chaussures",
+   "hors marques · Halo · SABER JACKET 2.0",
+   "femme/enfant · Autry · Wmns Windspin Sneaker",
+   "femme/enfant · Guess USA · Women's Crackle Denim Dress Dark Brown Earth",
+   "femme/enfant · OperaSport ApS · Victoria Ruched Dress",
+   "hors marques · MP5 · Calot Cream / Silver",
+   "femme/enfant · Brixton · Porto Straw Fedora - Natural",
+   "hors marques · 2100 GAZEX · Merci x Caramel - Housse De Couette En Gaze De Coton - Gris Fusain",
+   "hors marques · KEEN · Men's Koven Waterproof Hiking Shoe  |  Dark Olive/Symphonic Sunset"
   ]
  }
 }
