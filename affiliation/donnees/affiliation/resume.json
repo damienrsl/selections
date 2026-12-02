@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-02T22:40:06",
- "n_actifs": 1861,
- "n_total": 3137,
+ "maj": "2026-12-02T23:40:05",
+ "n_actifs": 1864,
+ "n_total": 3140,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,7 +11,7 @@
  "sources": {
   "uniqlo": 173,
   "nike": 125,
-  "nike_total_site": 1185,
+  "nike_total_site": 1186,
   "footshop": 0,
   "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
@@ -41,8 +41,7 @@
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
   "4 Elementos : Expecting value: line 1 column 1 (char 0)",
-  "Filtre marques du cœur + homme/unisexe : 5623 → 3137 (1462 hors marques, 1024 femme/enfant)",
-  "Liens SMI créés en fin de passage : 7/7",
+  "Filtre marques du cœur + homme/unisexe : 5623 → 3140 (1459 hors marques, 1024 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -261,20 +260,20 @@
  ],
  "filtres": {
   "avant": 5623,
-  "hors_marques": 1462,
+  "hors_marques": 1459,
   "femme_enfant": 1024,
-  "apres": 3137,
+  "apres": 3140,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Nike · Nike Shox Z Calistra Women's",
-   "femme/enfant · Karl Kani · Prime Runner 2 Enfants",
-   "hors marques · Phipps · Born To Be Free T Apparel",
-   "hors marques · PUMA · PUMA Mostro Camo Black / Cast Iron",
-   "hors marques · SC24 · Luggage Tag T-Shirt - Antique White",
-   "hors marques · CDG Play · CT70 Hi Big Heart Grey",
-   "hors marques · Wax London · Naples - Grey Marl Diamond Stripe Knitted Polo",
-   "hors marques · Merci · Merci - Housse Canapé Convertible - Bleu Pétrole",
-   "hors marques · KEEN · Men's Koven Waterproof Hiking Shoe  |  Dark Olive/Symphonic Sunset"
+   "femme/enfant · Nike · Nike Vomero Premium Women's",
+   "hors marques · Pegador · Troy Plissee Summer Shirt",
+   "femme/enfant · Autry · Wmns Windspin Low Sneaker",
+   "hors marques · PUMA · PUMA Talon OG Lime Pow",
+   "hors marques · Asphaltgold · Asphaltgold Knitted Shorts",
+   "hors marques · The Attico · The Attico Devon Mule 115mm - Raso Pink",
+   "hors marques · Wax London · Sam - Bottle Green Textured Waffle Shorts",
+   "hors marques · Trunk · Trunk Welbeck Flat Front Cotton Trousers: Navy",
+   "femme/enfant · KEEN · Women's UNEEK 360 Sneaker  |  Vapor/Star White"
   ]
  }
 }
