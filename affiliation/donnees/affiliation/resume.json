@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-03T02:40:06",
- "n_actifs": 2047,
- "n_total": 3323,
+ "maj": "2026-12-03T03:40:06",
+ "n_actifs": 1874,
+ "n_total": 3149,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -13,8 +13,7 @@
   "nike": 126,
   "nike_total_site": 1173,
   "footshop": 0,
-  "4elementos.com": 200,
-  "4elementos.com_total": 320,
+  "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -25,10 +24,10 @@
   "smi_shopify_stadiumgoods.com": 14,
   "smi_shopify_thedoublef.com": 7,
   "smi_shopify_thejacketmaker.com": 6,
-  "nuit_carhartt.com": 107,
+  "nuit_carhartt.com": 106,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 192,
+  "nuit_footlocker.fr": 96,
   "nuit_footpatrol.fr": 240,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
@@ -41,8 +40,8 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5923 → 3323 (1475 hors marques, 1125 femme/enfant)",
-  "Liens SMI créés en fin de passage : 42/42",
+  "4 Elementos : ",
+  "Filtre marques du cœur + homme/unisexe : 5626 → 3149 (1453 hors marques, 1024 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -236,7 +235,6 @@
   }
  ],
  "revendeurs_actifs": [
-  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -261,21 +259,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5923,
-  "hors_marques": 1475,
-  "femme_enfant": 1125,
-  "apres": 3323,
+  "avant": 5626,
+  "hors_marques": 1453,
+  "femme_enfant": 1024,
+  "apres": 3149,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · adidas · adidas Superstar II - Femme Chaussures",
-   "hors marques · PUMA · PUMA Cell Geo 1",
-   "femme/enfant · Nike · Wmns Air Max TL 2.5 \"Bred\" Sneaker",
-   "femme/enfant · Nike · W Air Max Craze",
-   "hors marques · 247 · 247 Tote Bag - Black",
-   "hors marques · Deus Ex Machina · Hear & Now Stripe Pant - Gravel Grey",
-   "femme/enfant · Nisolo · Lidia Whipstitch Loafer Lilac",
-   "hors marques · BENSIMON · Bensimon - Baskets Romy B79 - Kaki",
-   "femme/enfant · KEEN · Women's San Jose 6\" Boot (Soft Toe)  |  Gingerbread/Off White"
+   "femme/enfant · Nike · Nike Air Rift Women's",
+   "hors marques · Pegador · Jovren Structured Shirt Washed",
+   "hors marques · Aspesi · Bruce Shirt Apparel",
+   "hors marques · Très Bien · TRÈS BIEN everywear Shopper XL Technical Nylon Print",
+   "hors marques · Soulland · Soulland Eden Polo T-Shirt - Grey",
+   "hors marques · The Attico · The Attico Devon Mule 115mm - Raso Pink",
+   "hors marques · Wax London · Kurt - Black Washed Linen Shorts",
+   "hors marques · Trunk · Trunk Duke Cotton 5 Pocket Trousers: Navy",
+   "hors marques · KEEN · Men's Koven Waterproof Hiking Shoe  |  Dark Olive/Symphonic Sunset"
   ]
  }
 }
