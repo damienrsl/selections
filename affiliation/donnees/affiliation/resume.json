@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-02T23:40:05",
- "n_actifs": 1864,
- "n_total": 3140,
+ "maj": "2026-12-03T00:40:04",
+ "n_actifs": 2028,
+ "n_total": 3304,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,10 +10,11 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 173,
-  "nike": 125,
-  "nike_total_site": 1186,
+  "nike": 126,
+  "nike_total_site": 1188,
   "footshop": 0,
-  "4elementos.com": 0,
+  "4elementos.com": 200,
+  "4elementos.com_total": 486,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -27,8 +28,8 @@
   "nuit_carhartt.com": 107,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 96,
-  "nuit_footpatrol.fr": 236,
+  "nuit_footlocker.fr": 192,
+  "nuit_footpatrol.fr": 240,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
   "snipes.com_total": 1668,
@@ -40,8 +41,8 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "4 Elementos : Expecting value: line 1 column 1 (char 0)",
-  "Filtre marques du cœur + homme/unisexe : 5623 → 3140 (1459 hors marques, 1024 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5924 → 3304 (1492 hors marques, 1128 femme/enfant)",
+  "Liens SMI créés en fin de passage : 2/2",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -235,6 +236,7 @@
   }
  ],
  "revendeurs_actifs": [
+  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -259,21 +261,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5623,
-  "hors_marques": 1459,
-  "femme_enfant": 1024,
-  "apres": 3140,
+  "avant": 5924,
+  "hors_marques": 1492,
+  "femme_enfant": 1128,
+  "apres": 3304,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Nike · Nike Vomero Premium Women's",
-   "hors marques · Pegador · Troy Plissee Summer Shirt",
-   "femme/enfant · Autry · Wmns Windspin Low Sneaker",
-   "hors marques · PUMA · PUMA Talon OG Lime Pow",
-   "hors marques · Asphaltgold · Asphaltgold Knitted Shorts",
-   "hors marques · The Attico · The Attico Devon Mule 115mm - Raso Pink",
-   "hors marques · Wax London · Sam - Bottle Green Textured Waffle Shorts",
-   "hors marques · Trunk · Trunk Welbeck Flat Front Cotton Trousers: Navy",
-   "femme/enfant · KEEN · Women's UNEEK 360 Sneaker  |  Vapor/Star White"
+   "hors marques · Street · Street Cartel Russo - Homme Pantalons",
+   "femme/enfant · Salomon · Salomon RX Marie-Jeanne Women's",
+   "hors marques · Daily Paper · Monogram Relaxed Shorts Apparel",
+   "hors marques · Sefr · Sefr Dayot Shirt",
+   "hors marques · 247 · 247 Mission Pant - Black",
+   "hors marques · Organic Basics · Core Sleep Poplin Shorts",
+   "femme/enfant · Brixton · Odessa Cowboy Hat - Natural",
+   "hors marques · RIER · Rier Denim Trousers Anthracite",
+   "femme/enfant · KEEN · Women's San Jose 6\" Waterproof Boot (Aluminum Toe)  |  Almond/Gum"
   ]
  }
 }
