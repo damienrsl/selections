@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-02T13:40:06",
- "n_actifs": 1880,
- "n_total": 3156,
+ "maj": "2026-12-02T14:40:05",
+ "n_actifs": 2041,
+ "n_total": 3317,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -13,7 +13,8 @@
   "nike": 126,
   "nike_total_site": 1188,
   "footshop": 0,
-  "4elementos.com": 0,
+  "4elementos.com": 200,
+  "4elementos.com_total": 487,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -31,7 +32,7 @@
   "nuit_footpatrol.fr": 234,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
-  "snipes.com_total": 1599,
+  "snipes.com_total": 1580,
   "solebox.com": 400,
   "solebox.com_total": 1747,
   "scrap_revendeurs": 10,
@@ -40,9 +41,7 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "4 Elementos : Expecting value: line 1 column 1 (char 0)",
-  "Filtre marques du cœur + homme/unisexe : 5633 → 3156 (1457 hors marques, 1020 femme/enfant)",
-  "Liens SMI créés en fin de passage : 2/2",
+  "Filtre marques du cœur + homme/unisexe : 5833 → 3317 (1490 hors marques, 1026 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -236,6 +235,7 @@
   }
  ],
  "revendeurs_actifs": [
+  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -260,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5633,
-  "hors_marques": 1457,
-  "femme_enfant": 1020,
-  "apres": 3156,
+  "avant": 5833,
+  "hors_marques": 1490,
+  "femme_enfant": 1026,
+  "apres": 3317,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Nike · Nike Shox Z Calistra Women's",
-   "hors marques · Karl Kani · Cursive Varsity Crochet Boxy T-Shirt",
-   "hors marques · Daily Paper · Garment Wash Pants Apparel",
-   "hors marques · Très Bien · TRÈS BIEN everywear Shopper XL Technical Nylon Print",
-   "hors marques · Soulland · Soulland Eden Polo T-Shirt - Grey",
-   "hors marques · The Attico · The Attico Devon Mule 115mm - Raso Pink",
-   "hors marques · Wax London · Kurt - Black Washed Linen Shorts",
-   "hors marques · Trunk · Trunk Duke Cotton 5 Pocket Trousers: Navy",
-   "hors marques · KEEN · Men's Koven Waterproof Hiking Shoe  |  Dark Olive/Symphonic Sunset"
+   "femme/enfant · Nike · Nike P-6000 - Femme Chaussures",
+   "femme/enfant · True Religion · Wide Belt Joey Low Rise Short Flap",
+   "hors marques · Sunnei · Compact Jersey Buco Hoodie Apparel",
+   "femme/enfant · Guess USA · Women's Vintage Denim Top Light Wash",
+   "hors marques · OAMC Peacemaker · Men's Tech Coat Sunflower",
+   "hors marques · MP5 · Calot Beige / White",
+   "hors marques · CLAE · MONROE VENICE",
+   "hors marques · 2100 GAZEX · Merci x Caramel - Drap-Housse En Gaze De Coton - Blanc De Meudon",
+   "hors marques · KEEN · Men's Hike More Hoodie  |  Blue Spruce"
   ]
  }
 }
