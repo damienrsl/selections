@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-02T14:40:05",
- "n_actifs": 2041,
- "n_total": 3317,
+ "maj": "2026-12-02T15:40:40",
+ "n_actifs": 1779,
+ "n_total": 3055,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -9,12 +9,10 @@
  },
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
-  "uniqlo": 184,
-  "nike": 126,
-  "nike_total_site": 1188,
+  "uniqlo": 173,
+  "nike": 0,
   "footshop": 0,
-  "4elementos.com": 200,
-  "4elementos.com_total": 487,
+  "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -40,8 +38,11 @@
   "tout_boutiques": 76
  },
  "notes": [
-  "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5833 → 3317 (1490 hors marques, 1026 femme/enfant)",
+  "Nike : Connection reset by 5.223.39.238 port 22\nConnection closed by UNKNOWN port 65535",
+  "Footshop/Diggeur : The read operation timed out",
+  "4 Elementos : Connection reset by 5.223.39.238 port 22\nConnection closed by UNKNOWN port 65535",
+  "Filtre marques du cœur + homme/unisexe : 5496 → 3055 (1457 hors marques, 984 femme/enfant)",
+  "Liens SMI créés en fin de passage : 2/2",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -235,7 +236,6 @@
   }
  ],
  "revendeurs_actifs": [
-  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -246,7 +246,6 @@
   "Michele Franzese Moda",
   "Mous",
   "New Era Cap FR",
-  "Nike",
   "Padel Market",
   "Reebok",
   "Reebok FR",
@@ -260,21 +259,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5833,
-  "hors_marques": 1490,
-  "femme_enfant": 1026,
-  "apres": 3317,
+  "avant": 5496,
+  "hors_marques": 1457,
+  "femme_enfant": 984,
+  "apres": 3055,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Nike · Nike P-6000 - Femme Chaussures",
-   "femme/enfant · True Religion · Wide Belt Joey Low Rise Short Flap",
-   "hors marques · Sunnei · Compact Jersey Buco Hoodie Apparel",
-   "femme/enfant · Guess USA · Women's Vintage Denim Top Light Wash",
-   "hors marques · OAMC Peacemaker · Men's Tech Coat Sunflower",
-   "hors marques · MP5 · Calot Beige / White",
-   "hors marques · CLAE · MONROE VENICE",
-   "hors marques · 2100 GAZEX · Merci x Caramel - Drap-Housse En Gaze De Coton - Blanc De Meudon",
-   "hors marques · KEEN · Men's Hike More Hoodie  |  Blue Spruce"
+   "femme/enfant · Converse · Converse Chuck 70 Hi Women's",
+   "femme/enfant · Nike · Tennis Classics CS",
+   "femme/enfant · Autry · Wmns Easknit Low Sneaker",
+   "hors marques · CLOT · Egra Sport Pants (Black)",
+   "femme/enfant · Nike · Wmns T90",
+   "femme/enfant · Mizuno · Mizuno Women's Wave Daichi 8 GTX - Iron Gate / Nimbus Cloud / Black",
+   "femme/enfant · C-Life · Women's Cooling Ripstop Bib Overalls",
+   "hors marques · Moonstar · Moonstar SLOC Canvas Chukka Boot: Beige",
+   "hors marques · KEEN · All Gender UNEEK Leather Sneaker  |  Pale Lilac/Plaza Taupe"
   ]
  }
 }
