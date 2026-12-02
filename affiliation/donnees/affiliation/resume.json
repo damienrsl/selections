@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-03T03:40:06",
- "n_actifs": 1874,
- "n_total": 3149,
+ "maj": "2026-12-03T04:55:30",
+ "n_actifs": 2028,
+ "n_total": 3303,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,10 +10,11 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 126,
-  "nike_total_site": 1173,
+  "nike": 107,
+  "nike_total_site": 1172,
   "footshop": 0,
-  "4elementos.com": 0,
+  "4elementos.com": 200,
+  "4elementos.com_total": 295,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -40,8 +41,9 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "4 Elementos : ",
-  "Filtre marques du cœur + homme/unisexe : 5626 → 3149 (1453 hors marques, 1024 femme/enfant)",
+  "Footshop/Diggeur : Remote end closed connection without response",
+  "Filtre marques du cœur + homme/unisexe : 5807 → 3303 (1476 hors marques, 1028 femme/enfant)",
+  "Liens SMI créés en fin de passage : 2/2",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -235,6 +237,7 @@
   }
  ],
  "revendeurs_actifs": [
+  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -259,20 +262,20 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5626,
-  "hors_marques": 1453,
-  "femme_enfant": 1024,
-  "apres": 3149,
+  "avant": 5807,
+  "hors_marques": 1476,
+  "femme_enfant": 1028,
+  "apres": 3303,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Nike · Nike Air Rift Women's",
-   "hors marques · Pegador · Jovren Structured Shirt Washed",
-   "hors marques · Aspesi · Bruce Shirt Apparel",
-   "hors marques · Très Bien · TRÈS BIEN everywear Shopper XL Technical Nylon Print",
-   "hors marques · Soulland · Soulland Eden Polo T-Shirt - Grey",
-   "hors marques · The Attico · The Attico Devon Mule 115mm - Raso Pink",
-   "hors marques · Wax London · Kurt - Black Washed Linen Shorts",
-   "hors marques · Trunk · Trunk Duke Cotton 5 Pocket Trousers: Navy",
+   "femme/enfant · adidas · adidas x Pharrell Williams Yoga Women's",
+   "femme/enfant · Felicious · Washed cropped Sweat Jacket",
+   "femme/enfant · adidas Originals · Wmns F50 Adiframe Sneaker Female Pink",
+   "hors marques · OAMC Peacemaker · Men's Bird Loose Fit Crewneck Sweatshirt Snow White",
+   "hors marques · DALA · DALA Alley Jean - Salt",
+   "hors marques · Awake NY · Canvas Logo Messenger Bag Camo",
+   "femme/enfant · KUNDO · K- 39 Alzir Diamond Band Ring",
+   "hors marques · 2100 GAZEX · Merci - Drap-Housse En Gaze De Coton - Brun Haussmann",
    "hors marques · KEEN · Men's Koven Waterproof Hiking Shoe  |  Dark Olive/Symphonic Sunset"
   ]
  }
