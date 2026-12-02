@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-02T10:40:09",
- "n_actifs": 2047,
- "n_total": 3324,
+ "maj": "2026-12-02T11:40:06",
+ "n_actifs": 1880,
+ "n_total": 3156,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,10 +11,9 @@
  "sources": {
   "uniqlo": 184,
   "nike": 126,
-  "nike_total_site": 1185,
+  "nike_total_site": 1183,
   "footshop": 0,
-  "4elementos.com": 200,
-  "4elementos.com_total": 488,
+  "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -25,11 +24,11 @@
   "smi_shopify_stadiumgoods.com": 14,
   "smi_shopify_thedoublef.com": 7,
   "smi_shopify_thejacketmaker.com": 6,
-  "nuit_carhartt.com": 108,
+  "nuit_carhartt.com": 107,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 103,
-  "nuit_footpatrol.fr": 230,
+  "nuit_footlocker.fr": 96,
+  "nuit_footpatrol.fr": 233,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
   "snipes.com_total": 1599,
@@ -41,7 +40,8 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5837 → 3324 (1492 hors marques, 1021 femme/enfant)",
+  "4 Elementos : Expecting value: line 1 column 1 (char 0)",
+  "Filtre marques du cœur + homme/unisexe : 5632 → 3156 (1459 hors marques, 1017 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -235,7 +235,6 @@
   }
  ],
  "revendeurs_actifs": [
-  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -260,21 +259,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5837,
-  "hors_marques": 1492,
-  "femme_enfant": 1021,
-  "apres": 3324,
+  "avant": 5632,
+  "hors_marques": 1459,
+  "femme_enfant": 1017,
+  "apres": 3156,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Nike · Nike Zoom Skylon 11 - Femme Chaussures",
-   "hors marques · Halo · SABER JACKET 2.0",
-   "femme/enfant · Autry · Wmns Windspin Sneaker",
-   "femme/enfant · Guess USA · Women's Crackle Denim Dress Dark Brown Earth",
-   "femme/enfant · OperaSport ApS · Victoria Ruched Dress",
-   "hors marques · MP5 · Calot Cream / Silver",
-   "femme/enfant · Brixton · Porto Straw Fedora - Natural",
-   "hors marques · 2100 GAZEX · Merci x Caramel - Housse De Couette En Gaze De Coton - Gris Fusain",
-   "hors marques · KEEN · Men's Koven Waterproof Hiking Shoe  |  Dark Olive/Symphonic Sunset"
+   "femme/enfant · Nike · Nike Air Rift Women's",
+   "hors marques · Pegador · Jovren Structured Shirt Washed",
+   "femme/enfant · ASICS SportStyle · Wmns Gel-Kenetic Fluent Sneaker",
+   "hors marques · Sun Buddies · Sun Buddies Amber Bottle Green",
+   "hors marques · Aries · Aries Punk Muscle Vest  - White",
+   "hors marques · Marni · Marni Tie Sandal Nappa - Seashell",
+   "hors marques · Wax London · Sam - Bottle Green Textured Waffle Shorts",
+   "hors marques · Trunk · Trunk Wigmore Wool Flannel Suit Jacket: Charcoal",
+   "femme/enfant · KEEN · Women's Koven Waterproof Boot  |  Chipmunk/Violet Quartz"
   ]
  }
 }
