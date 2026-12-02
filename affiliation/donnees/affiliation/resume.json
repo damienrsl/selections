@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-02T08:40:06",
- "n_actifs": 2036,
- "n_total": 3315,
+ "maj": "2026-12-02T09:40:06",
+ "n_actifs": 2042,
+ "n_total": 3319,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,7 +11,7 @@
  "sources": {
   "uniqlo": 184,
   "nike": 126,
-  "nike_total_site": 1183,
+  "nike_total_site": 1187,
   "footshop": 0,
   "4elementos.com": 200,
   "4elementos.com_total": 488,
@@ -25,11 +25,11 @@
   "smi_shopify_stadiumgoods.com": 14,
   "smi_shopify_thedoublef.com": 7,
   "smi_shopify_thejacketmaker.com": 6,
-  "nuit_carhartt.com": 110,
+  "nuit_carhartt.com": 108,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 92,
-  "nuit_footpatrol.fr": 230,
+  "nuit_footlocker.fr": 144,
+  "nuit_footpatrol.fr": 234,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
   "snipes.com_total": 1599,
@@ -41,7 +41,8 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5828 → 3315 (1491 hors marques, 1022 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5882 → 3319 (1494 hors marques, 1069 femme/enfant)",
+  "Liens SMI créés en fin de passage : 1/1",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -260,21 +261,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5828,
-  "hors_marques": 1491,
-  "femme_enfant": 1022,
-  "apres": 3315,
+  "avant": 5882,
+  "hors_marques": 1494,
+  "femme_enfant": 1069,
+  "apres": 3319,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · adidas · adidas Handball Spezial Loafer - Femme Chaussures",
-   "hors marques · Halo · SABER JACKET 2.0",
-   "femme/enfant · Autry · Wmns Windspin Sneaker",
-   "femme/enfant · Guess USA · Women's Crackle Denim Dress Dark Brown Earth",
-   "femme/enfant · OperaSport ApS · Victoria Ruched Dress",
-   "hors marques · MP5 · Calot Cream / Silver",
-   "femme/enfant · Brixton · Porto Straw Fedora - Natural",
-   "hors marques · 2100 GAZEX · Merci x Caramel - Housse De Couette En Gaze De Coton - Gris Fusain",
-   "hors marques · KEEN · Men's Koven Waterproof Hiking Shoe  |  Dark Olive/Symphonic Sunset"
+   "femme/enfant · Nike · Nike Air Rift - Femme Chaussures",
+   "femme/enfant · adidas · adidas Originals Samba OG Rhinestone Women's",
+   "hors marques · Wales Bonner · WAILERS PLASTRON SHIRT Apparel",
+   "femme/enfant · OFFLINE · Acuna Cotton Pant in Ice",
+   "femme/enfant · Nike · Nike WMNS LD-1000 SP",
+   "hors marques · Deus Womens · Project Mayhem Moto Tank - Cherry",
+   "femme/enfant · NUDE PROJECT · Typa Day Shorts Ash",
+   "hors marques · Warehouse & Co · Warehouse & Co - Chemise The King Of Madras JG16 - Marine",
+   "hors marques · KEEN · Men's PNW Hoodie  |  Olivine"
   ]
  }
 }
