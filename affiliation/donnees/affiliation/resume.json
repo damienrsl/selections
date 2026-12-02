@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-03T05:42:52",
- "n_actifs": 1873,
- "n_total": 3148,
+ "maj": "2026-12-03T06:44:55",
+ "n_actifs": 2046,
+ "n_total": 3321,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -13,7 +13,8 @@
   "nike": 124,
   "nike_total_site": 1171,
   "footshop": 0,
-  "4elementos.com": 0,
+  "4elementos.com": 200,
+  "4elementos.com_total": 290,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -40,8 +41,8 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "4 Elementos : Expecting value: line 1 column 1 (char 0)",
-  "Filtre marques du cœur + homme/unisexe : 5624 → 3148 (1453 hors marques, 1023 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5824 → 3321 (1475 hors marques, 1028 femme/enfant)",
+  "Liens SMI créés en fin de passage : 10/11",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -235,6 +236,7 @@
   }
  ],
  "revendeurs_actifs": [
+  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -259,20 +261,20 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5624,
-  "hors_marques": 1453,
-  "femme_enfant": 1023,
-  "apres": 3148,
+  "avant": 5824,
+  "hors_marques": 1475,
+  "femme_enfant": 1028,
+  "apres": 3321,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Nike · Nike Air Rift Women's",
-   "femme/enfant · Converse · Chuck Taylor All Star",
-   "hors marques · Daily Paper · Garment Wash Pants Apparel",
-   "hors marques · Sun Buddies · Sun Buddies Amber Bottle Green",
-   "hors marques · Aries · Aries Punk Muscle Vest  - White",
-   "hors marques · Marni · Marni Tie Sandal Nappa - Seashell",
-   "hors marques · Wax London · Sam - Bottle Green Textured Waffle Shorts",
-   "hors marques · Trunk · Trunk Wigmore Wool Flannel Suit Jacket: Charcoal",
+   "hors marques · PUMA · PUMA VS-1",
+   "femme/enfant · Converse · Chuck Taylor All Star (GS)",
+   "hors marques · Ambush · Hand Drawn Emblem T-Shirt Apparel",
+   "hors marques · Brain Dead · Brooks Brothers California Pleated Corduroy Trousers Midnight Blue",
+   "hors marques · Dsquared2 · Trunk Tri-pack 100 White",
+   "hors marques · Soulland · Cara Puffer Jacket",
+   "femme/enfant · KUNDO · K- 56 Eta Raw Uncut Diamond Ring",
+   "hors marques · 2100 GAZEX · Merci x Caramel - Drap-Housse En Gaze De Coton - Vert 77 Rue De Varenne",
    "femme/enfant · KEEN · Women's Koven Waterproof Boot  |  Chipmunk/Violet Quartz"
   ]
  }
