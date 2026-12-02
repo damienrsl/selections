@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-02T15:40:40",
- "n_actifs": 1779,
- "n_total": 3055,
+ "maj": "2026-12-02T17:40:10",
+ "n_actifs": 1941,
+ "n_total": 3217,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -12,7 +12,8 @@
   "uniqlo": 173,
   "nike": 0,
   "footshop": 0,
-  "4elementos.com": 0,
+  "4elementos.com": 200,
+  "4elementos.com_total": 487,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -38,11 +39,9 @@
   "tout_boutiques": 76
  },
  "notes": [
-  "Nike : Connection reset by 5.223.39.238 port 22\nConnection closed by UNKNOWN port 65535",
+  "Nike : Command '['/Users/damienroussel/.local/share/damienprime/cerveau/ssh', 'python3 ~/tokn/outils/nike-wall.py 8']' timed out after 300 seconds",
   "Footshop/Diggeur : The read operation timed out",
-  "4 Elementos : Connection reset by 5.223.39.238 port 22\nConnection closed by UNKNOWN port 65535",
-  "Filtre marques du cœur + homme/unisexe : 5496 → 3055 (1457 hors marques, 984 femme/enfant)",
-  "Liens SMI créés en fin de passage : 2/2",
+  "Filtre marques du cœur + homme/unisexe : 5696 → 3217 (1490 hors marques, 989 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -236,6 +235,7 @@
   }
  ],
  "revendeurs_actifs": [
+  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -259,21 +259,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5496,
-  "hors_marques": 1457,
-  "femme_enfant": 984,
-  "apres": 3055,
+  "avant": 5696,
+  "hors_marques": 1490,
+  "femme_enfant": 989,
+  "apres": 3217,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Converse · Converse Chuck 70 Hi Women's",
-   "femme/enfant · Nike · Tennis Classics CS",
-   "femme/enfant · Autry · Wmns Easknit Low Sneaker",
-   "hors marques · CLOT · Egra Sport Pants (Black)",
-   "femme/enfant · Nike · Wmns T90",
-   "femme/enfant · Mizuno · Mizuno Women's Wave Daichi 8 GTX - Iron Gate / Nimbus Cloud / Black",
-   "femme/enfant · C-Life · Women's Cooling Ripstop Bib Overalls",
-   "hors marques · Moonstar · Moonstar SLOC Canvas Chukka Boot: Beige",
-   "hors marques · KEEN · All Gender UNEEK Leather Sneaker  |  Pale Lilac/Plaza Taupe"
+   "femme/enfant · Nike · Nike Air Rift Women's",
+   "femme/enfant · Karl Kani · Retro Jorts",
+   "hors marques · Aspesi · Sem II Shirt Washed Denim Apparel",
+   "hors marques · PUMA · PUMA Talon OG Lime Pow",
+   "hors marques · Aries · Aries Who Knows SS Ringer Tee  - Pink",
+   "femme/enfant · Nike · Nike WMNS Dunk Low - Sail / Cacao Wow / Coconut Milk",
+   "hors marques · Wax London · Naples - Grey Marl Diamond Stripe Knitted Polo",
+   "hors marques · 2100 GAZEX · Merci x Caramel - Drap-Housse En Gaze De Coton - Vert 77 Rue De Varenne",
+   "femme/enfant · KEEN · Women's Vista Energy (Carbon Toe)  |  Magnet/Rhubarb"
   ]
  }
 }
