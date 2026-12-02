@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-02T17:40:10",
- "n_actifs": 1941,
- "n_total": 3217,
+ "maj": "2026-12-02T20:40:06",
+ "n_actifs": 2022,
+ "n_total": 3298,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,7 +10,8 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 173,
-  "nike": 0,
+  "nike": 126,
+  "nike_total_site": 1187,
   "footshop": 0,
   "4elementos.com": 200,
   "4elementos.com_total": 487,
@@ -31,17 +32,16 @@
   "nuit_footpatrol.fr": 234,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
-  "snipes.com_total": 1580,
+  "snipes.com_total": 1668,
   "solebox.com": 400,
-  "solebox.com_total": 1747,
+  "solebox.com_total": 1777,
   "scrap_revendeurs": 10,
   "tout_scrap": 2500,
   "tout_boutiques": 76
  },
  "notes": [
-  "Nike : Command '['/Users/damienroussel/.local/share/damienprime/cerveau/ssh', 'python3 ~/tokn/outils/nike-wall.py 8']' timed out after 300 seconds",
-  "Footshop/Diggeur : The read operation timed out",
-  "Filtre marques du cœur + homme/unisexe : 5696 → 3217 (1490 hors marques, 989 femme/enfant)",
+  "Nike : HTTP Error 400: Bad Request",
+  "Filtre marques du cœur + homme/unisexe : 5822 → 3298 (1494 hors marques, 1030 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -246,6 +246,7 @@
   "Michele Franzese Moda",
   "Mous",
   "New Era Cap FR",
+  "Nike",
   "Padel Market",
   "Reebok",
   "Reebok FR",
@@ -259,20 +260,20 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5696,
-  "hors_marques": 1490,
-  "femme_enfant": 989,
-  "apres": 3217,
+  "avant": 5822,
+  "hors_marques": 1494,
+  "femme_enfant": 1030,
+  "apres": 3298,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Nike · Nike Air Rift Women's",
-   "femme/enfant · Karl Kani · Retro Jorts",
-   "hors marques · Aspesi · Sem II Shirt Washed Denim Apparel",
-   "hors marques · PUMA · PUMA Talon OG Lime Pow",
-   "hors marques · Aries · Aries Who Knows SS Ringer Tee  - Pink",
-   "femme/enfant · Nike · Nike WMNS Dunk Low - Sail / Cacao Wow / Coconut Milk",
-   "hors marques · Wax London · Naples - Grey Marl Diamond Stripe Knitted Polo",
-   "hors marques · 2100 GAZEX · Merci x Caramel - Drap-Housse En Gaze De Coton - Vert 77 Rue De Varenne",
+   "femme/enfant · On · On Cloudtilt - Femme Chaussures",
+   "hors marques · Sergio Tacchini · Trainingsanzug",
+   "hors marques · GR10K · Replicated Pants Apparel",
+   "hors marques · Slam Jam · FILA Redefined Training Shorts Grey",
+   "femme/enfant · Second Female ApS (Oval Square) · Roadie Leather Skirt",
+   "hors marques · Connie Costas · Bitch Beanie Black",
+   "femme/enfant · Nude Project · Rally Tee",
+   "hors marques · 2100 GAZEX · Merci x Caramel - Drap-Housse En Gaze De Coton - Blanc De Meudon",
    "femme/enfant · KEEN · Women's Vista Energy (Carbon Toe)  |  Magnet/Rhubarb"
   ]
  }
