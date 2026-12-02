@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-03T00:40:04",
- "n_actifs": 2028,
- "n_total": 3304,
+ "maj": "2026-12-03T01:40:06",
+ "n_actifs": 2031,
+ "n_total": 3307,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,10 +11,10 @@
  "sources": {
   "uniqlo": 173,
   "nike": 126,
-  "nike_total_site": 1188,
+  "nike_total_site": 1173,
   "footshop": 0,
   "4elementos.com": 200,
-  "4elementos.com_total": 486,
+  "4elementos.com_total": 480,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -41,7 +41,7 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5924 → 3304 (1492 hors marques, 1128 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5924 → 3307 (1490 hors marques, 1127 femme/enfant)",
   "Liens SMI créés en fin de passage : 2/2",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
@@ -262,20 +262,20 @@
  ],
  "filtres": {
   "avant": 5924,
-  "hors_marques": 1492,
-  "femme_enfant": 1128,
-  "apres": 3304,
+  "hors_marques": 1490,
+  "femme_enfant": 1127,
+  "apres": 3307,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "hors marques · Street · Street Cartel Russo - Homme Pantalons",
-   "femme/enfant · Salomon · Salomon RX Marie-Jeanne Women's",
+   "femme/enfant · New Balance · New Balance 204L - Femme Chaussures",
+   "femme/enfant · Nike · Nike Air Rift Women's",
    "hors marques · Daily Paper · Monogram Relaxed Shorts Apparel",
-   "hors marques · Sefr · Sefr Dayot Shirt",
-   "hors marques · 247 · 247 Mission Pant - Black",
-   "hors marques · Organic Basics · Core Sleep Poplin Shorts",
-   "femme/enfant · Brixton · Odessa Cowboy Hat - Natural",
-   "hors marques · RIER · Rier Denim Trousers Anthracite",
-   "femme/enfant · KEEN · Women's San Jose 6\" Waterproof Boot (Aluminum Toe)  |  Almond/Gum"
+   "femme/enfant · Adidas · Adidas Taekwondo F50 W",
+   "hors marques · Gimaguas · Gimaguas Jason Shorts - Olive",
+   "femme/enfant · Organic Basics · Smooth Padded Bra",
+   "hors marques · Coperni · Coperni Zip Stiletto - Ice Clear White",
+   "hors marques · RIER · Rier Cardigan Oversized Plombe",
+   "hors marques · NULL · NEW YORK YANKEES UNDER BAR '47 FOUNDATION TEE"
   ]
  }
 }
