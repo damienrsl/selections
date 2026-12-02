@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-02T12:40:05",
- "n_actifs": 2088,
- "n_total": 3364,
+ "maj": "2026-12-02T13:40:06",
+ "n_actifs": 1880,
+ "n_total": 3156,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,10 +11,9 @@
  "sources": {
   "uniqlo": 184,
   "nike": 126,
-  "nike_total_site": 1183,
+  "nike_total_site": 1188,
   "footshop": 0,
-  "4elementos.com": 200,
-  "4elementos.com_total": 488,
+  "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -28,8 +27,8 @@
   "nuit_carhartt.com": 107,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 144,
-  "nuit_footpatrol.fr": 231,
+  "nuit_footlocker.fr": 96,
+  "nuit_footpatrol.fr": 234,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
   "snipes.com_total": 1599,
@@ -41,8 +40,9 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5878 → 3364 (1492 hors marques, 1022 femme/enfant)",
-  "Liens SMI créés en fin de passage : 1/1",
+  "4 Elementos : Expecting value: line 1 column 1 (char 0)",
+  "Filtre marques du cœur + homme/unisexe : 5633 → 3156 (1457 hors marques, 1020 femme/enfant)",
+  "Liens SMI créés en fin de passage : 2/2",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -236,7 +236,6 @@
   }
  ],
  "revendeurs_actifs": [
-  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -261,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5878,
-  "hors_marques": 1492,
-  "femme_enfant": 1022,
-  "apres": 3364,
+  "avant": 5633,
+  "hors_marques": 1457,
+  "femme_enfant": 1020,
+  "apres": 3156,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · On · On Cloudtilt - Femme Chaussures",
-   "femme/enfant · Timberland · Stone Street Boat wheat",
-   "femme/enfant · Autry · Wmns Windspin Sneaker",
-   "hors marques · OAMC Peacemaker · Men's Long Liner Sand",
-   "hors marques · Phingerin · Phingerin Checker Web Skipper Polo - Brown",
-   "hors marques · MP5 · Calot Burgundy / Gold",
-   "hors marques · CLAE · DAVIS",
-   "hors marques · 2100 GAZEX · Merci x Caramel - Drap-Housse En Gaze De Coton - Gris Fusain",
-   "hors marques · KEEN · Men's Koven Waterproof Hiking Boot  |  Bison/Mars Red"
+   "femme/enfant · Nike · Nike Shox Z Calistra Women's",
+   "hors marques · Karl Kani · Cursive Varsity Crochet Boxy T-Shirt",
+   "hors marques · Daily Paper · Garment Wash Pants Apparel",
+   "hors marques · Très Bien · TRÈS BIEN everywear Shopper XL Technical Nylon Print",
+   "hors marques · Soulland · Soulland Eden Polo T-Shirt - Grey",
+   "hors marques · The Attico · The Attico Devon Mule 115mm - Raso Pink",
+   "hors marques · Wax London · Kurt - Black Washed Linen Shorts",
+   "hors marques · Trunk · Trunk Duke Cotton 5 Pocket Trousers: Navy",
+   "hors marques · KEEN · Men's Koven Waterproof Hiking Shoe  |  Dark Olive/Symphonic Sunset"
   ]
  }
 }
