@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-04T05:40:06",
- "n_actifs": 1867,
- "n_total": 3143,
+ "maj": "2026-12-04T06:40:06",
+ "n_actifs": 1844,
+ "n_total": 3121,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,7 +11,7 @@
  "sources": {
   "uniqlo": 172,
   "nike": 123,
-  "nike_total_site": 1186,
+  "nike_total_site": 1183,
   "footshop": 0,
   "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
@@ -24,11 +24,11 @@
   "smi_shopify_stadiumgoods.com": 14,
   "smi_shopify_thedoublef.com": 7,
   "smi_shopify_thejacketmaker.com": 6,
-  "nuit_carhartt.com": 107,
+  "nuit_carhartt.com": 108,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 144,
-  "nuit_footpatrol.fr": 246,
+  "nuit_footlocker.fr": 98,
+  "nuit_footpatrol.fr": 245,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
   "snipes.com_total": 1647,
@@ -41,7 +41,8 @@
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
   "4 Elementos : Expecting value: line 1 column 1 (char 0)",
-  "Filtre marques du cœur + homme/unisexe : 5678 → 3143 (1447 hors marques, 1088 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5632 → 3121 (1468 hors marques, 1043 femme/enfant)",
+  "Liens SMI créés en fin de passage : 20/20",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -259,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5678,
-  "hors_marques": 1447,
-  "femme_enfant": 1088,
-  "apres": 3143,
+  "avant": 5632,
+  "hors_marques": 1468,
+  "femme_enfant": 1043,
+  "apres": 3121,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Nike · Nike Air Force 1 '07 Essential - Femme Chaussures",
-   "femme/enfant · Jordan · Air Jordan 1 Mid",
-   "hors marques · Kenzo · Denim Pants Apparel",
-   "hors marques · Brain Dead · Kitten Yarn T-Shirt",
-   "femme/enfant · GANNI A/S · Heavy Denim Mini Dress",
-   "hors marques · Rave · 4028 Mule Padmores x Rave Acid Lime",
-   "femme/enfant · Nude Project · Challenger Culotte",
-   "hors marques · ANNE THOMAS · Anne Thomas - Ballerines Pavlova - Noir",
-   "hors marques · KEEN · Men's PNW Hoodie  |  Black"
+   "femme/enfant · adidas · adidas Originals Taekwondo Mei Elite Femme",
+   "femme/enfant · adidas Originals · Gazelle Bold",
+   "hors marques · Aspesi · Bowl Shorts Apparel",
+   "hors marques · Guess USA · Two Tone Hooded Sweatshirt Red",
+   "hors marques · Coming Of Age · Coming Of Age Short Sleeve Hoodie - White",
+   "femme/enfant · Adidas · Campus 00s W Crystal White / Core Black / Off White",
+   "femme/enfant · KUNDO · K- 39 Alzir Diamond Band Ring",
+   "hors marques · 2100 GAZEX · Merci x Caramel - Drap-Housse En Gaze De Coton - Vert 77 Rue De Varenne",
+   "femme/enfant · KEEN · Women's Koven Waterproof Shoe  |  Magnet/Violet Quartz"
   ]
  }
 }
