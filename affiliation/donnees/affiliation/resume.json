@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-03T20:40:12",
- "n_actifs": 2028,
- "n_total": 3305,
+ "maj": "2026-12-03T21:40:06",
+ "n_actifs": 2068,
+ "n_total": 3345,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,7 +11,7 @@
  "sources": {
   "uniqlo": 172,
   "nike": 125,
-  "nike_total_site": 1198,
+  "nike_total_site": 1197,
   "footshop": 0,
   "4elementos.com": 179,
   "4elementos.com_total": 179,
@@ -28,7 +28,7 @@
   "nuit_carhartt.com": 108,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 96,
+  "nuit_footlocker.fr": 136,
   "nuit_footpatrol.fr": 239,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
@@ -41,7 +41,7 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5805 → 3305 (1465 hors marques, 1035 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5845 → 3345 (1465 hors marques, 1035 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -260,13 +260,13 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5805,
+  "avant": 5845,
   "hors_marques": 1465,
   "femme_enfant": 1035,
-  "apres": 3305,
+  "apres": 3345,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Nike · Nike V5 Rnr - Femme Chaussures",
+   "femme/enfant · Nike · Nike P-6000 - Femme Chaussures",
    "femme/enfant · Converse · Chuck Taylor All Star Lift",
    "hors marques · UNDERCOVER · Tee Castle Collage Apparel",
    "femme/enfant · Nike · Women's Stüssy Insulated Mini Skirt White",
