@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-04T01:40:06",
- "n_actifs": 1995,
- "n_total": 3271,
+ "maj": "2026-12-04T02:40:06",
+ "n_actifs": 1865,
+ "n_total": 3141,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,10 +11,9 @@
  "sources": {
   "uniqlo": 172,
   "nike": 124,
-  "nike_total_site": 1190,
+  "nike_total_site": 1188,
   "footshop": 0,
-  "4elementos.com": 179,
-  "4elementos.com_total": 179,
+  "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -29,7 +28,7 @@
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
   "nuit_footlocker.fr": 96,
-  "nuit_footpatrol.fr": 220,
+  "nuit_footpatrol.fr": 243,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
   "snipes.com_total": 1647,
@@ -41,7 +40,8 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5784 → 3271 (1467 hors marques, 1046 femme/enfant)",
+  "4 Elementos : Expecting value: line 1 column 1 (char 0)",
+  "Filtre marques du cœur + homme/unisexe : 5628 → 3141 (1446 hors marques, 1041 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -235,7 +235,6 @@
   }
  ],
  "revendeurs_actifs": [
-  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -260,21 +259,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5784,
-  "hors_marques": 1467,
-  "femme_enfant": 1046,
-  "apres": 3271,
+  "avant": 5628,
+  "hors_marques": 1446,
+  "femme_enfant": 1041,
+  "apres": 3141,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · On · On Cloudvista 3 - Femme Chaussures",
-   "femme/enfant · Converse · Chuck Taylor All Star Lift",
-   "hors marques · Billionaire Boys Club · Astro Denim Short Apparel",
-   "femme/enfant · Guess USA · Women's Crackle Denim Dress Dark Brown Earth",
-   "femme/enfant · OperaSport ApS · Victoria Ruched Dress",
-   "hors marques · MP5 · Calot Cream / Silver",
-   "femme/enfant · Brixton · Porto Straw Fedora - Natural",
-   "hors marques · 2100 GAZEX · Merci x Caramel - Housse De Couette En Gaze De Coton - Gris Fusain",
-   "hors marques · KEEN · Men's Koven Waterproof Hiking Shoe  |  Dark Olive/Symphonic Sunset"
+   "femme/enfant · adidas · adidas F50 Tunit Mega Consortium Women's",
+   "hors marques · Karl Kani · Cursive Varsity Crochet Boxy T-Shirt",
+   "hors marques · Ambush · Graphic T-Shirt Apparel",
+   "hors marques · PUMA · PUMA x Louis Gabriel Nouchi Mostro Mule Frosted",
+   "hors marques · 247 · 247 Pant - Taupe",
+   "hors marques · CDG Play · CT70 Hi Big Heart Blue",
+   "femme/enfant · lemontsaintmichel.fr · GIGI – CARDIGAN",
+   "hors marques · 2100 GAZEX · Merci x Caramel - Drap-Housse En Gaze De Coton - Vert 77 Rue De Varenne",
+   "hors marques · KEEN · Men's Koven Waterproof Hiking Boot  |  Bison/Mars Red"
   ]
  }
 }
