@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-03T07:46:47",
- "n_actifs": 2023,
- "n_total": 3299,
+ "maj": "2026-12-03T08:49:27",
+ "n_actifs": 1876,
+ "n_total": 3152,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,11 +10,10 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 124,
-  "nike_total_site": 1171,
+  "nike": 125,
+  "nike_total_site": 1173,
   "footshop": 0,
-  "4elementos.com": 180,
-  "4elementos.com_total": 180,
+  "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -32,17 +31,18 @@
   "nuit_footpatrol.fr": 239,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
-  "snipes.com_total": 1608,
+  "snipes.com_total": 1561,
   "solebox.com": 400,
-  "solebox.com_total": 1775,
+  "solebox.com_total": 1774,
   "scrap_revendeurs": 10,
   "tout_scrap": 2500,
   "tout_boutiques": 76
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5804 → 3299 (1474 hors marques, 1031 femme/enfant)",
-  "Liens SMI créés en fin de passage : 22/22",
+  "Footshop/Diggeur : The read operation timed out",
+  "4 Elementos : Read from remote host 5.223.39.238: Connection reset by peer\nclient_loop: send disconnect: Broken pipe\nConnection to 100",
+  "Filtre marques du cœur + homme/unisexe : 5625 → 3152 (1449 hors marques, 1024 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -236,7 +236,6 @@
   }
  ],
  "revendeurs_actifs": [
-  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -261,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5804,
-  "hors_marques": 1474,
-  "femme_enfant": 1031,
-  "apres": 3299,
+  "avant": 5625,
+  "hors_marques": 1449,
+  "femme_enfant": 1024,
+  "apres": 3152,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "hors marques · PUMA · PUMA VS-1",
-   "femme/enfant · Nike · Pantalon Évasé",
-   "hors marques · Phipps · Star Cactus T Apparel",
-   "hors marques · OAMC Peacemaker · Men's Long Liner Forest Night",
-   "hors marques · Brain Dead · Brain Dead Skull Climber Short - Natural",
-   "femme/enfant · Adidas · Campus 00s W Crystal White / Core Black / Off White",
-   "hors marques · YEHUAFAN · Brushed Wool Coat",
-   "hors marques · 2100 GAZEX · Merci x Caramel - Housse De Couette En Gaze De Coton - Gris Fusain",
-   "hors marques · KEEN · Men's Koven Waterproof Hiking Boot  |  Bison/Mars Red"
+   "femme/enfant · Nike · Nike Air Rift Women's",
+   "femme/enfant · Converse · Chuck Taylor All Star",
+   "femme/enfant · Nike · Wmns Zoom Vomero 5 SP Sneaker",
+   "hors marques · Canada Goose · Canada Goose Broadview T-Shirt",
+   "hors marques · ERL · ERL Pleated Chino Shorts",
+   "hors marques · By Far · By Far Clara Gloss - Olive",
+   "hors marques · Wax London · Aldred - Natural Linen-Cotton Revere Overshirt",
+   "hors marques · Trunk · Trunk Dufour Suede Chukka Boot: Beige",
+   "hors marques · KEEN · All Gender UNEEK Leather Sneaker  |  Oak Buff/Plaza Taupe"
   ]
  }
 }
