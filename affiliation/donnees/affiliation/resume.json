@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-03T22:40:06",
- "n_actifs": 2077,
- "n_total": 3356,
+ "maj": "2026-12-03T23:40:05",
+ "n_actifs": 2030,
+ "n_total": 3309,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,7 +11,7 @@
  "sources": {
   "uniqlo": 172,
   "nike": 124,
-  "nike_total_site": 1191,
+  "nike_total_site": 1190,
   "footshop": 0,
   "4elementos.com": 179,
   "4elementos.com_total": 179,
@@ -28,7 +28,7 @@
   "nuit_carhartt.com": 110,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 143,
+  "nuit_footlocker.fr": 96,
   "nuit_footpatrol.fr": 242,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
@@ -41,8 +41,7 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5856 → 3356 (1465 hors marques, 1035 femme/enfant)",
-  "Liens SMI créés en fin de passage : 2/2",
+  "Filtre marques du cœur + homme/unisexe : 5809 → 3309 (1465 hors marques, 1035 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -261,10 +260,10 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5856,
+  "avant": 5809,
   "hors_marques": 1465,
   "femme_enfant": 1035,
-  "apres": 3356,
+  "apres": 3309,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
    "femme/enfant · Nike · Nike V5 Rnr - Femme Chaussures",
