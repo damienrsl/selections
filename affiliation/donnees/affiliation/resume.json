@@ -1,19 +1,20 @@
 {
- "maj": "2026-12-03T08:49:27",
- "n_actifs": 1876,
- "n_total": 3152,
+ "maj": "2026-12-03T11:40:09",
+ "n_actifs": 2029,
+ "n_total": 3305,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
-  "publiques": 576
+  "publiques": 575
  },
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
   "nike": 125,
-  "nike_total_site": 1173,
+  "nike_total_site": 1175,
   "footshop": 0,
-  "4elementos.com": 0,
+  "4elementos.com": 180,
+  "4elementos.com_total": 180,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -40,9 +41,7 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Footshop/Diggeur : The read operation timed out",
-  "4 Elementos : Read from remote host 5.223.39.238: Connection reset by peer\nclient_loop: send disconnect: Broken pipe\nConnection to 100",
-  "Filtre marques du cœur + homme/unisexe : 5625 → 3152 (1449 hors marques, 1024 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5805 → 3305 (1470 hors marques, 1030 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -236,6 +235,7 @@
   }
  ],
  "revendeurs_actifs": [
+  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -260,20 +260,20 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5625,
-  "hors_marques": 1449,
-  "femme_enfant": 1024,
-  "apres": 3152,
+  "avant": 5805,
+  "hors_marques": 1470,
+  "femme_enfant": 1030,
+  "apres": 3305,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Nike · Nike Air Rift Women's",
-   "femme/enfant · Converse · Chuck Taylor All Star",
-   "femme/enfant · Nike · Wmns Zoom Vomero 5 SP Sneaker",
-   "hors marques · Canada Goose · Canada Goose Broadview T-Shirt",
-   "hors marques · ERL · ERL Pleated Chino Shorts",
-   "hors marques · By Far · By Far Clara Gloss - Olive",
-   "hors marques · Wax London · Aldred - Natural Linen-Cotton Revere Overshirt",
-   "hors marques · Trunk · Trunk Dufour Suede Chukka Boot: Beige",
+   "hors marques · PUMA · PUMA VS-1",
+   "femme/enfant · Converse · Chuck Taylor All Star (GS)",
+   "hors marques · Soulland · André Love Letter Joe Shirt Apparel",
+   "femme/enfant · Nike · Women's Stüssy Insulated Mini Skirt White",
+   "hors marques · SLAM JAM SRL (ARIES ROA) · Cult Leader Airtex Longsleeve shirt",
+   "hors marques · CDG Play · CT70 Hi Big Heart Beige",
+   "hors marques · Wax London · Naples - Grey Marl Diamond Stripe Knitted Polo",
+   "hors marques · Trunk · Trunk Wigmore Wool Flannel Suit Jacket: Charcoal",
    "hors marques · KEEN · All Gender UNEEK Leather Sneaker  |  Oak Buff/Plaza Taupe"
   ]
  }
