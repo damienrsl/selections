@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-03T18:30:55",
- "n_actifs": 1936,
- "n_total": 3212,
+ "maj": "2026-12-03T18:40:06",
+ "n_actifs": 2089,
+ "n_total": 3365,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,9 +11,10 @@
  "sources": {
   "uniqlo": 172,
   "nike": 112,
-  "nike_total_site": 1192,
+  "nike_total_site": 1191,
   "footshop": 0,
-  "4elementos.com": 0,
+  "4elementos.com": 179,
+  "4elementos.com_total": 179,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -40,8 +41,7 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "4 Elementos : Expecting value: line 1 column 1 (char 0)",
-  "Filtre marques du cœur + homme/unisexe : 5614 → 3212 (1442 hors marques, 960 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5793 → 3365 (1462 hors marques, 966 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -235,6 +235,7 @@
   }
  ],
  "revendeurs_actifs": [
+  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -259,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5614,
-  "hors_marques": 1442,
-  "femme_enfant": 960,
-  "apres": 3212,
+  "avant": 5793,
+  "hors_marques": 1462,
+  "femme_enfant": 966,
+  "apres": 3365,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "hors marques · Aquascutum · Aquascutum Iconic Club Check Shirt",
-   "hors marques · Karl Kani · 89 LXRY PRM`26",
-   "hors marques · AMI PARIS · Veste Zippee Apparel",
-   "hors marques · CLOT · M-65 Jacket (Olive)",
-   "hors marques · 247 · 247 Arc-2 Trainer - Cream",
-   "hors marques · S.W.C · PEARL S-STRIKE LEATHER WHITE-EARTH",
-   "hors marques · lemontsaintmichel.fr · PETRINA – PANTALON CHINO",
-   "hors marques · CQP · CQP Astra Suede Chukka Boot: Taupe",
-   "femme/enfant · KEEN · Women's UNEEK Astoria  |  Star White/Black"
+   "hors marques · Aquascutum · Aquascutum 100gsm Hooded Jacket",
+   "hors marques · Pegador · Jovren Structured Shorts",
+   "femme/enfant · Converse · Wmns Run Star Trainer Ruffle Sneaker",
+   "hors marques · CLOT · Elastic Shorts (Blue)",
+   "hors marques · Comme des Garcons Homme · Comme des Garcons Homme Layered T-Shirt",
+   "hors marques · S.W.C · PRO-CUP 01 LEATHER WHITE-GREEN",
+   "hors marques · Houston · Houston Powder Frost Military (U.S. Air Force) Print T-Shirt White",
+   "hors marques · Trunk · Trunk Harley Merino Crew Neck Sweater: Dark Olive",
+   "hors marques · KEEN · All Gender UNEEK Leather Sneaker  |  Oak Buff/Plaza Taupe"
   ]
  }
 }
