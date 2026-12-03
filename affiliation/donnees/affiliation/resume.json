@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-03T14:40:06",
- "n_actifs": 1913,
- "n_total": 3189,
+ "maj": "2026-12-03T15:40:06",
+ "n_actifs": 1932,
+ "n_total": 3208,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -28,7 +28,7 @@
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
   "nuit_footlocker.fr": 144,
-  "nuit_footpatrol.fr": 242,
+  "nuit_footpatrol.fr": 243,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
   "snipes.com_total": 1561,
@@ -41,8 +41,7 @@
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
   "4 Elementos : Expecting value: line 1 column 1 (char 0)",
-  "Filtre marques du cœur + homme/unisexe : 5676 → 3189 (1464 hors marques, 1023 femme/enfant)",
-  "Liens SMI créés en fin de passage : 1/1",
+  "Filtre marques du cœur + homme/unisexe : 5677 → 3208 (1444 hors marques, 1025 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -260,20 +259,20 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5676,
-  "hors_marques": 1464,
-  "femme_enfant": 1023,
-  "apres": 3189,
+  "avant": 5677,
+  "hors_marques": 1444,
+  "femme_enfant": 1025,
+  "apres": 3208,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · adidas · adidas x Wales Bonner Karintha Women's",
-   "femme/enfant · adidas Originals · Predator Sala (GS)",
-   "hors marques · GR10K · Waffle T-Shirt Apparel Male Red",
-   "hors marques · PUMA · PUMA x Louis Gabriel Nouchi Mostro Mule Frosted",
-   "hors marques · 247 · 247 Pant - Taupe",
-   "hors marques · CDG Play · CT70 Hi Big Heart Blue",
-   "femme/enfant · lemontsaintmichel.fr · GIGI – CARDIGAN",
-   "hors marques · 2100 GAZEX · Merci x Caramel - Drap-Housse En Gaze De Coton - Vert 77 Rue De Varenne",
+   "femme/enfant · Nike · Nike Rift 2 Femme",
+   "femme/enfant · adidas Originals · Teamgeist Tracktop",
+   "femme/enfant · Converse · Wmns Run Star Trainer Ruffle Sneaker",
+   "hors marques · Canada Goose · Canada Goose Broadview T-Shirt",
+   "hors marques · Andersson Bell · Argyle Crew-neck Sweater (Black)",
+   "hors marques · Coperni · Coperni Zip Ankle Boot - Black",
+   "hors marques · Wax London · Sam - Bottle Green Textured Waffle Shorts",
+   "hors marques · Trunk · Trunk Duke Cotton 5 Pocket Trousers: Navy",
    "hors marques · KEEN · Men's Koven Waterproof Hiking Boot  |  Bison/Mars Red"
   ]
  }
