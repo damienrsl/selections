@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-04T06:40:06",
- "n_actifs": 1844,
- "n_total": 3121,
+ "maj": "2026-12-04T07:40:06",
+ "n_actifs": 2030,
+ "n_total": 3307,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,9 +11,10 @@
  "sources": {
   "uniqlo": 172,
   "nike": 123,
-  "nike_total_site": 1183,
+  "nike_total_site": 1184,
   "footshop": 0,
-  "4elementos.com": 0,
+  "4elementos.com": 179,
+  "4elementos.com_total": 179,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -27,22 +28,20 @@
   "nuit_carhartt.com": 108,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 98,
+  "nuit_footlocker.fr": 91,
   "nuit_footpatrol.fr": 245,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
-  "snipes.com_total": 1647,
+  "snipes.com_total": 1603,
   "solebox.com": 400,
-  "solebox.com_total": 1910,
+  "solebox.com_total": 1906,
   "scrap_revendeurs": 10,
   "tout_scrap": 2500,
   "tout_boutiques": 76
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "4 Elementos : Expecting value: line 1 column 1 (char 0)",
-  "Filtre marques du cœur + homme/unisexe : 5632 → 3121 (1468 hors marques, 1043 femme/enfant)",
-  "Liens SMI créés en fin de passage : 20/20",
+  "Filtre marques du cœur + homme/unisexe : 5804 → 3307 (1458 hors marques, 1039 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -236,6 +235,7 @@
   }
  ],
  "revendeurs_actifs": [
+  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -260,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5632,
-  "hors_marques": 1468,
-  "femme_enfant": 1043,
-  "apres": 3121,
+  "avant": 5804,
+  "hors_marques": 1458,
+  "femme_enfant": 1039,
+  "apres": 3307,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · adidas · adidas Originals Taekwondo Mei Elite Femme",
-   "femme/enfant · adidas Originals · Gazelle Bold",
-   "hors marques · Aspesi · Bowl Shorts Apparel",
-   "hors marques · Guess USA · Two Tone Hooded Sweatshirt Red",
-   "hors marques · Coming Of Age · Coming Of Age Short Sleeve Hoodie - White",
-   "femme/enfant · Adidas · Campus 00s W Crystal White / Core Black / Off White",
+   "femme/enfant · Timberland · Timberland 3 Eye Authentic Boat Shoe Women's",
+   "femme/enfant · adidas Originals · Taekwondo Lace",
+   "femme/enfant · Autry · Wmns Windspin Low SJ01 Sneaker",
+   "femme/enfant · Our Legacy · Women's Cami Tank Top Washed",
+   "hors marques · OperaSport ApS · Jessy Top",
+   "hors marques · Soulland · Cara Puffer Jacket",
    "femme/enfant · KUNDO · K- 39 Alzir Diamond Band Ring",
-   "hors marques · 2100 GAZEX · Merci x Caramel - Drap-Housse En Gaze De Coton - Vert 77 Rue De Varenne",
-   "femme/enfant · KEEN · Women's Koven Waterproof Shoe  |  Magnet/Violet Quartz"
+   "hors marques · 2100 GAZEX · Merci x Caramel - Housse De Couette En Gaze De Coton - Gris Fusain",
+   "femme/enfant · KEEN · Women's Vista Energy (Carbon Toe)  |  Magnet/Rhubarb"
   ]
  }
 }
