@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-04T04:40:06",
- "n_actifs": 1861,
- "n_total": 3137,
+ "maj": "2026-12-04T05:40:06",
+ "n_actifs": 1867,
+ "n_total": 3143,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,7 +11,7 @@
  "sources": {
   "uniqlo": 172,
   "nike": 123,
-  "nike_total_site": 1187,
+  "nike_total_site": 1186,
   "footshop": 0,
   "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
@@ -27,8 +27,8 @@
   "nuit_carhartt.com": 107,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 100,
-  "nuit_footpatrol.fr": 240,
+  "nuit_footlocker.fr": 144,
+  "nuit_footpatrol.fr": 246,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
   "snipes.com_total": 1647,
@@ -41,7 +41,7 @@
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
   "4 Elementos : Expecting value: line 1 column 1 (char 0)",
-  "Filtre marques du cœur + homme/unisexe : 5628 → 3137 (1446 hors marques, 1045 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5678 → 3143 (1447 hors marques, 1088 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -259,21 +259,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5628,
-  "hors_marques": 1446,
-  "femme_enfant": 1045,
-  "apres": 3137,
+  "avant": 5678,
+  "hors_marques": 1447,
+  "femme_enfant": 1088,
+  "apres": 3143,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "hors marques · PUMA · PUMA Klim",
-   "hors marques · Pegador · Troy Plissee Summer Shirt",
-   "hors marques · GR10K · Waffle T-Shirt Apparel Male Red",
-   "hors marques · PUMA · PUMA x Louis Gabriel Nouchi Mostro Mule Frosted",
-   "hors marques · SC24 · Luggage Tag T-Shirt - Antique White",
-   "femme/enfant · Nike · Nike WMNS Dunk Low - Sail / Cacao Wow / Coconut Milk",
-   "hors marques · Wax London · Kurt - Black Washed Linen Shorts",
-   "hors marques · Trunk · Trunk Welbeck Flat Front Cotton Trousers: Navy",
-   "hors marques · KEEN · All Gender UNEEK Leather Sneaker  |  Oak Buff/Plaza Taupe"
+   "femme/enfant · Nike · Nike Air Force 1 '07 Essential - Femme Chaussures",
+   "femme/enfant · Jordan · Air Jordan 1 Mid",
+   "hors marques · Kenzo · Denim Pants Apparel",
+   "hors marques · Brain Dead · Kitten Yarn T-Shirt",
+   "femme/enfant · GANNI A/S · Heavy Denim Mini Dress",
+   "hors marques · Rave · 4028 Mule Padmores x Rave Acid Lime",
+   "femme/enfant · Nude Project · Challenger Culotte",
+   "hors marques · ANNE THOMAS · Anne Thomas - Ballerines Pavlova - Noir",
+   "hors marques · KEEN · Men's PNW Hoodie  |  Black"
   ]
  }
 }
