@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-03T12:40:06",
- "n_actifs": 2042,
- "n_total": 3318,
+ "maj": "2026-12-03T13:40:06",
+ "n_actifs": 2018,
+ "n_total": 3294,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -28,8 +28,8 @@
   "nuit_carhartt.com": 107,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 102,
-  "nuit_footpatrol.fr": 241,
+  "nuit_footlocker.fr": 68,
+  "nuit_footpatrol.fr": 237,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
   "snipes.com_total": 1561,
@@ -41,8 +41,8 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5813 → 3318 (1465 hors marques, 1030 femme/enfant)",
-  "Liens SMI créés en fin de passage : 33/33",
+  "Filtre marques du cœur + homme/unisexe : 5775 → 3294 (1479 hors marques, 1002 femme/enfant)",
+  "Liens SMI créés en fin de passage : 29/29",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -261,21 +261,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5813,
-  "hors_marques": 1465,
-  "femme_enfant": 1030,
-  "apres": 3318,
+  "avant": 5775,
+  "hors_marques": 1479,
+  "femme_enfant": 1002,
+  "apres": 3294,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · adidas · adidas x Pharrell Williams Yoga Women's",
-   "femme/enfant · adidas Originals · Gazelle Indoor",
-   "hors marques · James Perse · Vintage Pullover Sterling Apparel",
-   "hors marques · Judy Turner · Judy Turner Luc Cropped Sweater Black",
-   "hors marques · SLAM JAM SRL (ARIES ROA) · Cult Leader Airtex Longsleeve shirt",
-   "hors marques · Magic Castles · Crochet Knit Shirt Cacao Gradien",
-   "femme/enfant · KUNDO · K-40 Vega Diamond Band Ring",
-   "hors marques · 2100 GAZEX · Merci x Caramel - Drap-Housse En Gaze De Coton - Vert 77 Rue De Varenne",
-   "hors marques · KEEN · Men's Koven Waterproof Hiking Shoe  |  Dark Olive/Symphonic Sunset"
+   "femme/enfant · adidas · adidas x Wales Bonner Gazelle Women's",
+   "femme/enfant · Karl Kani · Prime Runner 2 Enfants",
+   "hors marques · Aspesi · Sem II Shirt Washed Denim Apparel",
+   "hors marques · Très Bien · TRÈS BIEN everywear Shopper XL Technical Nylon Print",
+   "hors marques · Aries · Aries Punk Muscle Vest  - White",
+   "hors marques · Coperni · Coperni Zip Ankle Boot - Black",
+   "hors marques · Wax London · Luca - Washed Beige Organic Cotton Denim Shorts",
+   "hors marques · Trunk · Trunk Dufour Suede Chukka Boot: Beige",
+   "hors marques · KEEN · All Gender UNEEK PLT Mary Jane Sneaker  |  Black Smooth Lea"
   ]
  }
 }
