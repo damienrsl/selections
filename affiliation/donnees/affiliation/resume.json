@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-03T13:40:06",
- "n_actifs": 2018,
- "n_total": 3294,
+ "maj": "2026-12-03T14:40:06",
+ "n_actifs": 1913,
+ "n_total": 3189,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -13,8 +13,7 @@
   "nike": 125,
   "nike_total_site": 1175,
   "footshop": 0,
-  "4elementos.com": 180,
-  "4elementos.com_total": 180,
+  "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -28,8 +27,8 @@
   "nuit_carhartt.com": 107,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 68,
-  "nuit_footpatrol.fr": 237,
+  "nuit_footlocker.fr": 144,
+  "nuit_footpatrol.fr": 242,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
   "snipes.com_total": 1561,
@@ -41,8 +40,9 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5775 → 3294 (1479 hors marques, 1002 femme/enfant)",
-  "Liens SMI créés en fin de passage : 29/29",
+  "4 Elementos : Expecting value: line 1 column 1 (char 0)",
+  "Filtre marques du cœur + homme/unisexe : 5676 → 3189 (1464 hors marques, 1023 femme/enfant)",
+  "Liens SMI créés en fin de passage : 1/1",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -236,7 +236,6 @@
   }
  ],
  "revendeurs_actifs": [
-  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -261,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5775,
-  "hors_marques": 1479,
-  "femme_enfant": 1002,
-  "apres": 3294,
+  "avant": 5676,
+  "hors_marques": 1464,
+  "femme_enfant": 1023,
+  "apres": 3189,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · adidas · adidas x Wales Bonner Gazelle Women's",
-   "femme/enfant · Karl Kani · Prime Runner 2 Enfants",
-   "hors marques · Aspesi · Sem II Shirt Washed Denim Apparel",
-   "hors marques · Très Bien · TRÈS BIEN everywear Shopper XL Technical Nylon Print",
-   "hors marques · Aries · Aries Punk Muscle Vest  - White",
-   "hors marques · Coperni · Coperni Zip Ankle Boot - Black",
-   "hors marques · Wax London · Luca - Washed Beige Organic Cotton Denim Shorts",
-   "hors marques · Trunk · Trunk Dufour Suede Chukka Boot: Beige",
-   "hors marques · KEEN · All Gender UNEEK PLT Mary Jane Sneaker  |  Black Smooth Lea"
+   "femme/enfant · adidas · adidas x Wales Bonner Karintha Women's",
+   "femme/enfant · adidas Originals · Predator Sala (GS)",
+   "hors marques · GR10K · Waffle T-Shirt Apparel Male Red",
+   "hors marques · PUMA · PUMA x Louis Gabriel Nouchi Mostro Mule Frosted",
+   "hors marques · 247 · 247 Pant - Taupe",
+   "hors marques · CDG Play · CT70 Hi Big Heart Blue",
+   "femme/enfant · lemontsaintmichel.fr · GIGI – CARDIGAN",
+   "hors marques · 2100 GAZEX · Merci x Caramel - Drap-Housse En Gaze De Coton - Vert 77 Rue De Varenne",
+   "hors marques · KEEN · Men's Koven Waterproof Hiking Boot  |  Bison/Mars Red"
   ]
  }
 }
