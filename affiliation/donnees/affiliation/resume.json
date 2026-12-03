@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-04T00:40:06",
- "n_actifs": 2061,
- "n_total": 3340,
+ "maj": "2026-12-04T01:40:06",
+ "n_actifs": 1995,
+ "n_total": 3271,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,7 +11,7 @@
  "sources": {
   "uniqlo": 172,
   "nike": 124,
-  "nike_total_site": 1191,
+  "nike_total_site": 1190,
   "footshop": 0,
   "4elementos.com": 179,
   "4elementos.com_total": 179,
@@ -25,11 +25,11 @@
   "smi_shopify_stadiumgoods.com": 14,
   "smi_shopify_thedoublef.com": 7,
   "smi_shopify_thejacketmaker.com": 6,
-  "nuit_carhartt.com": 110,
+  "nuit_carhartt.com": 107,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 144,
-  "nuit_footpatrol.fr": 242,
+  "nuit_footlocker.fr": 96,
+  "nuit_footpatrol.fr": 220,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
   "snipes.com_total": 1647,
@@ -41,8 +41,7 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5857 → 3340 (1470 hors marques, 1047 femme/enfant)",
-  "Liens SMI créés en fin de passage : 4/4",
+  "Filtre marques du cœur + homme/unisexe : 5784 → 3271 (1467 hors marques, 1046 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -261,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5857,
-  "hors_marques": 1470,
-  "femme_enfant": 1047,
-  "apres": 3340,
+  "avant": 5784,
+  "hors_marques": 1467,
+  "femme_enfant": 1046,
+  "apres": 3271,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Nike · Nike V5 Rnr - Femme Chaussures",
-   "femme/enfant · Nike · Sportswear Windrunner Mid-Rise Poly Knit Pants",
-   "hors marques · Sunnei · Compact Jersey Buco Hoodie Apparel",
-   "hors marques · OAMC Peacemaker · Men's Long Liner Ice Flow",
-   "hors marques · Aries · Aries Aged Temple Camo Sweatshort - Desert",
-   "hors marques · MP5 · Calot Black / Black",
-   "femme/enfant · Nude Project · Rally Tee",
-   "hors marques · 2100 GAZEX · Merci x Caramel - Housse De Couette En Gaze De Coton - Rose De Bagatelle",
-   "hors marques · KEEN · Men's PNW Hoodie  |  Black"
+   "femme/enfant · On · On Cloudvista 3 - Femme Chaussures",
+   "femme/enfant · Converse · Chuck Taylor All Star Lift",
+   "hors marques · Billionaire Boys Club · Astro Denim Short Apparel",
+   "femme/enfant · Guess USA · Women's Crackle Denim Dress Dark Brown Earth",
+   "femme/enfant · OperaSport ApS · Victoria Ruched Dress",
+   "hors marques · MP5 · Calot Cream / Silver",
+   "femme/enfant · Brixton · Porto Straw Fedora - Natural",
+   "hors marques · 2100 GAZEX · Merci x Caramel - Housse De Couette En Gaze De Coton - Gris Fusain",
+   "hors marques · KEEN · Men's Koven Waterproof Hiking Shoe  |  Dark Olive/Symphonic Sunset"
   ]
  }
 }
