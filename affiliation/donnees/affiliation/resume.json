@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-03T19:40:06",
- "n_actifs": 1879,
- "n_total": 3156,
+ "maj": "2026-12-03T20:40:12",
+ "n_actifs": 2028,
+ "n_total": 3305,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,10 +10,11 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 126,
-  "nike_total_site": 1195,
+  "nike": 125,
+  "nike_total_site": 1198,
   "footshop": 0,
-  "4elementos.com": 0,
+  "4elementos.com": 179,
+  "4elementos.com_total": 179,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -28,7 +29,7 @@
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
   "nuit_footlocker.fr": 96,
-  "nuit_footpatrol.fr": 240,
+  "nuit_footpatrol.fr": 239,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
   "snipes.com_total": 1561,
@@ -40,9 +41,7 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "4 Elementos : Expecting value: line 1 column 1 (char 0)",
-  "Filtre marques du cœur + homme/unisexe : 5628 → 3156 (1445 hors marques, 1027 femme/enfant)",
-  "Liens SMI créés en fin de passage : 2/4",
+  "Filtre marques du cœur + homme/unisexe : 5805 → 3305 (1465 hors marques, 1035 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -236,6 +235,7 @@
   }
  ],
  "revendeurs_actifs": [
+  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -260,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5628,
-  "hors_marques": 1445,
-  "femme_enfant": 1027,
-  "apres": 3156,
+  "avant": 5805,
+  "hors_marques": 1465,
+  "femme_enfant": 1035,
+  "apres": 3305,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · ASICS · ASICS Hypersync Femme",
-   "femme/enfant · adidas Originals · Teamgeist Tracktop",
-   "femme/enfant · Converse · Wmns Run Star Trainer Ruffle Sneaker",
-   "hors marques · CLOT · Corduroy Hooded Shirt (Beige)",
-   "hors marques · 247 · 247 DNA Seamless Shorts - Titanium",
-   "hors marques · The Attico · The Attico Cheope Mule - Degrade Blue",
-   "hors marques · Wax London · Didcot - Blue Double-Weave Seersucker Short-Sleeve Shirt",
-   "hors marques · Merz b. Schwanen · Merz b. Schwanen Relaxed Fit Cotton Pyjama Top: Striped Chambray",
-   "hors marques · KEEN · All Gender UNEEK PLT Mary Jane Sneaker  |  Black Smooth Lea"
+   "femme/enfant · Nike · Nike V5 Rnr - Femme Chaussures",
+   "femme/enfant · Converse · Chuck Taylor All Star Lift",
+   "hors marques · UNDERCOVER · Tee Castle Collage Apparel",
+   "femme/enfant · Nike · Women's Stüssy Insulated Mini Skirt White",
+   "hors marques · SLAM JAM SRL (ARIES ROA) · Cult Leader Airtex Longsleeve shirt",
+   "hors marques · CDG Play · CT70 Hi Big Heart Beige",
+   "hors marques · Wax London · Naples - Grey Marl Diamond Stripe Knitted Polo",
+   "hors marques · Trunk · Trunk Wigmore Wool Flannel Suit Jacket: Charcoal",
+   "hors marques · KEEN · All Gender UNEEK Leather Sneaker  |  Oak Buff/Plaza Taupe"
   ]
  }
 }
