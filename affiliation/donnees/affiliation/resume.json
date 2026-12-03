@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-03T15:40:06",
- "n_actifs": 1932,
- "n_total": 3208,
+ "maj": "2026-12-03T18:30:55",
+ "n_actifs": 1936,
+ "n_total": 3212,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,8 +10,8 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 125,
-  "nike_total_site": 1175,
+  "nike": 112,
+  "nike_total_site": 1192,
   "footshop": 0,
   "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
@@ -27,13 +27,13 @@
   "nuit_carhartt.com": 107,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 144,
-  "nuit_footpatrol.fr": 243,
+  "nuit_footlocker.fr": 96,
+  "nuit_footpatrol.fr": 241,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
   "snipes.com_total": 1561,
   "solebox.com": 400,
-  "solebox.com_total": 1774,
+  "solebox.com_total": 1913,
   "scrap_revendeurs": 10,
   "tout_scrap": 2500,
   "tout_boutiques": 76
@@ -41,7 +41,7 @@
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
   "4 Elementos : Expecting value: line 1 column 1 (char 0)",
-  "Filtre marques du cœur + homme/unisexe : 5677 → 3208 (1444 hors marques, 1025 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5614 → 3212 (1442 hors marques, 960 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -259,21 +259,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5677,
-  "hors_marques": 1444,
-  "femme_enfant": 1025,
-  "apres": 3208,
+  "avant": 5614,
+  "hors_marques": 1442,
+  "femme_enfant": 960,
+  "apres": 3212,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Nike · Nike Rift 2 Femme",
-   "femme/enfant · adidas Originals · Teamgeist Tracktop",
-   "femme/enfant · Converse · Wmns Run Star Trainer Ruffle Sneaker",
-   "hors marques · Canada Goose · Canada Goose Broadview T-Shirt",
-   "hors marques · Andersson Bell · Argyle Crew-neck Sweater (Black)",
-   "hors marques · Coperni · Coperni Zip Ankle Boot - Black",
-   "hors marques · Wax London · Sam - Bottle Green Textured Waffle Shorts",
-   "hors marques · Trunk · Trunk Duke Cotton 5 Pocket Trousers: Navy",
-   "hors marques · KEEN · Men's Koven Waterproof Hiking Boot  |  Bison/Mars Red"
+   "hors marques · Aquascutum · Aquascutum Iconic Club Check Shirt",
+   "hors marques · Karl Kani · 89 LXRY PRM`26",
+   "hors marques · AMI PARIS · Veste Zippee Apparel",
+   "hors marques · CLOT · M-65 Jacket (Olive)",
+   "hors marques · 247 · 247 Arc-2 Trainer - Cream",
+   "hors marques · S.W.C · PEARL S-STRIKE LEATHER WHITE-EARTH",
+   "hors marques · lemontsaintmichel.fr · PETRINA – PANTALON CHINO",
+   "hors marques · CQP · CQP Astra Suede Chukka Boot: Taupe",
+   "femme/enfant · KEEN · Women's UNEEK Astoria  |  Star White/Black"
   ]
  }
 }
