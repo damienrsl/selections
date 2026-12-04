@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-04T18:40:04",
- "n_actifs": 2031,
- "n_total": 3304,
+ "maj": "2026-12-04T19:40:04",
+ "n_actifs": 1922,
+ "n_total": 3195,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,11 +10,10 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 119,
-  "nike_total_site": 1191,
+  "nike": 117,
+  "nike_total_site": 1177,
   "footshop": 0,
-  "4elementos.com": 178,
-  "4elementos.com_total": 178,
+  "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -28,8 +27,8 @@
   "nuit_carhartt.com": 104,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 96,
-  "nuit_footpatrol.fr": 246,
+  "nuit_footlocker.fr": 144,
+  "nuit_footpatrol.fr": 245,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
   "snipes.com_total": 1582,
@@ -41,7 +40,9 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5801 → 3304 (1460 hors marques, 1037 femme/enfant)",
+  "4 Elementos : Expecting value: line 1 column 1 (char 0)",
+  "Filtre marques du cœur + homme/unisexe : 5668 → 3195 (1444 hors marques, 1029 femme/enfant)",
+  "Liens SMI créés en fin de passage : 1/1",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -235,7 +236,6 @@
   }
  ],
  "revendeurs_actifs": [
-  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -260,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5801,
-  "hors_marques": 1460,
-  "femme_enfant": 1037,
-  "apres": 3304,
+  "avant": 5668,
+  "hors_marques": 1444,
+  "femme_enfant": 1029,
+  "apres": 3195,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · adidas · adidas Originals Taekwondo Mei Elite Femme",
-   "femme/enfant · Nike · Pointe",
-   "femme/enfant · Autry · Wmns Windspin Low SJ01 Sneaker",
-   "femme/enfant · Our Legacy · Women's Cami Tank Top Washed",
-   "hors marques · OperaSport ApS · Jessy Top",
-   "hors marques · Soulland · Cara Puffer Jacket",
-   "femme/enfant · KUNDO · K- 39 Alzir Diamond Band Ring",
-   "hors marques · 2100 GAZEX · Merci x Caramel - Housse De Couette En Gaze De Coton - Gris Fusain",
-   "femme/enfant · KEEN · Women's Vista Energy (Carbon Toe)  |  Magnet/Rhubarb"
+   "femme/enfant · ASICS · ASICS Hypersync Femme",
+   "femme/enfant · Converse · Chuck Taylor All Star EVA Lift (GS)",
+   "femme/enfant · Converse · Wmns Run Star Trainer Ruffle Sneaker",
+   "hors marques · Canada Goose · Canada Goose Broadview T-Shirt",
+   "hors marques · ERL · ERL Pleated Chino Shorts",
+   "hors marques · By Far · By Far Clara Gloss - Olive",
+   "hors marques · Wax London · Aldred - Natural Linen-Cotton Revere Overshirt",
+   "hors marques · Trunk · Trunk Dufour Suede Chukka Boot: Beige",
+   "hors marques · KEEN · All Gender UNEEK Leather Sneaker  |  Oak Buff/Plaza Taupe"
   ]
  }
 }
