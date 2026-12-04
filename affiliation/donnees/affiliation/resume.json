@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-04T20:40:05",
- "n_actifs": 1921,
- "n_total": 3194,
+ "maj": "2026-12-04T21:40:06",
+ "n_actifs": 1865,
+ "n_total": 3138,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,7 +11,7 @@
  "sources": {
   "uniqlo": 172,
   "nike": 117,
-  "nike_total_site": 1175,
+  "nike_total_site": 1177,
   "footshop": 0,
   "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
@@ -27,13 +27,13 @@
   "nuit_carhartt.com": 104,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 144,
-  "nuit_footpatrol.fr": 245,
+  "nuit_footlocker.fr": 48,
+  "nuit_footpatrol.fr": 246,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
-  "snipes.com_total": 1582,
+  "snipes.com_total": 1717,
   "solebox.com": 400,
-  "solebox.com_total": 1906,
+  "solebox.com_total": 1944,
   "scrap_revendeurs": 10,
   "tout_scrap": 2500,
   "tout_boutiques": 76
@@ -41,7 +41,8 @@
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
   "4 Elementos : Expecting value: line 1 column 1 (char 0)",
-  "Filtre marques du cœur + homme/unisexe : 5668 → 3194 (1444 hors marques, 1030 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5573 → 3138 (1446 hors marques, 989 femme/enfant)",
+  "Liens SMI créés en fin de passage : 1/1",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -259,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5668,
-  "hors_marques": 1444,
-  "femme_enfant": 1030,
-  "apres": 3194,
+  "avant": 5573,
+  "hors_marques": 1446,
+  "femme_enfant": 989,
+  "apres": 3138,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · adidas · adidas F50 Tunit Mega Consortium Women's",
-   "femme/enfant · adidas Originals · Adistar Control 5 MJ",
-   "femme/enfant · Nike · Wmns Zoom Vomero 5 SP Sneaker",
-   "hors marques · END. LABEL · END. Fresh Produce Hoodie",
-   "hors marques · Andersson Bell · Argyle Crew-neck Sweater (Black)",
-   "hors marques · The Attico · The Attico Rem Sandal - Lycra Tricot Grey",
-   "hors marques · Wax London · Luca - Washed Beige Organic Cotton Denim Shorts",
-   "hors marques · Doppiaa · Doppiaa Aalghero Moleskin Pleated Trousers: Navy",
-   "femme/enfant · KEEN · Women's UNEEK 360 Sneaker  |  Vapor/Star White"
+   "femme/enfant · Nike · Nike LD-1000 Women's",
+   "hors marques · PEQUS · Aether Camo Vest",
+   "femme/enfant · Autry · Wmns Easknit Low Sneaker",
+   "hors marques · CLOT · Zip Up Coach Jacket (Green)",
+   "femme/enfant · adidas · Taekwondo Mei W",
+   "femme/enfant · Mizuno · Mizuno Women's Wave Daichi 8 GTX - Iron Gate / Nimbus Cloud / Black",
+   "hors marques · Houston · Houston Powder Frost Military (U.S. Air Force) Print T-Shirt White",
+   "hors marques · Trunk · Trunk Welbeck Flat Front Cotton Trousers: Greige",
+   "hors marques · KEEN · All Gender UNEEK PLT Mary Jane Sneaker  |  Birch Smooth Lea"
   ]
  }
 }
