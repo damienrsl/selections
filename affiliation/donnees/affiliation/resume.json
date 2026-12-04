@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-04T19:40:04",
- "n_actifs": 1922,
- "n_total": 3195,
+ "maj": "2026-12-04T20:40:05",
+ "n_actifs": 1921,
+ "n_total": 3194,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,7 +11,7 @@
  "sources": {
   "uniqlo": 172,
   "nike": 117,
-  "nike_total_site": 1177,
+  "nike_total_site": 1175,
   "footshop": 0,
   "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
@@ -41,8 +41,7 @@
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
   "4 Elementos : Expecting value: line 1 column 1 (char 0)",
-  "Filtre marques du cœur + homme/unisexe : 5668 → 3195 (1444 hors marques, 1029 femme/enfant)",
-  "Liens SMI créés en fin de passage : 1/1",
+  "Filtre marques du cœur + homme/unisexe : 5668 → 3194 (1444 hors marques, 1030 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -262,19 +261,19 @@
  "filtres": {
   "avant": 5668,
   "hors_marques": 1444,
-  "femme_enfant": 1029,
-  "apres": 3195,
+  "femme_enfant": 1030,
+  "apres": 3194,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · ASICS · ASICS Hypersync Femme",
-   "femme/enfant · Converse · Chuck Taylor All Star EVA Lift (GS)",
-   "femme/enfant · Converse · Wmns Run Star Trainer Ruffle Sneaker",
-   "hors marques · Canada Goose · Canada Goose Broadview T-Shirt",
-   "hors marques · ERL · ERL Pleated Chino Shorts",
-   "hors marques · By Far · By Far Clara Gloss - Olive",
-   "hors marques · Wax London · Aldred - Natural Linen-Cotton Revere Overshirt",
-   "hors marques · Trunk · Trunk Dufour Suede Chukka Boot: Beige",
-   "hors marques · KEEN · All Gender UNEEK Leather Sneaker  |  Oak Buff/Plaza Taupe"
+   "femme/enfant · adidas · adidas F50 Tunit Mega Consortium Women's",
+   "femme/enfant · adidas Originals · Adistar Control 5 MJ",
+   "femme/enfant · Nike · Wmns Zoom Vomero 5 SP Sneaker",
+   "hors marques · END. LABEL · END. Fresh Produce Hoodie",
+   "hors marques · Andersson Bell · Argyle Crew-neck Sweater (Black)",
+   "hors marques · The Attico · The Attico Rem Sandal - Lycra Tricot Grey",
+   "hors marques · Wax London · Luca - Washed Beige Organic Cotton Denim Shorts",
+   "hors marques · Doppiaa · Doppiaa Aalghero Moleskin Pleated Trousers: Navy",
+   "femme/enfant · KEEN · Women's UNEEK 360 Sneaker  |  Vapor/Star White"
   ]
  }
 }
