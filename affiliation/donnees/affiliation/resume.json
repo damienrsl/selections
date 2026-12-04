@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-04T23:40:05",
- "n_actifs": 1856,
- "n_total": 3129,
+ "maj": "2026-12-05T00:40:09",
+ "n_actifs": 1914,
+ "n_total": 3187,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,7 +11,7 @@
  "sources": {
   "uniqlo": 172,
   "nike": 117,
-  "nike_total_site": 1187,
+  "nike_total_site": 1186,
   "footshop": 0,
   "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
@@ -27,7 +27,7 @@
   "nuit_carhartt.com": 104,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 48,
+  "nuit_footlocker.fr": 144,
   "nuit_footpatrol.fr": 246,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
@@ -41,8 +41,8 @@
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
   "4 Elementos : Expecting value: line 1 column 1 (char 0)",
-  "Filtre marques du cœur + homme/unisexe : 5573 → 3129 (1456 hors marques, 988 femme/enfant)",
-  "Liens SMI créés en fin de passage : 26/27",
+  "Filtre marques du cœur + homme/unisexe : 5669 → 3187 (1447 hors marques, 1035 femme/enfant)",
+  "Liens SMI créés en fin de passage : 1/1",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -260,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5573,
-  "hors_marques": 1456,
-  "femme_enfant": 988,
-  "apres": 3129,
+  "avant": 5669,
+  "hors_marques": 1447,
+  "femme_enfant": 1035,
+  "apres": 3187,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "hors marques · Fred Perry · Fred Perry Tartan Oxford Shirt",
-   "femme/enfant · New Balance · 5030",
-   "femme/enfant · Autry · Wmns Medalist Low Sneaker",
-   "hors marques · Afew Goods · Afew Goods x ATONE LIFE & DEATH HOODIE \"NAVY\"",
-   "hors marques · Martine Rose · Martine Rose Logo Tight T-Shirt",
-   "hors marques · 259 SERAX · Serax - Coussin D'Intérieur Mombaers - Bleu",
-   "hors marques · tentree · Men's Mini Mystery Box (3 Items)",
-   "hors marques · Trunk · Trunk Harley Merino Crew Neck Sweater: Dark Olive",
-   "hors marques · KEEN · All Gender UNEEK PLT Mary Jane Sneaker  |  Birch Smooth Lea"
+   "femme/enfant · adidas · adidas F50 Tunit Mega Consortium Women's",
+   "hors marques · Pegador · Troy Plissee Summer Shirt",
+   "femme/enfant · Autry · Wmns Windspin Low Sneaker",
+   "hors marques · Sun Buddies · Sun Buddies Rei Tangerine",
+   "hors marques · Soulland · Soulland Eden Polo T-Shirt - Grey",
+   "hors marques · Marni · Marni Tie Sandal Nappa - Seashell",
+   "hors marques · Wax London · Kimpton - Beige Washed Linen Jacket",
+   "hors marques · Doppiaa · Doppiaa Aalghero Moleskin Pleated Trousers: Navy",
+   "hors marques · KEEN · All Gender UNEEK Leather Sneaker  |  Oak Buff/Plaza Taupe"
   ]
  }
 }
