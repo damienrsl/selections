@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-04T08:40:06",
- "n_actifs": 1868,
- "n_total": 3143,
+ "maj": "2026-12-04T09:40:06",
+ "n_actifs": 1871,
+ "n_total": 3146,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,7 +10,7 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 123,
+  "nike": 124,
   "nike_total_site": 1183,
   "footshop": 0,
   "4elementos.com": 0,
@@ -27,8 +27,8 @@
   "nuit_carhartt.com": 106,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 96,
-  "nuit_footpatrol.fr": 240,
+  "nuit_footlocker.fr": 95,
+  "nuit_footpatrol.fr": 243,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
   "snipes.com_total": 1603,
@@ -41,7 +41,7 @@
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
   "4 Elementos : Expecting value: line 1 column 1 (char 0)",
-  "Filtre marques du cœur + homme/unisexe : 5623 → 3143 (1443 hors marques, 1037 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5626 → 3146 (1443 hors marques, 1037 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -259,10 +259,10 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5623,
+  "avant": 5626,
   "hors_marques": 1443,
   "femme_enfant": 1037,
-  "apres": 3143,
+  "apres": 3146,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
    "femme/enfant · ASICS · ASICS Hypersync Femme",
