@@ -1,17 +1,17 @@
 {
- "maj": "2026-12-04T11:40:05",
- "n_actifs": 1874,
- "n_total": 3148,
+ "maj": "2026-12-04T12:40:08",
+ "n_actifs": 1864,
+ "n_total": 3138,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
-  "publiques": 575
+  "publiques": 574
  },
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 123,
-  "nike_total_site": 1170,
+  "nike": 113,
+  "nike_total_site": 1169,
   "footshop": 0,
   "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
@@ -27,8 +27,8 @@
   "nuit_carhartt.com": 105,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 104,
-  "nuit_footpatrol.fr": 243,
+  "nuit_footlocker.fr": 96,
+  "nuit_footpatrol.fr": 247,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
   "snipes.com_total": 1603,
@@ -41,7 +41,8 @@
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
   "4 Elementos : Expecting value: line 1 column 1 (char 0)",
-  "Filtre marques du cœur + homme/unisexe : 5633 → 3148 (1443 hors marques, 1042 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5619 → 3138 (1445 hors marques, 1036 femme/enfant)",
+  "Liens SMI créés en fin de passage : 1/1",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -259,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5633,
-  "hors_marques": 1443,
-  "femme_enfant": 1042,
-  "apres": 3148,
+  "avant": 5619,
+  "hors_marques": 1445,
+  "femme_enfant": 1036,
+  "apres": 3138,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "hors marques · PUMA · PUMA Klim",
-   "hors marques · Pegador · Troy Plissee Summer Shirt",
-   "hors marques · Daily Paper · Football Knit Sweater Apparel",
-   "hors marques · PUMA · PUMA Mostro Fey Gorp Clyde Royal",
-   "hors marques · Rhodolirion · RhodolirioN Strings Pants - Olive",
-   "femme/enfant · Nike · Nike WMNS Dunk Low - Sail / Cacao Wow / Coconut Milk",
-   "hors marques · Wax London · Naples - Ecru Retro Diamond Knitted Polo",
-   "hors marques · Trunk · Trunk Duke Cotton 5 Pocket Trousers: Navy",
-   "femme/enfant · KEEN · Women's Koven Waterproof Boot  |  Chipmunk/Violet Quartz"
+   "femme/enfant · adidas · adidas F50 Tunit Mega Consortium Women's",
+   "femme/enfant · Converse · Chuck Taylor All Star",
+   "hors marques · Aspesi · Bruce Shirt Apparel",
+   "hors marques · Très Bien · TRÈS BIEN everywear Shopper XL Technical Nylon Print",
+   "hors marques · Aries · Aries Punk Muscle Vest  - White",
+   "hors marques · Coperni · Coperni Zip Ankle Boot - Black",
+   "hors marques · Wax London · Luca - Washed Beige Organic Cotton Denim Shorts",
+   "hors marques · Trunk · Trunk Dufour Suede Chukka Boot: Beige",
+   "hors marques · KEEN · All Gender UNEEK PLT Mary Jane Sneaker  |  Black Smooth Lea"
   ]
  }
 }
