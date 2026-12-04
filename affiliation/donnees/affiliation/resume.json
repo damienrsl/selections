@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-04T12:40:08",
- "n_actifs": 1864,
- "n_total": 3138,
+ "maj": "2026-12-04T13:40:05",
+ "n_actifs": 1865,
+ "n_total": 3139,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,7 +11,7 @@
  "sources": {
   "uniqlo": 172,
   "nike": 113,
-  "nike_total_site": 1169,
+  "nike_total_site": 1186,
   "footshop": 0,
   "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
@@ -41,8 +41,7 @@
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
   "4 Elementos : Expecting value: line 1 column 1 (char 0)",
-  "Filtre marques du cœur + homme/unisexe : 5619 → 3138 (1445 hors marques, 1036 femme/enfant)",
-  "Liens SMI créés en fin de passage : 1/1",
+  "Filtre marques du cœur + homme/unisexe : 5619 → 3139 (1443 hors marques, 1037 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -261,20 +260,20 @@
  ],
  "filtres": {
   "avant": 5619,
-  "hors_marques": 1445,
-  "femme_enfant": 1036,
-  "apres": 3138,
+  "hors_marques": 1443,
+  "femme_enfant": 1037,
+  "apres": 3139,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · adidas · adidas F50 Tunit Mega Consortium Women's",
-   "femme/enfant · Converse · Chuck Taylor All Star",
-   "hors marques · Aspesi · Bruce Shirt Apparel",
-   "hors marques · Très Bien · TRÈS BIEN everywear Shopper XL Technical Nylon Print",
-   "hors marques · Aries · Aries Punk Muscle Vest  - White",
-   "hors marques · Coperni · Coperni Zip Ankle Boot - Black",
-   "hors marques · Wax London · Luca - Washed Beige Organic Cotton Denim Shorts",
-   "hors marques · Trunk · Trunk Dufour Suede Chukka Boot: Beige",
-   "hors marques · KEEN · All Gender UNEEK PLT Mary Jane Sneaker  |  Black Smooth Lea"
+   "femme/enfant · New Balance · New Balance 1890 Slip Femme",
+   "femme/enfant · Jordan · Air Jordan 1 Low SE",
+   "hors marques · Daily Paper · Garment Wash Pants Apparel",
+   "hors marques · Sun Buddies · Sun Buddies Amber Bottle Green",
+   "hors marques · SC24 · Permanent Vacation Cap - Antique White",
+   "hors marques · The Attico · The Attico Rem Sandal - Lycra Tricot Grey",
+   "hors marques · Wax London · Aldred - Natural Linen-Cotton Revere Overshirt",
+   "hors marques · Merz b. Schwanen · Merz b. Schwanen Relaxed Fit Cotton Pyjama Top: Striped Chambray",
+   "hors marques · KEEN · All Gender UNEEK PLT Mary Jane Sneaker  |  Birch Smooth Lea"
   ]
  }
 }
