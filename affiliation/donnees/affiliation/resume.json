@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-05T07:40:06",
- "n_actifs": 1884,
- "n_total": 3158,
+ "maj": "2026-12-05T08:40:06",
+ "n_actifs": 1879,
+ "n_total": 3154,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,8 +10,8 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 124,
-  "nike_total_site": 1167,
+  "nike": 122,
+  "nike_total_site": 1181,
   "footshop": 0,
   "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
@@ -24,11 +24,11 @@
   "smi_shopify_stadiumgoods.com": 14,
   "smi_shopify_thedoublef.com": 7,
   "smi_shopify_thejacketmaker.com": 6,
-  "nuit_carhartt.com": 105,
+  "nuit_carhartt.com": 106,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 48,
-  "nuit_footpatrol.fr": 245,
+  "nuit_footlocker.fr": 99,
+  "nuit_footpatrol.fr": 244,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
   "snipes.com_total": 1655,
@@ -41,7 +41,7 @@
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
   "4 Elementos : Expecting value: line 1 column 1 (char 0)",
-  "Filtre marques du cœur + homme/unisexe : 5580 → 3158 (1414 hors marques, 1008 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5629 → 3154 (1415 hors marques, 1060 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -259,21 +259,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5580,
-  "hors_marques": 1414,
-  "femme_enfant": 1008,
-  "apres": 3158,
+  "avant": 5629,
+  "hors_marques": 1415,
+  "femme_enfant": 1060,
+  "apres": 3154,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · PUMA · PUMA Mostro Women's",
-   "femme/enfant · Nike · Shox Woven Short",
-   "hors marques · Phipps · L/S Classic Shirt Apparel",
-   "hors marques · VINNY's · VINNY's Strapped Mule Suede - Dark Brown",
-   "femme/enfant · Adidas · Adidas Japan W *Leo*",
-   "hors marques · S.W.C · PRO-CUP 01 S-STRIKE LEATHER BLACK-WHITE",
-   "hors marques · DAVRILSUPPLY · SHEARLING JACKET",
-   "hors marques · Fedeli · Fedeli Light Striped Cashmere Sweater: Honey",
-   "femme/enfant · KEEN · Women's UNEEK WK Sneaker  |  Star White/Ballad Blue"
+   "hors marques · Medicom · Medicom BE@RBRICK Hitohata Usagi 1000%",
+   "hors marques · Pegador · Troy Plissee Summer Shirt",
+   "femme/enfant · Converse · Wmns Chuck 70 Sneaker",
+   "hors marques · Jil Sander · Jil Sander Short Sleeve Stripe Shirt White / Black",
+   "hors marques · SC24 · Permanent Vacation Cap - Antique White",
+   "hors marques · Coperni · Coperni Zip Ankle Boot - Black",
+   "hors marques · Wax London · Kimpton - Beige Washed Linen Jacket",
+   "hors marques · Trunk · Trunk Welbeck Flat Front Cotton Trousers: Navy",
+   "femme/enfant · KEEN · Women's Koven Waterproof Shoe  |  Magnet/Violet Quartz"
   ]
  }
 }
