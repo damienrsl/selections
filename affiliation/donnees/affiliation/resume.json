@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-05T04:40:04",
- "n_actifs": 1925,
- "n_total": 3198,
+ "maj": "2026-12-05T05:40:06",
+ "n_actifs": 1862,
+ "n_total": 3135,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,8 +10,8 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 121,
-  "nike_total_site": 1181,
+  "nike": 123,
+  "nike_total_site": 1182,
   "footshop": 0,
   "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
@@ -28,7 +28,7 @@
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
   "nuit_footlocker.fr": 96,
-  "nuit_footpatrol.fr": 245,
+  "nuit_footpatrol.fr": 223,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
   "snipes.com_total": 1655,
@@ -41,8 +41,7 @@
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
   "4 Elementos : Expecting value: line 1 column 1 (char 0)",
-  "Filtre marques du cœur + homme/unisexe : 5624 → 3198 (1419 hors marques, 1007 femme/enfant)",
-  "Liens SMI créés en fin de passage : 1/1",
+  "Filtre marques du cœur + homme/unisexe : 5604 → 3135 (1414 hors marques, 1055 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -260,21 +259,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5624,
-  "hors_marques": 1419,
-  "femme_enfant": 1007,
-  "apres": 3198,
+  "avant": 5604,
+  "hors_marques": 1414,
+  "femme_enfant": 1055,
+  "apres": 3135,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Converse · Converse Chuck 70 Hi Women's",
-   "hors marques · Karl Kani · Kani Runner 2",
-   "hors marques · Ambush · 3 Pack T-Shirt Apparel",
-   "hors marques · CLOT · Straight Leg Jeans (Black)",
-   "hors marques · Puma · Puma H-Street OG",
-   "hors marques · S.W.C · CASSON S-STRIKE LEATHER SUEDE BLACK",
-   "femme/enfant · lemontsaintmichel.fr · TAMIETTE – T-SHIRT BICOLORE",
-   "hors marques · Trunk · Trunk Welbeck Flat Front Cotton Trousers: Olive",
-   "hors marques · KEEN · All Gender UNEEK PLT Mary Jane Sneaker  |  Birch Smooth Lea"
+   "femme/enfant · adidas · adidas F50 Tunit Mega Consortium Women's",
+   "femme/enfant · Converse · Chuck Taylor All Star",
+   "hors marques · Ambush · A Patch Varsity Jacket Apparel",
+   "hors marques · Canada Goose · Canada Goose Broadview T-Shirt",
+   "hors marques · Andersson Bell · Argyle Crew-neck Sweater (Black)",
+   "hors marques · Coperni · Coperni Zip Ankle Boot - Black",
+   "hors marques · Wax London · Sam - Bottle Green Textured Waffle Shorts",
+   "hors marques · Trunk · Trunk Duke Cotton 5 Pocket Trousers: Navy",
+   "hors marques · KEEN · Men's Koven Waterproof Hiking Boot  |  Bison/Mars Red"
   ]
  }
 }
