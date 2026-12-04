@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-04T21:40:06",
- "n_actifs": 1865,
- "n_total": 3138,
+ "maj": "2026-12-04T22:40:05",
+ "n_actifs": 1854,
+ "n_total": 3127,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,7 +11,7 @@
  "sources": {
   "uniqlo": 172,
   "nike": 117,
-  "nike_total_site": 1177,
+  "nike_total_site": 1188,
   "footshop": 0,
   "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
@@ -27,7 +27,7 @@
   "nuit_carhartt.com": 104,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 48,
+  "nuit_footlocker.fr": 96,
   "nuit_footpatrol.fr": 246,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
@@ -41,8 +41,8 @@
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
   "4 Elementos : Expecting value: line 1 column 1 (char 0)",
-  "Filtre marques du cœur + homme/unisexe : 5573 → 3138 (1446 hors marques, 989 femme/enfant)",
-  "Liens SMI créés en fin de passage : 1/1",
+  "Filtre marques du cœur + homme/unisexe : 5621 → 3127 (1456 hors marques, 1038 femme/enfant)",
+  "Liens SMI créés en fin de passage : 22/22",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -260,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5573,
-  "hors_marques": 1446,
-  "femme_enfant": 989,
-  "apres": 3138,
+  "avant": 5621,
+  "hors_marques": 1456,
+  "femme_enfant": 1038,
+  "apres": 3127,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Nike · Nike LD-1000 Women's",
-   "hors marques · PEQUS · Aether Camo Vest",
-   "femme/enfant · Autry · Wmns Easknit Low Sneaker",
-   "hors marques · CLOT · Zip Up Coach Jacket (Green)",
-   "femme/enfant · adidas · Taekwondo Mei W",
-   "femme/enfant · Mizuno · Mizuno Women's Wave Daichi 8 GTX - Iron Gate / Nimbus Cloud / Black",
-   "hors marques · Houston · Houston Powder Frost Military (U.S. Air Force) Print T-Shirt White",
-   "hors marques · Trunk · Trunk Welbeck Flat Front Cotton Trousers: Greige",
-   "hors marques · KEEN · All Gender UNEEK PLT Mary Jane Sneaker  |  Birch Smooth Lea"
+   "femme/enfant · Nike · Nike Shox Z Calistra Women's",
+   "femme/enfant · adidas Originals · Taekwondo Lace",
+   "hors marques · 1017 ALYX 9SM · Ball Chain T-Shirt Apparel",
+   "hors marques · Kiko Kostadinov · Kiko Kostadinov Inex Cardigan Almond / Purple / Ivory",
+   "hors marques · MSFTSrep · Gilet Uomo/workwear Vest 85",
+   "hors marques · CDG Play · CT70 Hi Big Heart Beige",
+   "femme/enfant · lemontsaintmichel.fr · GIGI – CARDIGAN",
+   "hors marques · Merci · Merci - Housse Canapé Convertible - Bleu Pétrole",
+   "femme/enfant · KEEN · Women's Koven Waterproof Boot  |  Chipmunk/Violet Quartz"
   ]
  }
 }
