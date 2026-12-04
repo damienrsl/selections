@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-04T15:40:06",
- "n_actifs": 1913,
- "n_total": 3187,
+ "maj": "2026-12-04T16:40:05",
+ "n_actifs": 1884,
+ "n_total": 3157,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,7 +11,7 @@
  "sources": {
   "uniqlo": 172,
   "nike": 113,
-  "nike_total_site": 1187,
+  "nike_total_site": 1188,
   "footshop": 0,
   "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
@@ -24,10 +24,10 @@
   "smi_shopify_stadiumgoods.com": 14,
   "smi_shopify_thedoublef.com": 7,
   "smi_shopify_thejacketmaker.com": 6,
-  "nuit_carhartt.com": 105,
+  "nuit_carhartt.com": 104,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 144,
+  "nuit_footlocker.fr": 106,
   "nuit_footpatrol.fr": 247,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
@@ -41,7 +41,7 @@
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
   "4 Elementos : Expecting value: line 1 column 1 (char 0)",
-  "Filtre marques du cœur + homme/unisexe : 5667 → 3187 (1444 hors marques, 1036 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5628 → 3157 (1437 hors marques, 1034 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -259,20 +259,20 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5667,
-  "hors_marques": 1444,
-  "femme_enfant": 1036,
-  "apres": 3187,
+  "avant": 5628,
+  "hors_marques": 1437,
+  "femme_enfant": 1034,
+  "apres": 3157,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Nike · Nike Total90 Shox Magia Femme",
-   "femme/enfant · Converse · Chuck Taylor All Star",
-   "hors marques · Daily Paper · Garment Wash Pants Apparel",
-   "hors marques · Sun Buddies · Sun Buddies Amber Bottle Green",
-   "hors marques · SC24 · Permanent Vacation Cap - Antique White",
-   "hors marques · The Attico · The Attico Rem Sandal - Lycra Tricot Grey",
-   "hors marques · Wax London · Aldred - Natural Linen-Cotton Revere Overshirt",
-   "hors marques · Merz b. Schwanen · Merz b. Schwanen Relaxed Fit Cotton Pyjama Top: Striped Chambray",
+   "femme/enfant · Nike · Nike Air Rift Women's",
+   "hors marques · Karl Kani · Signature Wood Camo Waffle Longsleeve",
+   "hors marques · Sunnei · Light Jersey Classic T-Shirt Big Logo Embroidered Apparel",
+   "hors marques · Nadia Wire ApS · Secret stripes jumper",
+   "femme/enfant · CLOT · Kids Chinese Shirt (Blue)",
+   "hors marques · The Attico · The Attico Rem Mule 105mm - Black",
+   "hors marques · Wax London · Kyle - Light Khaki Organic Cotton Twill Shorts",
+   "hors marques · Mühlbauer · Mühlbauer Fur Felt Trilby Hat: Navy",
    "hors marques · KEEN · All Gender UNEEK PLT Mary Jane Sneaker  |  Birch Smooth Lea"
   ]
  }
