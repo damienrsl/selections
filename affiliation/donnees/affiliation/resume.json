@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-05T00:40:09",
- "n_actifs": 1914,
- "n_total": 3187,
+ "maj": "2026-12-05T01:40:06",
+ "n_actifs": 1868,
+ "n_total": 3141,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,8 +10,8 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 117,
-  "nike_total_site": 1186,
+  "nike": 121,
+  "nike_total_site": 1182,
   "footshop": 0,
   "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
@@ -27,7 +27,7 @@
   "nuit_carhartt.com": 104,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 144,
+  "nuit_footlocker.fr": 96,
   "nuit_footpatrol.fr": 246,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
@@ -41,8 +41,7 @@
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
   "4 Elementos : Expecting value: line 1 column 1 (char 0)",
-  "Filtre marques du cœur + homme/unisexe : 5669 → 3187 (1447 hors marques, 1035 femme/enfant)",
-  "Liens SMI créés en fin de passage : 1/1",
+  "Filtre marques du cœur + homme/unisexe : 5625 → 3141 (1447 hors marques, 1037 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -260,21 +259,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5669,
+  "avant": 5625,
   "hors_marques": 1447,
-  "femme_enfant": 1035,
-  "apres": 3187,
+  "femme_enfant": 1037,
+  "apres": 3141,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
    "femme/enfant · adidas · adidas F50 Tunit Mega Consortium Women's",
-   "hors marques · Pegador · Troy Plissee Summer Shirt",
-   "femme/enfant · Autry · Wmns Windspin Low Sneaker",
-   "hors marques · Sun Buddies · Sun Buddies Rei Tangerine",
-   "hors marques · Soulland · Soulland Eden Polo T-Shirt - Grey",
-   "hors marques · Marni · Marni Tie Sandal Nappa - Seashell",
-   "hors marques · Wax London · Kimpton - Beige Washed Linen Jacket",
-   "hors marques · Doppiaa · Doppiaa Aalghero Moleskin Pleated Trousers: Navy",
-   "hors marques · KEEN · All Gender UNEEK Leather Sneaker  |  Oak Buff/Plaza Taupe"
+   "femme/enfant · Karl Kani · Prime Runner 2 Enfants",
+   "hors marques · Daily Paper · Football Knit Sweater Apparel",
+   "hors marques · PUMA · PUMA King Indoor Puma Black / Warm White",
+   "hors marques · Aries · Aries Who Knows SS Ringer Tee  - Pink",
+   "femme/enfant · Jordan · Jordan WMNS Air Jordan 2 Retro - Off Noir / Sky J Mauve / Guava",
+   "hors marques · Wax London · Kurt - Black Washed Linen Shorts",
+   "hors marques · Trunk · Trunk Wigmore Wool Flannel Suit Jacket: Charcoal",
+   "femme/enfant · KEEN · Women's Koven Waterproof Shoe  |  Magnet/Violet Quartz"
   ]
  }
 }
