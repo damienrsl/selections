@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-05T03:40:05",
- "n_actifs": 1868,
- "n_total": 3141,
+ "maj": "2026-12-05T04:40:04",
+ "n_actifs": 1925,
+ "n_total": 3198,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,7 +11,7 @@
  "sources": {
   "uniqlo": 172,
   "nike": 121,
-  "nike_total_site": 1182,
+  "nike_total_site": 1181,
   "footshop": 0,
   "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
@@ -28,12 +28,12 @@
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
   "nuit_footlocker.fr": 96,
-  "nuit_footpatrol.fr": 243,
+  "nuit_footpatrol.fr": 245,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
-  "snipes.com_total": 1717,
+  "snipes.com_total": 1655,
   "solebox.com": 400,
-  "solebox.com_total": 1944,
+  "solebox.com_total": 2885,
   "scrap_revendeurs": 10,
   "tout_scrap": 2500,
   "tout_boutiques": 76
@@ -41,7 +41,8 @@
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
   "4 Elementos : Expecting value: line 1 column 1 (char 0)",
-  "Filtre marques du cœur + homme/unisexe : 5622 → 3141 (1445 hors marques, 1036 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5624 → 3198 (1419 hors marques, 1007 femme/enfant)",
+  "Liens SMI créés en fin de passage : 1/1",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -259,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5622,
-  "hors_marques": 1445,
-  "femme_enfant": 1036,
-  "apres": 3141,
+  "avant": 5624,
+  "hors_marques": 1419,
+  "femme_enfant": 1007,
+  "apres": 3198,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Nike · Nike Total90 Shox Magia Femme",
-   "femme/enfant · Karl Kani · Retro Jorts",
-   "hors marques · Aspesi · Sem II Shirt Washed Denim Apparel",
-   "hors marques · Très Bien · TRÈS BIEN everywear Shopper XL Technical Nylon Print",
-   "hors marques · Aries · Aries Punk Muscle Vest  - White",
-   "hors marques · Coperni · Coperni Zip Ankle Boot - Black",
-   "hors marques · Wax London · Luca - Washed Beige Organic Cotton Denim Shorts",
-   "hors marques · Trunk · Trunk Dufour Suede Chukka Boot: Beige",
-   "hors marques · KEEN · All Gender UNEEK PLT Mary Jane Sneaker  |  Black Smooth Lea"
+   "femme/enfant · Converse · Converse Chuck 70 Hi Women's",
+   "hors marques · Karl Kani · Kani Runner 2",
+   "hors marques · Ambush · 3 Pack T-Shirt Apparel",
+   "hors marques · CLOT · Straight Leg Jeans (Black)",
+   "hors marques · Puma · Puma H-Street OG",
+   "hors marques · S.W.C · CASSON S-STRIKE LEATHER SUEDE BLACK",
+   "femme/enfant · lemontsaintmichel.fr · TAMIETTE – T-SHIRT BICOLORE",
+   "hors marques · Trunk · Trunk Welbeck Flat Front Cotton Trousers: Olive",
+   "hors marques · KEEN · All Gender UNEEK PLT Mary Jane Sneaker  |  Birch Smooth Lea"
   ]
  }
 }
