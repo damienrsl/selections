@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-04T14:40:05",
- "n_actifs": 1879,
- "n_total": 3153,
+ "maj": "2026-12-04T15:40:06",
+ "n_actifs": 1913,
+ "n_total": 3187,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -27,7 +27,7 @@
   "nuit_carhartt.com": 105,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 109,
+  "nuit_footlocker.fr": 144,
   "nuit_footpatrol.fr": 247,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
@@ -41,7 +41,7 @@
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
   "4 Elementos : Expecting value: line 1 column 1 (char 0)",
-  "Filtre marques du cœur + homme/unisexe : 5632 → 3153 (1444 hors marques, 1035 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5667 → 3187 (1444 hors marques, 1036 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -259,21 +259,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5632,
+  "avant": 5667,
   "hors_marques": 1444,
-  "femme_enfant": 1035,
-  "apres": 3153,
+  "femme_enfant": 1036,
+  "apres": 3187,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · adidas · adidas F50 Tunit Mega Consortium Women's",
-   "hors marques · Pegador · Jovren Structured Shirt Washed",
-   "hors marques · Aspesi · Sem II Shirt Washed Denim Apparel",
-   "hors marques · PUMA · PUMA Talon OG Lime Pow",
-   "hors marques · Aries · Aries Who Knows SS Ringer Tee  - Pink",
-   "femme/enfant · Nike · Nike WMNS Dunk Low - Sail / Cacao Wow / Coconut Milk",
-   "hors marques · Wax London · Naples - Grey Marl Diamond Stripe Knitted Polo",
-   "hors marques · 2100 GAZEX · Merci x Caramel - Drap-Housse En Gaze De Coton - Vert 77 Rue De Varenne",
-   "femme/enfant · KEEN · Women's Vista Energy (Carbon Toe)  |  Magnet/Rhubarb"
+   "femme/enfant · Nike · Nike Total90 Shox Magia Femme",
+   "femme/enfant · Converse · Chuck Taylor All Star",
+   "hors marques · Daily Paper · Garment Wash Pants Apparel",
+   "hors marques · Sun Buddies · Sun Buddies Amber Bottle Green",
+   "hors marques · SC24 · Permanent Vacation Cap - Antique White",
+   "hors marques · The Attico · The Attico Rem Sandal - Lycra Tricot Grey",
+   "hors marques · Wax London · Aldred - Natural Linen-Cotton Revere Overshirt",
+   "hors marques · Merz b. Schwanen · Merz b. Schwanen Relaxed Fit Cotton Pyjama Top: Striped Chambray",
+   "hors marques · KEEN · All Gender UNEEK PLT Mary Jane Sneaker  |  Birch Smooth Lea"
   ]
  }
 }
