@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-05T05:40:06",
- "n_actifs": 1862,
- "n_total": 3135,
+ "maj": "2026-12-05T06:40:06",
+ "n_actifs": 1884,
+ "n_total": 3158,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,8 +10,8 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 123,
-  "nike_total_site": 1182,
+  "nike": 122,
+  "nike_total_site": 1180,
   "footshop": 0,
   "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
@@ -24,11 +24,11 @@
   "smi_shopify_stadiumgoods.com": 14,
   "smi_shopify_thedoublef.com": 7,
   "smi_shopify_thejacketmaker.com": 6,
-  "nuit_carhartt.com": 104,
+  "nuit_carhartt.com": 105,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 96,
-  "nuit_footpatrol.fr": 223,
+  "nuit_footlocker.fr": 48,
+  "nuit_footpatrol.fr": 245,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
   "snipes.com_total": 1655,
@@ -41,7 +41,8 @@
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
   "4 Elementos : Expecting value: line 1 column 1 (char 0)",
-  "Filtre marques du cœur + homme/unisexe : 5604 → 3135 (1414 hors marques, 1055 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5578 → 3158 (1414 hors marques, 1006 femme/enfant)",
+  "Liens SMI créés en fin de passage : 1/1",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -259,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5604,
+  "avant": 5578,
   "hors_marques": 1414,
-  "femme_enfant": 1055,
-  "apres": 3135,
+  "femme_enfant": 1006,
+  "apres": 3158,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · adidas · adidas F50 Tunit Mega Consortium Women's",
-   "femme/enfant · Converse · Chuck Taylor All Star",
-   "hors marques · Ambush · A Patch Varsity Jacket Apparel",
-   "hors marques · Canada Goose · Canada Goose Broadview T-Shirt",
-   "hors marques · Andersson Bell · Argyle Crew-neck Sweater (Black)",
-   "hors marques · Coperni · Coperni Zip Ankle Boot - Black",
-   "hors marques · Wax London · Sam - Bottle Green Textured Waffle Shorts",
-   "hors marques · Trunk · Trunk Duke Cotton 5 Pocket Trousers: Navy",
-   "hors marques · KEEN · Men's Koven Waterproof Hiking Boot  |  Bison/Mars Red"
+   "femme/enfant · New Balance · New Balance 550 Women's",
+   "hors marques · Pegador · Jovren Structured Shorts",
+   "hors marques · GR10K · IBQ Utility Cut Short Apparel",
+   "hors marques · CLOT · Detachable Denim Jacket (Black)",
+   "femme/enfant · Thinking MU · Gabardina paper touch Kusama",
+   "hors marques · S.W.C · PRO-CUP 01 S-STRIKE LEATHER WHITE-GREEN",
+   "hors marques · 3sixteen · 3sixteen Country Jacket Waxed Nylon Black",
+   "hors marques · Incotex · Incotex Regular Cotton Needlecord Trousers: Mushroom",
+   "femme/enfant · KEEN · Women's UNEEK Astoria  |  Star White/Black"
   ]
  }
 }
