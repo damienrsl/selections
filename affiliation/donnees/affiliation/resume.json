@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-05T02:40:05",
+ "maj": "2026-12-05T03:40:05",
  "n_actifs": 1868,
  "n_total": 3141,
  "n_tout": 2500,
@@ -28,7 +28,7 @@
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
   "nuit_footlocker.fr": 96,
-  "nuit_footpatrol.fr": 246,
+  "nuit_footpatrol.fr": 243,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
   "snipes.com_total": 1717,
@@ -41,7 +41,7 @@
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
   "4 Elementos : Expecting value: line 1 column 1 (char 0)",
-  "Filtre marques du cœur + homme/unisexe : 5625 → 3141 (1447 hors marques, 1037 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5622 → 3141 (1445 hors marques, 1036 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -259,21 +259,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5625,
-  "hors_marques": 1447,
-  "femme_enfant": 1037,
+  "avant": 5622,
+  "hors_marques": 1445,
+  "femme_enfant": 1036,
   "apres": 3141,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · adidas · adidas F50 Tunit Mega Consortium Women's",
-   "femme/enfant · Karl Kani · Prime Runner 2 Enfants",
-   "hors marques · Daily Paper · Football Knit Sweater Apparel",
-   "hors marques · PUMA · PUMA King Indoor Puma Black / Warm White",
-   "hors marques · Aries · Aries Who Knows SS Ringer Tee  - Pink",
-   "femme/enfant · Jordan · Jordan WMNS Air Jordan 2 Retro - Off Noir / Sky J Mauve / Guava",
-   "hors marques · Wax London · Kurt - Black Washed Linen Shorts",
-   "hors marques · Trunk · Trunk Wigmore Wool Flannel Suit Jacket: Charcoal",
-   "femme/enfant · KEEN · Women's Koven Waterproof Shoe  |  Magnet/Violet Quartz"
+   "femme/enfant · Nike · Nike Total90 Shox Magia Femme",
+   "femme/enfant · Karl Kani · Retro Jorts",
+   "hors marques · Aspesi · Sem II Shirt Washed Denim Apparel",
+   "hors marques · Très Bien · TRÈS BIEN everywear Shopper XL Technical Nylon Print",
+   "hors marques · Aries · Aries Punk Muscle Vest  - White",
+   "hors marques · Coperni · Coperni Zip Ankle Boot - Black",
+   "hors marques · Wax London · Luca - Washed Beige Organic Cotton Denim Shorts",
+   "hors marques · Trunk · Trunk Dufour Suede Chukka Boot: Beige",
+   "hors marques · KEEN · All Gender UNEEK PLT Mary Jane Sneaker  |  Black Smooth Lea"
   ]
  }
 }
