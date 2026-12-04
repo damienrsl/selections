@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-04T16:40:05",
- "n_actifs": 1884,
- "n_total": 3157,
+ "maj": "2026-12-04T17:40:06",
+ "n_actifs": 1923,
+ "n_total": 3196,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,7 +10,7 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 113,
+  "nike": 111,
   "nike_total_site": 1188,
   "footshop": 0,
   "4elementos.com": 0,
@@ -27,8 +27,8 @@
   "nuit_carhartt.com": 104,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 106,
-  "nuit_footpatrol.fr": 247,
+  "nuit_footlocker.fr": 144,
+  "nuit_footpatrol.fr": 246,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
   "snipes.com_total": 1582,
@@ -41,7 +41,8 @@
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
   "4 Elementos : Expecting value: line 1 column 1 (char 0)",
-  "Filtre marques du cœur + homme/unisexe : 5628 → 3157 (1437 hors marques, 1034 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5663 → 3196 (1440 hors marques, 1027 femme/enfant)",
+  "Liens SMI créés en fin de passage : 5/5",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -259,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5628,
-  "hors_marques": 1437,
-  "femme_enfant": 1034,
-  "apres": 3157,
+  "avant": 5663,
+  "hors_marques": 1440,
+  "femme_enfant": 1027,
+  "apres": 3196,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
    "femme/enfant · Nike · Nike Air Rift Women's",
-   "hors marques · Karl Kani · Signature Wood Camo Waffle Longsleeve",
-   "hors marques · Sunnei · Light Jersey Classic T-Shirt Big Logo Embroidered Apparel",
+   "femme/enfant · Jordan · Air Jordan 3 \"Spring is in the Air\"",
+   "hors marques · Opening Ceremony · TD 4 Boxes Print Reg. T-Shirt black multicolor Apparel",
    "hors marques · Nadia Wire ApS · Secret stripes jumper",
-   "femme/enfant · CLOT · Kids Chinese Shirt (Blue)",
-   "hors marques · The Attico · The Attico Rem Mule 105mm - Black",
-   "hors marques · Wax London · Kyle - Light Khaki Organic Cotton Twill Shorts",
-   "hors marques · Mühlbauer · Mühlbauer Fur Felt Trilby Hat: Navy",
-   "hors marques · KEEN · All Gender UNEEK PLT Mary Jane Sneaker  |  Birch Smooth Lea"
+   "hors marques · 247 · 247 DNA Seamless Shorts - Titanium",
+   "hors marques · By Far · By Far Clara Gloss - Olive",
+   "hors marques · Wax London · Luca - Washed Beige Organic Cotton Denim Shorts",
+   "hors marques · Trunk · Trunk Welbeck Flat Front Cotton Trousers: Navy",
+   "femme/enfant · KEEN · Women's Koven Waterproof Boot  |  Chipmunk/Violet Quartz"
   ]
  }
 }
