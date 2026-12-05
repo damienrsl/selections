@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-05T17:40:08",
- "n_actifs": 1884,
- "n_total": 3158,
+ "maj": "2026-12-05T18:40:07",
+ "n_actifs": 1882,
+ "n_total": 3156,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,8 +10,8 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 122,
-  "nike_total_site": 1183,
+  "nike": 121,
+  "nike_total_site": 1180,
   "footshop": 0,
   "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
@@ -28,7 +28,7 @@
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
   "nuit_footlocker.fr": 104,
-  "nuit_footpatrol.fr": 247,
+  "nuit_footpatrol.fr": 244,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
   "snipes.com_total": 1578,
@@ -41,7 +41,7 @@
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
   "4 Elementos : Expecting value: line 1 column 1 (char 0)",
-  "Filtre marques du cœur + homme/unisexe : 5637 → 3158 (1422 hors marques, 1057 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5633 → 3156 (1420 hors marques, 1057 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -259,21 +259,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5637,
-  "hors_marques": 1422,
+  "avant": 5633,
+  "hors_marques": 1420,
   "femme_enfant": 1057,
-  "apres": 3158,
+  "apres": 3156,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "hors marques · Medicom · Medicom BE@RBRICK Gayer-Anderson Cat 1000%",
-   "hors marques · Urban Classics · Ultra Heavy Sweatpants",
-   "femme/enfant · adidas Originals · Wmns Handball Spezial Loafer Suede Sneaker",
-   "hors marques · PUMA · PUMA Talon OG Lime Pow",
-   "hors marques · Aries · Aries Who Knows SS Ringer Tee  - Pink",
-   "femme/enfant · Nike · Nike WMNS Dunk Low - Sail / Cacao Wow / Coconut Milk",
-   "hors marques · Wax London · Naples - Grey Marl Diamond Stripe Knitted Polo",
-   "hors marques · 2100 GAZEX · Merci x Caramel - Drap-Housse En Gaze De Coton - Vert 77 Rue De Varenne",
-   "femme/enfant · KEEN · Women's Vista Energy (Carbon Toe)  |  Magnet/Rhubarb"
+   "femme/enfant · adidas · adidas x Wales Bonner Karintha Women's",
+   "femme/enfant · Karl Kani · Prime Runner 2 Enfants",
+   "femme/enfant · adidas Originals · Wmns Paris Sneaker",
+   "hors marques · Très Bien · TRÈS BIEN everywear Shopper XL Technical Nylon Print",
+   "hors marques · Soulland · Soulland Eden Polo T-Shirt - Grey",
+   "hors marques · The Attico · The Attico Devon Mule 115mm - Raso Pink",
+   "hors marques · Wax London · Kurt - Black Washed Linen Shorts",
+   "hors marques · Trunk · Trunk Duke Cotton 5 Pocket Trousers: Navy",
+   "hors marques · KEEN · Men's Koven Waterproof Hiking Shoe  |  Dark Olive/Symphonic Sunset"
   ]
  }
 }
