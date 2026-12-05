@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-05T10:40:05",
- "n_actifs": 2033,
- "n_total": 3307,
+ "maj": "2026-12-05T11:40:06",
+ "n_actifs": 1930,
+ "n_total": 3204,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -13,8 +13,7 @@
   "nike": 122,
   "nike_total_site": 1182,
   "footshop": 0,
-  "4elementos.com": 177,
-  "4elementos.com_total": 177,
+  "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -28,7 +27,7 @@
   "nuit_carhartt.com": 105,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 96,
+  "nuit_footlocker.fr": 192,
   "nuit_footpatrol.fr": 245,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
@@ -41,7 +40,8 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5803 → 3307 (1442 hors marques, 1054 femme/enfant)",
+  "4 Elementos : Expecting value: line 1 column 1 (char 0)",
+  "Filtre marques du cœur + homme/unisexe : 5722 → 3204 (1422 hors marques, 1096 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -235,7 +235,6 @@
   }
  ],
  "revendeurs_actifs": [
-  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -260,21 +259,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5803,
-  "hors_marques": 1442,
-  "femme_enfant": 1054,
-  "apres": 3307,
+  "avant": 5722,
+  "hors_marques": 1422,
+  "femme_enfant": 1096,
+  "apres": 3204,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Nike · Nike V5 Rnr - Femme Chaussures",
-   "femme/enfant · adidas Originals · Gazelle Bold",
-   "femme/enfant · Autry · Wmns Reelwind Low Sneaker",
-   "femme/enfant · Nike · Women's Stüssy Insulated Mini Skirt White",
-   "femme/enfant · GANNI A/S · Stripe Cotton Pleated Mini Skirt",
-   "hors marques · Bricks and Wood · Coffe Heavy Knit Beanie",
-   "femme/enfant · KUNDO · K- 56 Eta Raw Uncut Diamond Ring",
-   "hors marques · 2100 GAZEX · Merci - Drap-Housse En Gaze De Coton - Brun Haussmann",
-   "hors marques · KEEN · Men's Koven Waterproof Hiking Boot  |  Bison/Mars Red"
+   "femme/enfant · adidas · adidas Samba OG - Femme Chaussures",
+   "femme/enfant · New Balance · Interlock Full Zip",
+   "femme/enfant · adidas Originals · Wmns EQT Top Apparel",
+   "hors marques · OAMC Peacemaker · Men's Combat Shorts Ice Flow",
+   "hors marques · Aries · Aries Aged Temple Camo Sweat - Desert",
+   "hors marques · Connie Costas · Bitch Beanie Black",
+   "femme/enfant · Nude Project · Rally Mesh Long-Sleeve Tee Ash",
+   "hors marques · Momoni · Momoni - Pantalon Jacques - Beige",
+   "hors marques · KEEN · Men's PNW Hoodie  |  Olivine"
   ]
  }
 }
