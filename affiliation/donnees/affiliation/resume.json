@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-05T18:40:07",
- "n_actifs": 1882,
- "n_total": 3156,
+ "maj": "2026-12-05T19:40:06",
+ "n_actifs": 1881,
+ "n_total": 3154,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,7 +11,7 @@
  "sources": {
   "uniqlo": 172,
   "nike": 121,
-  "nike_total_site": 1180,
+  "nike_total_site": 1179,
   "footshop": 0,
   "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
@@ -24,11 +24,11 @@
   "smi_shopify_stadiumgoods.com": 14,
   "smi_shopify_thedoublef.com": 7,
   "smi_shopify_thejacketmaker.com": 6,
-  "nuit_carhartt.com": 106,
+  "nuit_carhartt.com": 105,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 104,
-  "nuit_footpatrol.fr": 244,
+  "nuit_footlocker.fr": 96,
+  "nuit_footpatrol.fr": 247,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
   "snipes.com_total": 1578,
@@ -41,7 +41,8 @@
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
   "4 Elementos : Expecting value: line 1 column 1 (char 0)",
-  "Filtre marques du cœur + homme/unisexe : 5633 → 3156 (1420 hors marques, 1057 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5627 → 3154 (1423 hors marques, 1050 femme/enfant)",
+  "Liens SMI créés en fin de passage : 26/26",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -259,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5633,
-  "hors_marques": 1420,
-  "femme_enfant": 1057,
-  "apres": 3156,
+  "avant": 5627,
+  "hors_marques": 1423,
+  "femme_enfant": 1050,
+  "apres": 3154,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · adidas · adidas x Wales Bonner Karintha Women's",
-   "femme/enfant · Karl Kani · Prime Runner 2 Enfants",
-   "femme/enfant · adidas Originals · Wmns Paris Sneaker",
-   "hors marques · Très Bien · TRÈS BIEN everywear Shopper XL Technical Nylon Print",
-   "hors marques · Soulland · Soulland Eden Polo T-Shirt - Grey",
-   "hors marques · The Attico · The Attico Devon Mule 115mm - Raso Pink",
-   "hors marques · Wax London · Kurt - Black Washed Linen Shorts",
-   "hors marques · Trunk · Trunk Duke Cotton 5 Pocket Trousers: Navy",
-   "hors marques · KEEN · Men's Koven Waterproof Hiking Shoe  |  Dark Olive/Symphonic Sunset"
+   "femme/enfant · adidas · adidas x Wales Bonner Gazelle Women's",
+   "femme/enfant · Karl Kani · Retro Jorts",
+   "hors marques · Ambush · Sponge Mix Jacket Tree House Apparel",
+   "hors marques · Canada Goose · Canada Goose Broadview T-Shirt",
+   "hors marques · ERL · ERL Pleated Chino Shorts",
+   "hors marques · By Far · By Far Clara Gloss - Olive",
+   "hors marques · Wax London · Aldred - Natural Linen-Cotton Revere Overshirt",
+   "hors marques · Trunk · Trunk Dufour Suede Chukka Boot: Beige",
+   "hors marques · KEEN · All Gender UNEEK Leather Sneaker  |  Oak Buff/Plaza Taupe"
   ]
  }
 }
