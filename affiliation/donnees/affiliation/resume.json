@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-06T02:24:55",
- "n_actifs": 1485,
- "n_total": 2758,
+ "maj": "2026-12-06T07:02:36",
+ "n_actifs": 1985,
+ "n_total": 3258,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -12,7 +12,8 @@
   "uniqlo": 172,
   "nike": 0,
   "footshop": 0,
-  "4elementos.com": 0,
+  "4elementos.com": 177,
+  "4elementos.com_total": 177,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -29,19 +30,17 @@
   "nuit_footlocker.fr": 96,
   "nuit_footpatrol.fr": 247,
   "nuit_sizeofficial.fr": 400,
-  "snipes.com": 0,
-  "solebox.com": 0,
+  "snipes.com": 400,
+  "snipes.com_total": 1661,
+  "solebox.com": 400,
+  "solebox.com_total": 2866,
   "scrap_revendeurs": 10,
   "tout_scrap": 2500,
   "tout_boutiques": 76
  },
  "notes": [
-  "Nike : Connection timed out during banner exchange\nConnection to UNKNOWN port 65535 timed out",
-  "Footshop/Diggeur : <urlopen error [Errno 54] Connection reset by peer>",
-  "4 Elementos : Connection reset by 5.223.39.238 port 22\nConnection closed by UNKNOWN port 65535",
-  "Snipes (flux Awin) : <urlopen error [Errno 54] Connection reset by peer>",
-  "solebox (flux Awin) : <urlopen error [Errno 54] Connection reset by peer>",
-  "Filtre marques du cœur + homme/unisexe : 4706 → 2758 (1227 hors marques, 721 femme/enfant)",
+  "Nike : Command '['/Users/damienroussel/.local/share/damienprime/cerveau/ssh', 'python3 ~/tokn/outils/nike-wall.py 8']' timed out after 300 seconds",
+  "Filtre marques du cœur + homme/unisexe : 5683 → 3258 (1445 hors marques, 980 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -235,6 +234,7 @@
   }
  ],
  "revendeurs_actifs": [
+  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -250,27 +250,29 @@
   "Reebok FR",
   "Size Official",
   "Sneakersnstuff",
+  "Snipes",
   "Stadium Goods FR",
   "The DoubleF",
   "The Jacket Maker",
-  "Uniqlo"
+  "Uniqlo",
+  "solebox"
  ],
  "filtres": {
-  "avant": 4706,
-  "hors_marques": 1227,
-  "femme_enfant": 721,
-  "apres": 2758,
+  "avant": 5683,
+  "hors_marques": 1445,
+  "femme_enfant": 980,
+  "apres": 3258,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · UGG · UGG Lowmel Femme",
-   "femme/enfant · Nike · W Air Max Craze",
-   "hors marques · Global Wear ApS - STAMM · Toga T-shirt",
-   "hors marques · Cali · Sporty La Crewneck Black",
-   "hors marques · DAVRILSUPPLY · PATCH JACKET",
-   "femme/enfant · Brixton · Dolly Slim L/S Knit T-Shirt - Gold Metallic",
-   "hors marques · Flea-T · Flea-T Sweatshirt Bandida Pigment Dyed Sage",
-   "hors marques · Garmont Outdoor · ACBC X GARMONT - LAGOM LITE",
-   "hors marques · Wax London · Kurt - Indigo Dobby Textured Organic Cotton Shorts"
+   "femme/enfant · adidas · adidas Originals Hamburg - size? exclusive Women's",
+   "femme/enfant · Vans · JN Knu Skool (GS)",
+   "hors marques · Phipps · L/S Classic Shirt Apparel",
+   "hors marques · CLOT · Track Pants (Olive)",
+   "hors marques · Ucon Acrobatics · Melvin Medium Bag",
+   "hors marques · S.W.C · PRO-CUP 01 S-STRIKE LEATHER SPRING GREEN",
+   "femme/enfant · LE MONT ST MICHEL · JILLE – JUPE À BRETELLES",
+   "hors marques · Moonstar · Moonstar SLOC Canvas Chukka Boot: Beige",
+   "hors marques · KEEN · All Gender UNEEK PLT Sneaker  |  Birch Smooth Lea"
   ]
  }
 }
