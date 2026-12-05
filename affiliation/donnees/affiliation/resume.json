@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-05T19:40:06",
- "n_actifs": 1881,
- "n_total": 3154,
+ "maj": "2026-12-05T21:40:13",
+ "n_actifs": 1859,
+ "n_total": 3132,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,8 +10,8 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 121,
-  "nike_total_site": 1179,
+  "nike": 120,
+  "nike_total_site": 1177,
   "footshop": 0,
   "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
@@ -27,8 +27,8 @@
   "nuit_carhartt.com": 105,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 96,
-  "nuit_footpatrol.fr": 247,
+  "nuit_footlocker.fr": 48,
+  "nuit_footpatrol.fr": 222,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
   "snipes.com_total": 1578,
@@ -40,9 +40,9 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "4 Elementos : Expecting value: line 1 column 1 (char 0)",
-  "Filtre marques du cœur + homme/unisexe : 5627 → 3154 (1423 hors marques, 1050 femme/enfant)",
-  "Liens SMI créés en fin de passage : 26/26",
+  "Footshop/Diggeur : [Errno 54] Connection reset by peer",
+  "4 Elementos : Connection timed out during banner exchange\nConnection to UNKNOWN port 65535 timed out",
+  "Filtre marques du cœur + homme/unisexe : 5553 → 3132 (1421 hors marques, 1000 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -260,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5627,
-  "hors_marques": 1423,
-  "femme_enfant": 1050,
-  "apres": 3154,
+  "avant": 5553,
+  "hors_marques": 1421,
+  "femme_enfant": 1000,
+  "apres": 3132,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · adidas · adidas x Wales Bonner Gazelle Women's",
-   "femme/enfant · Karl Kani · Retro Jorts",
-   "hors marques · Ambush · Sponge Mix Jacket Tree House Apparel",
-   "hors marques · Canada Goose · Canada Goose Broadview T-Shirt",
-   "hors marques · ERL · ERL Pleated Chino Shorts",
-   "hors marques · By Far · By Far Clara Gloss - Olive",
-   "hors marques · Wax London · Aldred - Natural Linen-Cotton Revere Overshirt",
-   "hors marques · Trunk · Trunk Dufour Suede Chukka Boot: Beige",
-   "hors marques · KEEN · All Gender UNEEK Leather Sneaker  |  Oak Buff/Plaza Taupe"
+   "femme/enfant · PUMA · PUMA Mostro Women's",
+   "femme/enfant · True Religion · Crystal Short Sleeve Baby Tee",
+   "hors marques · Aspesi · Astor Jacket Apparel",
+   "hors marques · CLOT · Quilted Chinese Jacket (Olive)",
+   "hors marques · AMI Paris · AMI Paris Short Sleeve Ami De Coeur Boxy Shirt",
+   "hors marques · S.W.C · PRO-CUP 01 S-STRIKE SUEDE MILITARY",
+   "hors marques · Sale · Winter Twill Gramicci Pant",
+   "hors marques · Fedeli · Fedeli Light Striped Cashmere Sweater: Green",
+   "femme/enfant · KEEN · Women's UNEEK WK Sneaker  |  Cameo Rose/Pink Flambe"
   ]
  }
 }
