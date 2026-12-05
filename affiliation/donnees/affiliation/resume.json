@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-06T07:02:36",
- "n_actifs": 1985,
- "n_total": 3258,
+ "maj": "2026-12-06T08:40:07",
+ "n_actifs": 2017,
+ "n_total": 3291,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,7 +10,8 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 0,
+  "nike": 120,
+  "nike_total_site": 1180,
   "footshop": 0,
   "4elementos.com": 177,
   "4elementos.com_total": 177,
@@ -24,7 +25,7 @@
   "smi_shopify_stadiumgoods.com": 14,
   "smi_shopify_thedoublef.com": 7,
   "smi_shopify_thejacketmaker.com": 6,
-  "nuit_carhartt.com": 105,
+  "nuit_carhartt.com": 106,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
   "nuit_footlocker.fr": 96,
@@ -39,8 +40,9 @@
   "tout_boutiques": 76
  },
  "notes": [
-  "Nike : Command '['/Users/damienroussel/.local/share/damienprime/cerveau/ssh', 'python3 ~/tokn/outils/nike-wall.py 8']' timed out after 300 seconds",
-  "Filtre marques du cœur + homme/unisexe : 5683 → 3258 (1445 hors marques, 980 femme/enfant)",
+  "Nike : HTTP Error 400: Bad Request",
+  "Filtre marques du cœur + homme/unisexe : 5804 → 3291 (1442 hors marques, 1071 femme/enfant)",
+  "Liens SMI créés en fin de passage : 2/2",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -245,6 +247,7 @@
   "Michele Franzese Moda",
   "Mous",
   "New Era Cap FR",
+  "Nike",
   "Padel Market",
   "Reebok",
   "Reebok FR",
@@ -258,21 +261,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5683,
-  "hors_marques": 1445,
-  "femme_enfant": 980,
-  "apres": 3258,
+  "avant": 5804,
+  "hors_marques": 1442,
+  "femme_enfant": 1071,
+  "apres": 3291,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · adidas · adidas Originals Hamburg - size? exclusive Women's",
-   "femme/enfant · Vans · JN Knu Skool (GS)",
-   "hors marques · Phipps · L/S Classic Shirt Apparel",
-   "hors marques · CLOT · Track Pants (Olive)",
-   "hors marques · Ucon Acrobatics · Melvin Medium Bag",
-   "hors marques · S.W.C · PRO-CUP 01 S-STRIKE LEATHER SPRING GREEN",
-   "femme/enfant · LE MONT ST MICHEL · JILLE – JUPE À BRETELLES",
-   "hors marques · Moonstar · Moonstar SLOC Canvas Chukka Boot: Beige",
-   "hors marques · KEEN · All Gender UNEEK PLT Sneaker  |  Birch Smooth Lea"
+   "femme/enfant · Nike · Nike Air Force 1 '07 Florette - Femme Chaussures",
+   "femme/enfant · Nike · Pantalon Évasé",
+   "hors marques · Marni · Jacket Apparel",
+   "femme/enfant · Guess USA · Women's Crackle Denim Dress Dark Brown Earth",
+   "femme/enfant · OperaSport ApS · Victoria Ruched Dress",
+   "hors marques · MP5 · Calot Cream / Silver",
+   "femme/enfant · Brixton · Porto Straw Fedora - Natural",
+   "hors marques · 2100 GAZEX · Merci x Caramel - Housse De Couette En Gaze De Coton - Gris Fusain",
+   "hors marques · KEEN · Men's Koven Waterproof Hiking Shoe  |  Dark Olive/Symphonic Sunset"
   ]
  }
 }
