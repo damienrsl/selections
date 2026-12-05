@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-06T00:40:06",
- "n_actifs": 2068,
- "n_total": 3341,
+ "maj": "2026-12-06T02:24:55",
+ "n_actifs": 1485,
+ "n_total": 2758,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,11 +10,9 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 120,
-  "nike_total_site": 1175,
+  "nike": 0,
   "footshop": 0,
-  "4elementos.com": 177,
-  "4elementos.com_total": 177,
+  "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -31,18 +29,19 @@
   "nuit_footlocker.fr": 96,
   "nuit_footpatrol.fr": 247,
   "nuit_sizeofficial.fr": 400,
-  "snipes.com": 400,
-  "snipes.com_total": 1787,
-  "solebox.com": 400,
-  "solebox.com_total": 2881,
+  "snipes.com": 0,
+  "solebox.com": 0,
   "scrap_revendeurs": 10,
   "tout_scrap": 2500,
   "tout_boutiques": 76
  },
  "notes": [
-  "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5803 → 3341 (1442 hors marques, 1020 femme/enfant)",
-  "Liens SMI créés en fin de passage : 8/8",
+  "Nike : Connection timed out during banner exchange\nConnection to UNKNOWN port 65535 timed out",
+  "Footshop/Diggeur : <urlopen error [Errno 54] Connection reset by peer>",
+  "4 Elementos : Connection reset by 5.223.39.238 port 22\nConnection closed by UNKNOWN port 65535",
+  "Snipes (flux Awin) : <urlopen error [Errno 54] Connection reset by peer>",
+  "solebox (flux Awin) : <urlopen error [Errno 54] Connection reset by peer>",
+  "Filtre marques du cœur + homme/unisexe : 4706 → 2758 (1227 hors marques, 721 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -236,7 +235,6 @@
   }
  ],
  "revendeurs_actifs": [
-  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -247,35 +245,32 @@
   "Michele Franzese Moda",
   "Mous",
   "New Era Cap FR",
-  "Nike",
   "Padel Market",
   "Reebok",
   "Reebok FR",
   "Size Official",
   "Sneakersnstuff",
-  "Snipes",
   "Stadium Goods FR",
   "The DoubleF",
   "The Jacket Maker",
-  "Uniqlo",
-  "solebox"
+  "Uniqlo"
  ],
  "filtres": {
-  "avant": 5803,
-  "hors_marques": 1442,
-  "femme_enfant": 1020,
-  "apres": 3341,
+  "avant": 4706,
+  "hors_marques": 1227,
+  "femme_enfant": 721,
+  "apres": 2758,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · adidas · adidas Originals Tokyo Mary Jane Women's",
-   "hors marques · Pegador · Jovren Structured Shirt Washed",
-   "hors marques · Ambush · Felted Knit Zip Cardigan Apparel",
-   "femme/enfant · Soulland · Jules Dress",
-   "hors marques · Aries · Aries Heavy Acid Wash Batten Jean - Grey",
-   "hors marques · KINRADEN · Breeze ring",
-   "hors marques · Wax London · Naples - Natural Mini Geometric Knitted Polo",
-   "hors marques · Trunk · Trunk Welbeck Flat Front Cotton Trousers: Bone",
-   "hors marques · KEEN · All Gender UNEEK PLT Mary Jane Sneaker  |  Birch Smooth Lea"
+   "femme/enfant · UGG · UGG Lowmel Femme",
+   "femme/enfant · Nike · W Air Max Craze",
+   "hors marques · Global Wear ApS - STAMM · Toga T-shirt",
+   "hors marques · Cali · Sporty La Crewneck Black",
+   "hors marques · DAVRILSUPPLY · PATCH JACKET",
+   "femme/enfant · Brixton · Dolly Slim L/S Knit T-Shirt - Gold Metallic",
+   "hors marques · Flea-T · Flea-T Sweatshirt Bandida Pigment Dyed Sage",
+   "hors marques · Garmont Outdoor · ACBC X GARMONT - LAGOM LITE",
+   "hors marques · Wax London · Kurt - Indigo Dobby Textured Organic Cotton Shorts"
   ]
  }
 }
