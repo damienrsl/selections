@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-05T09:40:06",
- "n_actifs": 1887,
- "n_total": 3160,
+ "maj": "2026-12-05T10:40:05",
+ "n_actifs": 2033,
+ "n_total": 3307,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -13,7 +13,8 @@
   "nike": 122,
   "nike_total_site": 1182,
   "footshop": 0,
-  "4elementos.com": 0,
+  "4elementos.com": 177,
+  "4elementos.com_total": 177,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -24,24 +25,23 @@
   "smi_shopify_stadiumgoods.com": 14,
   "smi_shopify_thedoublef.com": 7,
   "smi_shopify_thejacketmaker.com": 6,
-  "nuit_carhartt.com": 104,
+  "nuit_carhartt.com": 105,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 104,
-  "nuit_footpatrol.fr": 244,
+  "nuit_footlocker.fr": 96,
+  "nuit_footpatrol.fr": 245,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
-  "snipes.com_total": 1655,
+  "snipes.com_total": 1578,
   "solebox.com": 400,
-  "solebox.com_total": 2885,
+  "solebox.com_total": 2866,
   "scrap_revendeurs": 10,
   "tout_scrap": 2500,
   "tout_boutiques": 76
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "4 Elementos : Expecting value: line 1 column 1 (char 0)",
-  "Filtre marques du cœur + homme/unisexe : 5632 → 3160 (1415 hors marques, 1057 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5803 → 3307 (1442 hors marques, 1054 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -235,6 +235,7 @@
   }
  ],
  "revendeurs_actifs": [
+  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -259,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5632,
-  "hors_marques": 1415,
-  "femme_enfant": 1057,
-  "apres": 3160,
+  "avant": 5803,
+  "hors_marques": 1442,
+  "femme_enfant": 1054,
+  "apres": 3307,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "hors marques · PUMA · PUMA x A$AP Rocky Straycat",
-   "hors marques · Pegador · Jovren Structured Shirt Washed",
-   "hors marques · Ambush · A Patch Varsity Jacket Apparel",
-   "hors marques · CLOT · Corduroy Hooded Shirt (Beige)",
-   "hors marques · 247 · 247 DNA Seamless Shorts - Titanium",
-   "hors marques · The Attico · The Attico Cheope Mule - Degrade Blue",
-   "hors marques · Wax London · Didcot - Blue Double-Weave Seersucker Short-Sleeve Shirt",
-   "hors marques · Merz b. Schwanen · Merz b. Schwanen Relaxed Fit Cotton Pyjama Top: Striped Chambray",
-   "hors marques · KEEN · All Gender UNEEK PLT Mary Jane Sneaker  |  Black Smooth Lea"
+   "femme/enfant · Nike · Nike V5 Rnr - Femme Chaussures",
+   "femme/enfant · adidas Originals · Gazelle Bold",
+   "femme/enfant · Autry · Wmns Reelwind Low Sneaker",
+   "femme/enfant · Nike · Women's Stüssy Insulated Mini Skirt White",
+   "femme/enfant · GANNI A/S · Stripe Cotton Pleated Mini Skirt",
+   "hors marques · Bricks and Wood · Coffe Heavy Knit Beanie",
+   "femme/enfant · KUNDO · K- 56 Eta Raw Uncut Diamond Ring",
+   "hors marques · 2100 GAZEX · Merci - Drap-Housse En Gaze De Coton - Brun Haussmann",
+   "hors marques · KEEN · Men's Koven Waterproof Hiking Boot  |  Bison/Mars Red"
   ]
  }
 }
