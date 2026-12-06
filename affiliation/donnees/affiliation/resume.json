@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-06T15:40:05",
- "n_actifs": 1920,
- "n_total": 3194,
+ "maj": "2026-12-06T16:40:06",
+ "n_actifs": 2070,
+ "n_total": 3344,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -13,7 +13,8 @@
   "nike": 118,
   "nike_total_site": 1177,
   "footshop": 0,
-  "4elementos.com": 0,
+  "4elementos.com": 177,
+  "4elementos.com_total": 177,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -40,8 +41,8 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "4 Elementos : Expecting value: line 1 column 1 (char 0)",
-  "Filtre marques du cœur + homme/unisexe : 5675 → 3194 (1422 hors marques, 1059 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5852 → 3344 (1443 hors marques, 1065 femme/enfant)",
+  "Liens SMI créés en fin de passage : 1/1",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -235,6 +236,7 @@
   }
  ],
  "revendeurs_actifs": [
+  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -259,21 +261,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5675,
-  "hors_marques": 1422,
-  "femme_enfant": 1059,
-  "apres": 3194,
+  "avant": 5852,
+  "hors_marques": 1443,
+  "femme_enfant": 1065,
+  "apres": 3344,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "hors marques · PUMA · PUMA Klim",
-   "hors marques · Pegador · Jovren Structured Shirt Washed",
-   "femme/enfant · Converse · Wmns Chuck 70 Sneaker",
-   "hors marques · Très Bien · TRÈS BIEN everywear Shopper XL Technical Nylon Print",
-   "hors marques · Aries · Aries Punk Muscle Vest  - White",
-   "hors marques · Coperni · Coperni Zip Ankle Boot - Black",
-   "hors marques · Wax London · Luca - Washed Beige Organic Cotton Denim Shorts",
-   "hors marques · Trunk · Trunk Dufour Suede Chukka Boot: Beige",
-   "hors marques · KEEN · All Gender UNEEK PLT Mary Jane Sneaker  |  Black Smooth Lea"
+   "femme/enfant · Nike · Nike P-6000 - Femme Chaussures",
+   "femme/enfant · Another Cotton Lab · Another Vintage Logo Washed Longsleeve",
+   "hors marques · Billionaire Boys Club · Astro Denim Pant Apparel",
+   "hors marques · Phipps · Treescape Blanket Multicolor",
+   "femme/enfant · OperaSport ApS · Victoria Ruched Dress",
+   "hors marques · MP5 · Calot Burgundy / Gold",
+   "hors marques · CLAE · DEANE",
+   "hors marques · 2100 GAZEX · Merci x Caramel - Drap-Housse En Gaze De Coton - Blanc De Meudon",
+   "hors marques · KEEN · Men's PNW Hoodie  |  Black"
   ]
  }
 }
