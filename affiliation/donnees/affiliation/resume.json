@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-07T06:40:06",
- "n_actifs": 2072,
- "n_total": 3345,
+ "maj": "2026-12-07T07:40:05",
+ "n_actifs": 1884,
+ "n_total": 3157,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,10 +11,9 @@
  "sources": {
   "uniqlo": 172,
   "nike": 119,
-  "nike_total_site": 1173,
+  "nike_total_site": 1174,
   "footshop": 0,
-  "4elementos.com": 176,
-  "4elementos.com_total": 176,
+  "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -28,8 +27,8 @@
   "nuit_carhartt.com": 105,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 144,
-  "nuit_footpatrol.fr": 245,
+  "nuit_footlocker.fr": 96,
+  "nuit_footpatrol.fr": 247,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
   "snipes.com_total": 1592,
@@ -41,7 +40,8 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5847 → 3345 (1450 hors marques, 1052 femme/enfant)",
+  "4 Elementos : Expecting value: line 1 column 1 (char 0)",
+  "Filtre marques du cœur + homme/unisexe : 5625 → 3157 (1425 hors marques, 1043 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -235,7 +235,6 @@
   }
  ],
  "revendeurs_actifs": [
-  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -260,21 +259,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5847,
-  "hors_marques": 1450,
-  "femme_enfant": 1052,
-  "apres": 3345,
+  "avant": 5625,
+  "hors_marques": 1425,
+  "femme_enfant": 1043,
+  "apres": 3157,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Nike · Nike P-6000 - Femme Chaussures",
-   "femme/enfant · Converse · Chuck Taylor All Star (GS)",
-   "hors marques · Ugg · Heritage Utility Axoid Crackle Sneaker",
-   "femme/enfant · Guess USA · Women's Bra Top Pink Agave",
-   "hors marques · OperaSport ApS · Jessy Top",
-   "hors marques · Bricks and Wood · Coffe Heavy Knit Beanie",
-   "femme/enfant · KUNDO · K-40 Vega Diamond Band Ring",
-   "hors marques · Merci · Merci - Housse Canapé Convertible - Bleu Pétrole",
-   "femme/enfant · KEEN · Women's Koven Waterproof Shoe  |  Magnet/Violet Quartz"
+   "femme/enfant · adidas · adidas x Wales Bonner Gazelle Women's",
+   "femme/enfant · adidas Originals · Firebird Adilenium Track Pants Denim",
+   "hors marques · Ambush · Striped Armhole Open Shirt Apparel",
+   "hors marques · CLOT · Corduroy Hooded Shirt (Beige)",
+   "hors marques · ERL · ERL Pleated Chino Shorts",
+   "hors marques · The Attico · The Attico Rem Sandal - Lycra Tricot Grey",
+   "hors marques · Wax London · Kimpton - Beige Washed Linen Jacket",
+   "hors marques · Trunk · Trunk Wigmore Wool Flannel Suit Jacket: Charcoal",
+   "hors marques · KEEN · Men's Koven Waterproof Hiking Shoe  |  Dark Olive/Symphonic Sunset"
   ]
  }
 }
