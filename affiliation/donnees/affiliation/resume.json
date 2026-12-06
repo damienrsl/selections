@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-06T13:40:08",
- "n_actifs": 1987,
- "n_total": 3261,
+ "maj": "2026-12-06T14:40:08",
+ "n_actifs": 2034,
+ "n_total": 3308,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,7 +10,7 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 119,
+  "nike": 118,
   "nike_total_site": 1178,
   "footshop": 0,
   "4elementos.com": 177,
@@ -28,11 +28,11 @@
   "nuit_carhartt.com": 106,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 96,
-  "nuit_footpatrol.fr": 248,
+  "nuit_footlocker.fr": 139,
+  "nuit_footpatrol.fr": 250,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
-  "snipes.com_total": 1661,
+  "snipes.com_total": 1633,
   "solebox.com": 400,
   "solebox.com_total": 2866,
   "scrap_revendeurs": 10,
@@ -41,8 +41,7 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5804 → 3261 (1474 hors marques, 1069 femme/enfant)",
-  "Liens SMI créés en fin de passage : 6/6",
+  "Filtre marques du cœur + homme/unisexe : 5848 → 3308 (1475 hors marques, 1065 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -261,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5804,
-  "hors_marques": 1474,
-  "femme_enfant": 1069,
-  "apres": 3261,
+  "avant": 5848,
+  "hors_marques": 1475,
+  "femme_enfant": 1065,
+  "apres": 3308,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "hors marques · Street · Street Cartel Russo - Homme Pantalons",
-   "femme/enfant · Karl Kani · Rinsed Cropped Denim Jacket",
-   "femme/enfant · Autry · Wmns Windspin Low Sneaker",
-   "femme/enfant · Studio Nicholson · Capel Twill Drawstring Pant in Black",
-   "hors marques · Sequel · Open Collar Shirt White",
-   "hors marques · tentree · Gibsons Tote Pack",
-   "femme/enfant · Nude Project · Amber Baby Tee White",
-   "hors marques · ANNE THOMAS · Anne Thomas - Ballerines Pavlova - Noir",
-   "hors marques · KEEN · Men's Hike More Hoodie  |  Blue Spruce"
+   "hors marques · Street · Street Cartel Cassian - Homme Hoodies",
+   "hors marques · 125mm x SNIPES · Oversized Raglan Zip Hoodie 125mm x SNIPES",
+   "hors marques · Puma · x Fenty Avanti L Sneaker",
+   "hors marques · No Problemo · Striped LS Rugby Shirt",
+   "femme/enfant · GANNI A/S · Heavy Denim Mini Dress",
+   "hors marques · Libertine - Libertine · Alert Pants Black",
+   "femme/enfant · Nude Project · Rally Mesh Long-Sleeve Tee Red",
+   "hors marques · 2100 GAZEX · Merci x Caramel - Drap-Housse En Gaze De Coton - Blanc De Meudon",
+   "hors marques · KEEN · Men's Koven Waterproof Hiking Shoe  |  Dark Olive/Symphonic Sunset"
   ]
  }
 }
