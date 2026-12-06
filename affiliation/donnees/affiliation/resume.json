@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-06T18:40:05",
- "n_actifs": 2075,
- "n_total": 3349,
+ "maj": "2026-12-06T19:40:06",
+ "n_actifs": 2076,
+ "n_total": 3350,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,7 +11,7 @@
  "sources": {
   "uniqlo": 172,
   "nike": 118,
-  "nike_total_site": 1176,
+  "nike_total_site": 1177,
   "footshop": 0,
   "4elementos.com": 177,
   "4elementos.com_total": 177,
@@ -29,7 +29,7 @@
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
   "nuit_footlocker.fr": 144,
-  "nuit_footpatrol.fr": 250,
+  "nuit_footpatrol.fr": 251,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
   "snipes.com_total": 1633,
@@ -41,8 +41,7 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5853 → 3349 (1443 hors marques, 1061 femme/enfant)",
-  "Liens SMI créés en fin de passage : 1/1",
+  "Filtre marques du cœur + homme/unisexe : 5854 → 3350 (1443 hors marques, 1061 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -261,13 +260,13 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5853,
+  "avant": 5854,
   "hors_marques": 1443,
   "femme_enfant": 1061,
-  "apres": 3349,
+  "apres": 3350,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · UGG · UGG Tasman - Femme Tongues et Sandales",
+   "femme/enfant · Nike · Nike V5 Rnr - Femme Chaussures",
    "femme/enfant · adidas Originals · Gazelle Bold",
    "hors marques · AMI PARIS · Wide Fit Pants Apparel",
    "hors marques · OAMC Peacemaker · Men's Bird Loose Fit Crewneck Sweatshirt Snow White",
