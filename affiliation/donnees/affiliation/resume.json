@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-06T20:40:05",
- "n_actifs": 2076,
- "n_total": 3350,
+ "maj": "2026-12-06T21:40:05",
+ "n_actifs": 2032,
+ "n_total": 3305,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -25,23 +25,23 @@
   "smi_shopify_stadiumgoods.com": 14,
   "smi_shopify_thedoublef.com": 7,
   "smi_shopify_thejacketmaker.com": 6,
-  "nuit_carhartt.com": 106,
+  "nuit_carhartt.com": 105,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 148,
+  "nuit_footlocker.fr": 99,
   "nuit_footpatrol.fr": 251,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
-  "snipes.com_total": 1633,
+  "snipes.com_total": 1627,
   "solebox.com": 400,
-  "solebox.com_total": 2866,
+  "solebox.com_total": 2856,
   "scrap_revendeurs": 10,
   "tout_scrap": 2500,
   "tout_boutiques": 76
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5858 → 3350 (1443 hors marques, 1065 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5808 → 3305 (1444 hors marques, 1059 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -260,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5858,
-  "hors_marques": 1443,
-  "femme_enfant": 1065,
-  "apres": 3350,
+  "avant": 5808,
+  "hors_marques": 1444,
+  "femme_enfant": 1059,
+  "apres": 3305,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · New Balance · New Balance 740 - Femme Chaussures",
-   "femme/enfant · Another Cotton Lab · Another Vintage Logo Washed Longsleeve",
-   "hors marques · Billionaire Boys Club · Astro Denim Pant Apparel",
-   "hors marques · Phipps · Treescape Blanket Multicolor",
-   "femme/enfant · OperaSport ApS · Victoria Ruched Dress",
-   "hors marques · MP5 · Calot Burgundy / Gold",
-   "hors marques · CLAE · DEANE",
-   "hors marques · 2100 GAZEX · Merci x Caramel - Drap-Housse En Gaze De Coton - Blanc De Meudon",
-   "hors marques · KEEN · Men's PNW Hoodie  |  Black"
+   "femme/enfant · Nike · Nike V5 Rnr - Femme Chaussures",
+   "femme/enfant · adidas Originals · Gazelle Bold",
+   "hors marques · Billionaire Boys Club · Arch Logo Nylon Overshirt black Apparel",
+   "hors marques · Brain Dead · Brooks Brothers California Pleated Corduroy Trousers Midnight Blue",
+   "hors marques · Dsquared2 · Trunk Tri-pack 100 White",
+   "hors marques · Soulland · Cara Puffer Jacket",
+   "femme/enfant · KUNDO · K- 56 Eta Raw Uncut Diamond Ring",
+   "hors marques · 2100 GAZEX · Merci x Caramel - Drap-Housse En Gaze De Coton - Vert 77 Rue De Varenne",
+   "femme/enfant · KEEN · Women's Koven Waterproof Boot  |  Chipmunk/Violet Quartz"
   ]
  }
 }
