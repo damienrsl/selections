@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-07T03:40:05",
- "n_actifs": 2034,
- "n_total": 3307,
+ "maj": "2026-12-07T04:40:06",
+ "n_actifs": 2077,
+ "n_total": 3350,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,7 +11,7 @@
  "sources": {
   "uniqlo": 172,
   "nike": 119,
-  "nike_total_site": 1174,
+  "nike_total_site": 1173,
   "footshop": 0,
   "4elementos.com": 177,
   "4elementos.com_total": 177,
@@ -28,7 +28,7 @@
   "nuit_carhartt.com": 105,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 96,
+  "nuit_footlocker.fr": 144,
   "nuit_footpatrol.fr": 251,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
@@ -41,8 +41,8 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5806 → 3307 (1447 hors marques, 1052 femme/enfant)",
-  "Liens SMI créés en fin de passage : 18/18",
+  "Filtre marques du cœur + homme/unisexe : 5854 → 3350 (1450 hors marques, 1054 femme/enfant)",
+  "Liens SMI créés en fin de passage : 2/2",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -261,21 +261,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5806,
-  "hors_marques": 1447,
-  "femme_enfant": 1052,
-  "apres": 3307,
+  "avant": 5854,
+  "hors_marques": 1450,
+  "femme_enfant": 1054,
+  "apres": 3350,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Hoka · Hoka Clifton 11 - Femme Chaussures",
-   "femme/enfant · Converse · Chuck Taylor All Star Lift",
-   "hors marques · Ugg · Heritage Utility Axoid Crackle Sneaker",
-   "hors marques · Brain Dead · Brooks Brothers California Pleated Corduroy Trousers Midnight Blue",
+   "femme/enfant · On · On Cloudtilt - Femme Chaussures",
+   "femme/enfant · Felicious · Washed cropped Sweat Jacket",
+   "hors marques · Billionaire Boys Club · Diamonds & Dollars Oversized SS Denim Shirt Apparel",
+   "hors marques · OAMC Peacemaker · Men's Bird Loose Fit Crewneck Sweatshirt Snow White",
    "hors marques · DALA · DALA Alley Jean - Salt",
-   "femme/enfant · Adidas · Campus 00s W Crystal White / Core Black / Off White",
-   "femme/enfant · Brixton · Porto Straw Fedora - Natural",
-   "hors marques · 2100 GAZEX · Merci x Caramel - Housse De Couette En Gaze De Coton - Blanc De Meudon",
-   "hors marques · KEEN · Men's PNW Hoodie  |  Black"
+   "hors marques · Awake NY · Canvas Logo Messenger Bag Camo",
+   "femme/enfant · KUNDO · K- 39 Alzir Diamond Band Ring",
+   "hors marques · 2100 GAZEX · Merci - Drap-Housse En Gaze De Coton - Brun Haussmann",
+   "hors marques · KEEN · Men's Koven Waterproof Hiking Shoe  |  Dark Olive/Symphonic Sunset"
   ]
  }
 }
