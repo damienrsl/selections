@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-07T02:40:05",
- "n_actifs": 2031,
- "n_total": 3304,
+ "maj": "2026-12-07T03:40:05",
+ "n_actifs": 2034,
+ "n_total": 3307,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,8 +10,8 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 120,
-  "nike_total_site": 1175,
+  "nike": 119,
+  "nike_total_site": 1174,
   "footshop": 0,
   "4elementos.com": 177,
   "4elementos.com_total": 177,
@@ -32,16 +32,17 @@
   "nuit_footpatrol.fr": 251,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
-  "snipes.com_total": 1627,
+  "snipes.com_total": 1592,
   "solebox.com": 400,
-  "solebox.com_total": 2856,
+  "solebox.com_total": 2833,
   "scrap_revendeurs": 10,
   "tout_scrap": 2500,
   "tout_boutiques": 76
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5807 → 3304 (1444 hors marques, 1059 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5806 → 3307 (1447 hors marques, 1052 femme/enfant)",
+  "Liens SMI créés en fin de passage : 18/18",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -260,21 +261,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5807,
-  "hors_marques": 1444,
-  "femme_enfant": 1059,
-  "apres": 3304,
+  "avant": 5806,
+  "hors_marques": 1447,
+  "femme_enfant": 1052,
+  "apres": 3307,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "hors marques · Street · Street Cartel Basement - Homme Hoodies",
-   "femme/enfant · adidas Originals · Gazelle Bold",
-   "hors marques · Billionaire Boys Club · Arch Logo Nylon Overshirt black Apparel",
+   "femme/enfant · Hoka · Hoka Clifton 11 - Femme Chaussures",
+   "femme/enfant · Converse · Chuck Taylor All Star Lift",
+   "hors marques · Ugg · Heritage Utility Axoid Crackle Sneaker",
    "hors marques · Brain Dead · Brooks Brothers California Pleated Corduroy Trousers Midnight Blue",
-   "hors marques · Dsquared2 · Trunk Tri-pack 100 White",
-   "hors marques · Soulland · Cara Puffer Jacket",
-   "femme/enfant · KUNDO · K- 56 Eta Raw Uncut Diamond Ring",
-   "hors marques · 2100 GAZEX · Merci x Caramel - Drap-Housse En Gaze De Coton - Vert 77 Rue De Varenne",
-   "femme/enfant · KEEN · Women's Koven Waterproof Boot  |  Chipmunk/Violet Quartz"
+   "hors marques · DALA · DALA Alley Jean - Salt",
+   "femme/enfant · Adidas · Campus 00s W Crystal White / Core Black / Off White",
+   "femme/enfant · Brixton · Porto Straw Fedora - Natural",
+   "hors marques · 2100 GAZEX · Merci x Caramel - Housse De Couette En Gaze De Coton - Blanc De Meudon",
+   "hors marques · KEEN · Men's PNW Hoodie  |  Black"
   ]
  }
 }
