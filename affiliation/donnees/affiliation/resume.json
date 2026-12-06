@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-06T16:40:06",
- "n_actifs": 2070,
- "n_total": 3344,
+ "maj": "2026-12-06T17:40:05",
+ "n_actifs": 1921,
+ "n_total": 3195,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,10 +11,9 @@
  "sources": {
   "uniqlo": 172,
   "nike": 118,
-  "nike_total_site": 1177,
+  "nike_total_site": 1176,
   "footshop": 0,
-  "4elementos.com": 177,
-  "4elementos.com_total": 177,
+  "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -41,8 +40,9 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5852 → 3344 (1443 hors marques, 1065 femme/enfant)",
-  "Liens SMI créés en fin de passage : 1/1",
+  "4 Elementos : Expecting value: line 1 column 1 (char 0)",
+  "Filtre marques du cœur + homme/unisexe : 5675 → 3195 (1425 hors marques, 1055 femme/enfant)",
+  "Liens SMI créés en fin de passage : 7/7",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -236,7 +236,6 @@
   }
  ],
  "revendeurs_actifs": [
-  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -261,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5852,
-  "hors_marques": 1443,
-  "femme_enfant": 1065,
-  "apres": 3344,
+  "avant": 5675,
+  "hors_marques": 1425,
+  "femme_enfant": 1055,
+  "apres": 3195,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Nike · Nike P-6000 - Femme Chaussures",
-   "femme/enfant · Another Cotton Lab · Another Vintage Logo Washed Longsleeve",
-   "hors marques · Billionaire Boys Club · Astro Denim Pant Apparel",
-   "hors marques · Phipps · Treescape Blanket Multicolor",
-   "femme/enfant · OperaSport ApS · Victoria Ruched Dress",
-   "hors marques · MP5 · Calot Burgundy / Gold",
-   "hors marques · CLAE · DEANE",
-   "hors marques · 2100 GAZEX · Merci x Caramel - Drap-Housse En Gaze De Coton - Blanc De Meudon",
-   "hors marques · KEEN · Men's PNW Hoodie  |  Black"
+   "hors marques · Medicom · Medicom BE@RBRICK Hitohata Usagi 1000%",
+   "femme/enfant · Converse · Chuck Taylor All Star",
+   "femme/enfant · adidas Originals · Wmns Paris Sneaker",
+   "hors marques · Sun Buddies · Sun Buddies Amber Bottle Green",
+   "hors marques · SC24 · Permanent Vacation Cap - Antique White",
+   "hors marques · The Attico · The Attico Rem Sandal - Lycra Tricot Grey",
+   "hors marques · Wax London · Aldred - Natural Linen-Cotton Revere Overshirt",
+   "hors marques · Merz b. Schwanen · Merz b. Schwanen Relaxed Fit Cotton Pyjama Top: Striped Chambray",
+   "hors marques · KEEN · All Gender UNEEK PLT Mary Jane Sneaker  |  Birch Smooth Lea"
   ]
  }
 }
