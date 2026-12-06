@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-06T21:40:05",
- "n_actifs": 2032,
- "n_total": 3305,
+ "maj": "2026-12-06T22:40:06",
+ "n_actifs": 2030,
+ "n_total": 3303,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,7 +11,7 @@
  "sources": {
   "uniqlo": 172,
   "nike": 118,
-  "nike_total_site": 1175,
+  "nike_total_site": 1173,
   "footshop": 0,
   "4elementos.com": 177,
   "4elementos.com_total": 177,
@@ -28,7 +28,7 @@
   "nuit_carhartt.com": 105,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 99,
+  "nuit_footlocker.fr": 144,
   "nuit_footpatrol.fr": 251,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
@@ -41,7 +41,7 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5808 → 3305 (1444 hors marques, 1059 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5853 → 3303 (1444 hors marques, 1106 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -260,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5808,
+  "avant": 5853,
   "hors_marques": 1444,
-  "femme_enfant": 1059,
-  "apres": 3305,
+  "femme_enfant": 1106,
+  "apres": 3303,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Nike · Nike V5 Rnr - Femme Chaussures",
-   "femme/enfant · adidas Originals · Gazelle Bold",
-   "hors marques · Billionaire Boys Club · Arch Logo Nylon Overshirt black Apparel",
-   "hors marques · Brain Dead · Brooks Brothers California Pleated Corduroy Trousers Midnight Blue",
-   "hors marques · Dsquared2 · Trunk Tri-pack 100 White",
-   "hors marques · Soulland · Cara Puffer Jacket",
-   "femme/enfant · KUNDO · K- 56 Eta Raw Uncut Diamond Ring",
-   "hors marques · 2100 GAZEX · Merci x Caramel - Drap-Housse En Gaze De Coton - Vert 77 Rue De Varenne",
-   "femme/enfant · KEEN · Women's Koven Waterproof Boot  |  Chipmunk/Violet Quartz"
+   "femme/enfant · Asics · Asics GEL-NYC 2.0 - Femme Chaussures",
+   "femme/enfant · Nike · Total 90",
+   "femme/enfant · Autry · Wmns Medalist Low Sneaker",
+   "femme/enfant · Studio Nicholson · Messina Skirt in Black",
+   "hors marques · Cav Empt · S.O.M 1994 Denim Pants Multicolor",
+   "femme/enfant · tentree · Kits Dress",
+   "femme/enfant · Nude Project · Amber Baby Tee White",
+   "hors marques · Momoni · Momoni - Pantalon Jacques - Beige",
+   "hors marques · KEEN · Men's Koven Waterproof Hiking Boot  |  Bison/Mars Red"
   ]
  }
 }
