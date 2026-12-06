@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-07T01:40:06",
- "n_actifs": 2078,
- "n_total": 3351,
+ "maj": "2026-12-07T02:40:05",
+ "n_actifs": 2031,
+ "n_total": 3304,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,8 +10,8 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 119,
-  "nike_total_site": 1176,
+  "nike": 120,
+  "nike_total_site": 1175,
   "footshop": 0,
   "4elementos.com": 177,
   "4elementos.com_total": 177,
@@ -28,7 +28,7 @@
   "nuit_carhartt.com": 105,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 192,
+  "nuit_footlocker.fr": 96,
   "nuit_footpatrol.fr": 251,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
@@ -41,7 +41,7 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5902 → 3351 (1444 hors marques, 1107 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5807 → 3304 (1444 hors marques, 1059 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -260,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5902,
+  "avant": 5807,
   "hors_marques": 1444,
-  "femme_enfant": 1107,
-  "apres": 3351,
+  "femme_enfant": 1059,
+  "apres": 3304,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Asics · Asics GEL-NYC 2.0 - Femme Chaussures",
-   "hors marques · Pegador · Madikeri Suede Overshirt",
-   "hors marques · _J.L-A.L_ · Sinh Jacket Apparel",
-   "femme/enfant · Studio Nicholson · Attis Drawstring Linen Pant in Spearmint",
-   "hors marques · Bode · Woodstock Stripe Trousers Multicolor",
-   "femme/enfant · tentree · Ashby Dress",
-   "femme/enfant · Nude Project · Amber Baby Tee Pink",
-   "hors marques · ANNE THOMAS · Anne Thomas - Ballerines Pavlova - Noir",
-   "femme/enfant · KEEN · Women's Vista Energy (Carbon Toe)  |  Magnet/Rhubarb"
+   "hors marques · Street · Street Cartel Basement - Homme Hoodies",
+   "femme/enfant · adidas Originals · Gazelle Bold",
+   "hors marques · Billionaire Boys Club · Arch Logo Nylon Overshirt black Apparel",
+   "hors marques · Brain Dead · Brooks Brothers California Pleated Corduroy Trousers Midnight Blue",
+   "hors marques · Dsquared2 · Trunk Tri-pack 100 White",
+   "hors marques · Soulland · Cara Puffer Jacket",
+   "femme/enfant · KUNDO · K- 56 Eta Raw Uncut Diamond Ring",
+   "hors marques · 2100 GAZEX · Merci x Caramel - Drap-Housse En Gaze De Coton - Vert 77 Rue De Varenne",
+   "femme/enfant · KEEN · Women's Koven Waterproof Boot  |  Chipmunk/Violet Quartz"
   ]
  }
 }
