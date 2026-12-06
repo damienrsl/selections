@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-07T07:40:05",
- "n_actifs": 1884,
- "n_total": 3157,
+ "maj": "2026-12-07T08:40:06",
+ "n_actifs": 1882,
+ "n_total": 3155,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,8 +10,8 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 119,
-  "nike_total_site": 1174,
+  "nike": 120,
+  "nike_total_site": 1173,
   "footshop": 0,
   "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
@@ -28,7 +28,7 @@
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
   "nuit_footlocker.fr": 96,
-  "nuit_footpatrol.fr": 247,
+  "nuit_footpatrol.fr": 246,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
   "snipes.com_total": 1592,
@@ -41,7 +41,7 @@
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
   "4 Elementos : Expecting value: line 1 column 1 (char 0)",
-  "Filtre marques du cœur + homme/unisexe : 5625 → 3157 (1425 hors marques, 1043 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5625 → 3155 (1426 hors marques, 1044 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -260,20 +260,20 @@
  ],
  "filtres": {
   "avant": 5625,
-  "hors_marques": 1425,
-  "femme_enfant": 1043,
-  "apres": 3157,
+  "hors_marques": 1426,
+  "femme_enfant": 1044,
+  "apres": 3155,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
    "femme/enfant · adidas · adidas x Wales Bonner Gazelle Women's",
    "femme/enfant · adidas Originals · Firebird Adilenium Track Pants Denim",
-   "hors marques · Ambush · Striped Armhole Open Shirt Apparel",
-   "hors marques · CLOT · Corduroy Hooded Shirt (Beige)",
-   "hors marques · ERL · ERL Pleated Chino Shorts",
-   "hors marques · The Attico · The Attico Rem Sandal - Lycra Tricot Grey",
-   "hors marques · Wax London · Kimpton - Beige Washed Linen Jacket",
-   "hors marques · Trunk · Trunk Wigmore Wool Flannel Suit Jacket: Charcoal",
-   "hors marques · KEEN · Men's Koven Waterproof Hiking Shoe  |  Dark Olive/Symphonic Sunset"
+   "hors marques · Ambush · Graphic Tracksuit Jacket Apparel",
+   "hors marques · Soulland · Marion Shorts",
+   "hors marques · CLOT · Puzzle Cardigan (Black)",
+   "hors marques · Yume Yume · Yume Yume Tyre Slide Shiny - Black / Lilac",
+   "hors marques · Wax London · Naples - Light Blue Mini Geometric Knitted Polo",
+   "hors marques · Trunk · Trunk Welbeck Flat Front Cotton Trousers: Bone",
+   "hors marques · KEEN · All Gender UNEEK PLT Sneaker  |  Birch Smooth Lea"
   ]
  }
 }
