@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-07T00:40:06",
+ "maj": "2026-12-07T01:40:06",
  "n_actifs": 2078,
  "n_total": 3351,
  "n_tout": 2500,
@@ -10,8 +10,8 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 118,
-  "nike_total_site": 1173,
+  "nike": 119,
+  "nike_total_site": 1176,
   "footshop": 0,
   "4elementos.com": 177,
   "4elementos.com_total": 177,
@@ -28,7 +28,7 @@
   "nuit_carhartt.com": 105,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 144,
+  "nuit_footlocker.fr": 192,
   "nuit_footpatrol.fr": 251,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
@@ -41,7 +41,7 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5853 → 3351 (1444 hors marques, 1058 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5902 → 3351 (1444 hors marques, 1107 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -260,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5853,
+  "avant": 5902,
   "hors_marques": 1444,
-  "femme_enfant": 1058,
+  "femme_enfant": 1107,
   "apres": 3351,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · New Balance · New Balance 740 - Femme Chaussures",
-   "femme/enfant · adidas Originals · Gazelle Indoor",
-   "hors marques · Zellerfeld · MarsMellow by CRO Shoe Sneaker",
-   "femme/enfant · Guess USA · Women's Bra Top Pink Agave",
-   "hors marques · OperaSport ApS · Jessy Top",
-   "hors marques · Bricks and Wood · Coffe Heavy Knit Beanie",
-   "femme/enfant · KUNDO · K-40 Vega Diamond Band Ring",
-   "hors marques · Merci · Merci - Housse Canapé Convertible - Bleu Pétrole",
-   "femme/enfant · KEEN · Women's Koven Waterproof Shoe  |  Magnet/Violet Quartz"
+   "femme/enfant · Asics · Asics GEL-NYC 2.0 - Femme Chaussures",
+   "hors marques · Pegador · Madikeri Suede Overshirt",
+   "hors marques · _J.L-A.L_ · Sinh Jacket Apparel",
+   "femme/enfant · Studio Nicholson · Attis Drawstring Linen Pant in Spearmint",
+   "hors marques · Bode · Woodstock Stripe Trousers Multicolor",
+   "femme/enfant · tentree · Ashby Dress",
+   "femme/enfant · Nude Project · Amber Baby Tee Pink",
+   "hors marques · ANNE THOMAS · Anne Thomas - Ballerines Pavlova - Noir",
+   "femme/enfant · KEEN · Women's Vista Energy (Carbon Toe)  |  Magnet/Rhubarb"
   ]
  }
 }
