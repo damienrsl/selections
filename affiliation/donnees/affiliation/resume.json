@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-07T04:40:06",
- "n_actifs": 2077,
- "n_total": 3350,
+ "maj": "2026-12-07T05:40:06",
+ "n_actifs": 1927,
+ "n_total": 3200,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,11 +10,10 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 119,
+  "nike": 115,
   "nike_total_site": 1173,
   "footshop": 0,
-  "4elementos.com": 177,
-  "4elementos.com_total": 177,
+  "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -29,7 +28,7 @@
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
   "nuit_footlocker.fr": 144,
-  "nuit_footpatrol.fr": 251,
+  "nuit_footpatrol.fr": 248,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
   "snipes.com_total": 1592,
@@ -41,8 +40,8 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5854 → 3350 (1450 hors marques, 1054 femme/enfant)",
-  "Liens SMI créés en fin de passage : 2/2",
+  "4 Elementos : Expecting value: line 1 column 1 (char 0)",
+  "Filtre marques du cœur + homme/unisexe : 5670 → 3200 (1430 hors marques, 1040 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -236,7 +235,6 @@
   }
  ],
  "revendeurs_actifs": [
-  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -261,21 +259,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5854,
-  "hors_marques": 1450,
-  "femme_enfant": 1054,
-  "apres": 3350,
+  "avant": 5670,
+  "hors_marques": 1430,
+  "femme_enfant": 1040,
+  "apres": 3200,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · On · On Cloudtilt - Femme Chaussures",
-   "femme/enfant · Felicious · Washed cropped Sweat Jacket",
-   "hors marques · Billionaire Boys Club · Diamonds & Dollars Oversized SS Denim Shirt Apparel",
-   "hors marques · OAMC Peacemaker · Men's Bird Loose Fit Crewneck Sweatshirt Snow White",
-   "hors marques · DALA · DALA Alley Jean - Salt",
-   "hors marques · Awake NY · Canvas Logo Messenger Bag Camo",
-   "femme/enfant · KUNDO · K- 39 Alzir Diamond Band Ring",
-   "hors marques · 2100 GAZEX · Merci - Drap-Housse En Gaze De Coton - Brun Haussmann",
-   "hors marques · KEEN · Men's Koven Waterproof Hiking Shoe  |  Dark Olive/Symphonic Sunset"
+   "femme/enfant · Nike · Nike Shox Z Calistra Women's",
+   "femme/enfant · adidas Originals · Firebird Adilenium Track Pants Denim",
+   "hors marques · Ambush · Graphic Tracksuit Jacket Apparel",
+   "hors marques · Soulland · Marion Shorts",
+   "hors marques · CLOT · Puzzle Cardigan (Black)",
+   "hors marques · Yume Yume · Yume Yume Tyre Slide Shiny - Black / Lilac",
+   "hors marques · Wax London · Naples - Light Blue Mini Geometric Knitted Polo",
+   "hors marques · Trunk · Trunk Welbeck Flat Front Cotton Trousers: Bone",
+   "hors marques · KEEN · All Gender UNEEK PLT Sneaker  |  Birch Smooth Lea"
   ]
  }
 }
