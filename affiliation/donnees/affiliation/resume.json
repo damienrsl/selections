@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-07T14:11:15",
- "n_actifs": 1814,
- "n_total": 3087,
+ "maj": "2026-12-07T15:40:06",
+ "n_actifs": 2058,
+ "n_total": 3331,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,9 +10,11 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 0,
+  "nike": 120,
+  "nike_total_site": 1177,
   "footshop": 0,
-  "4elementos.com": 0,
+  "4elementos.com": 200,
+  "4elementos.com_total": 447,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -38,11 +40,8 @@
   "tout_boutiques": 76
  },
  "notes": [
-  "Nike : Read from remote host 5.223.39.238: Connection reset by peer\nclient_loop: send disconnect: Broken pipe\nConnection to 100.125.157.100 closed by remote host.\nclient_loop: send disconnect: Broken pipe",
-  "Footshop/Diggeur : The read operation timed out",
-  "4 Elementos : Expecting value: line 1 column 1 (char 0)",
-  "Filtre marques du cœur + homme/unisexe : 5504 → 3087 (1416 hors marques, 1001 femme/enfant)",
-  "Liens SMI créés en fin de passage : 1/1",
+  "Nike : HTTP Error 400: Bad Request",
+  "Filtre marques du cœur + homme/unisexe : 5824 → 3331 (1447 hors marques, 1046 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -236,6 +235,7 @@
   }
  ],
  "revendeurs_actifs": [
+  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -246,6 +246,7 @@
   "Michele Franzese Moda",
   "Mous",
   "New Era Cap FR",
+  "Nike",
   "Padel Market",
   "Reebok",
   "Reebok FR",
@@ -259,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5504,
-  "hors_marques": 1416,
-  "femme_enfant": 1001,
-  "apres": 3087,
+  "avant": 5824,
+  "hors_marques": 1447,
+  "femme_enfant": 1046,
+  "apres": 3331,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · New Balance · New Balance 550 Women's",
-   "femme/enfant · Nike · Sportswear Tank Top",
-   "hors marques · Opening Ceremony · Stripes Asym. S/S Shirt cobalt chocolate Apparel",
-   "hors marques · CLOT · Quilted Chinese Jacket (Olive)",
-   "femme/enfant · Adidas · Adidas Japan W *Leo*",
-   "hors marques · S.W.C · CASSON S-STRIKE LEATHER SUEDE WHITE",
-   "hors marques · Merz b. Schwanen · Merz b. Schwanen 346 Sweatshirt Army",
-   "hors marques · Moonstar · Moonstar SLOC Canvas Chukka Boot: Beige",
-   "hors marques · KEEN · All Gender UNEEK PLT Mary Jane Sneaker  |  Birch Smooth Lea"
+   "femme/enfant · On · On Cloudtilt Remix - Femme Chaussures",
+   "femme/enfant · adidas Originals · Predator Sala (GS)",
+   "femme/enfant · ASICS SportStyle · Wmns Gel-Cumulus 16 Boot Female Pink",
+   "hors marques · PUMA · PUMA Mostro Fey Launch Cool Weather / Puma Black",
+   "femme/enfant · Adidas · Adidas Taekwondo Mei Elite W",
+   "hors marques · CDG Play · CT70 Hi Big Heart Blue",
+   "hors marques · Wax London · Naples - Grey Marl Diamond Stripe Knitted Polo",
+   "hors marques · Trunk · Trunk Duke Cotton 5 Pocket Trousers: Navy",
+   "femme/enfant · KEEN · Women's Koven Waterproof Shoe  |  Magnet/Violet Quartz"
   ]
  }
 }
