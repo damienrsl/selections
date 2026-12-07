@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-07T19:40:05",
- "n_actifs": 2059,
- "n_total": 3332,
+ "maj": "2026-12-07T20:40:05",
+ "n_actifs": 2050,
+ "n_total": 3323,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,7 +10,7 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 115,
+  "nike": 113,
   "nike_total_site": 1254,
   "footshop": 0,
   "4elementos.com": 200,
@@ -41,7 +41,7 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5819 → 3332 (1450 hors marques, 1037 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5817 → 3323 (1450 hors marques, 1044 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -260,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5819,
+  "avant": 5817,
   "hors_marques": 1450,
-  "femme_enfant": 1037,
-  "apres": 3332,
+  "femme_enfant": 1044,
+  "apres": 3323,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · On · On Cloudtilt Remix - Femme Chaussures",
-   "hors marques · Urban Classics · Ultra Heavy Sweatpants",
-   "femme/enfant · adidas Originals · Wmns Samba LT \"Black Cow Print\" Sneaker",
-   "hors marques · PUMA · PUMA x Louis Gabriel Nouchi Mostro Mule Frosted",
-   "hors marques · 247 · 247 Pant - Taupe",
-   "hors marques · CDG Play · CT70 Hi Big Heart Blue",
+   "femme/enfant · Nike · Nike Zoom Skylon 11 - Femme Chaussures",
+   "femme/enfant · Nike · Pointe",
+   "femme/enfant · adidas Originals · Wmns Mexicana FMF Away Sneaker",
+   "hors marques · Kiko Kostadinov · Kiko Kostadinov Inex Cardigan Almond / Purple / Ivory",
+   "hors marques · MSFTSrep · Gilet Uomo/workwear Vest 85",
+   "hors marques · CDG Play · CT70 Hi Big Heart Beige",
    "femme/enfant · lemontsaintmichel.fr · GIGI – CARDIGAN",
-   "hors marques · 2100 GAZEX · Merci x Caramel - Drap-Housse En Gaze De Coton - Vert 77 Rue De Varenne",
-   "hors marques · KEEN · Men's Koven Waterproof Hiking Boot  |  Bison/Mars Red"
+   "hors marques · Merci · Merci - Housse Canapé Convertible - Bleu Pétrole",
+   "femme/enfant · KEEN · Women's Koven Waterproof Boot  |  Chipmunk/Violet Quartz"
   ]
  }
 }
