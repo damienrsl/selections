@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-07T16:40:05",
- "n_actifs": 2055,
- "n_total": 3328,
+ "maj": "2026-12-07T17:40:05",
+ "n_actifs": 2056,
+ "n_total": 3329,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,7 +11,7 @@
  "sources": {
   "uniqlo": 172,
   "nike": 121,
-  "nike_total_site": 1176,
+  "nike_total_site": 1175,
   "footshop": 0,
   "4elementos.com": 200,
   "4elementos.com_total": 447,
@@ -28,20 +28,20 @@
   "nuit_carhartt.com": 105,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 48,
+  "nuit_footlocker.fr": 96,
   "nuit_footpatrol.fr": 245,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
   "snipes.com_total": 1529,
   "solebox.com": 400,
-  "solebox.com_total": 2820,
+  "solebox.com_total": 2803,
   "scrap_revendeurs": 10,
   "tout_scrap": 2500,
   "tout_boutiques": 76
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5777 → 3328 (1451 hors marques, 998 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5825 → 3329 (1450 hors marques, 1046 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -260,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5777,
-  "hors_marques": 1451,
-  "femme_enfant": 998,
-  "apres": 3328,
+  "avant": 5825,
+  "hors_marques": 1450,
+  "femme_enfant": 1046,
+  "apres": 3329,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "hors marques · Kickers · x A-COLD-WALL* Kick Hi",
-   "femme/enfant · Nike · Rift 2 (GS)",
-   "hors marques · Ambush · Circle Emblem Shortsleeve Shirt Apparel",
-   "femme/enfant · adidas · Camiseta adidas Equipment  Women's T-Shirt para hombre",
-   "femme/enfant · Adidas · Adidas Taekwondo Mei Ballet W",
-   "hors marques · KINRADEN · Unity ring",
-   "hors marques · Wax London · Naples - Light Blue Mini Geometric Knitted Polo",
-   "hors marques · Trunk · Trunk Dufour Suede Chukka Boot: Beige",
-   "femme/enfant · KEEN · Women's Koven Waterproof Boot  |  Chipmunk/Violet Quartz"
+   "femme/enfant · Nike · Nike Air Force 1 '07 Florette - Femme Chaussures",
+   "hors marques · Halo · Division Pants",
+   "femme/enfant · ASICS SportStyle · Wmns Gel-Kayano 14 Sneaker",
+   "femme/enfant · Nike · Women's Stüssy Insulated Mini Skirt White",
+   "femme/enfant · GANNI A/S · Stripe Cotton Pleated Mini Skirt",
+   "hors marques · Bricks and Wood · Coffe Heavy Knit Beanie",
+   "femme/enfant · KUNDO · K- 56 Eta Raw Uncut Diamond Ring",
+   "hors marques · 2100 GAZEX · Merci - Drap-Housse En Gaze De Coton - Brun Haussmann",
+   "hors marques · KEEN · Men's Koven Waterproof Hiking Boot  |  Bison/Mars Red"
   ]
  }
 }
