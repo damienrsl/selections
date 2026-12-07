@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-08T04:40:07",
- "n_actifs": 2048,
- "n_total": 3324,
+ "maj": "2026-12-08T05:40:07",
+ "n_actifs": 2095,
+ "n_total": 3370,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,7 +11,7 @@
  "sources": {
   "uniqlo": 172,
   "nike": 115,
-  "nike_total_site": 1251,
+  "nike_total_site": 1250,
   "footshop": 0,
   "4elementos.com": 200,
   "4elementos.com_total": 444,
@@ -25,10 +25,10 @@
   "smi_shopify_stadiumgoods.com": 14,
   "smi_shopify_thedoublef.com": 7,
   "smi_shopify_thejacketmaker.com": 6,
-  "nuit_carhartt.com": 108,
+  "nuit_carhartt.com": 107,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 96,
+  "nuit_footlocker.fr": 192,
   "nuit_footpatrol.fr": 245,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
@@ -41,7 +41,7 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5822 → 3324 (1451 hors marques, 1047 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5917 → 3370 (1452 hors marques, 1095 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -260,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5822,
-  "hors_marques": 1451,
-  "femme_enfant": 1047,
-  "apres": 3324,
+  "avant": 5917,
+  "hors_marques": 1452,
+  "femme_enfant": 1095,
+  "apres": 3370,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Nike · Nike Air Force 1 '07 Florette - Femme Chaussures",
-   "hors marques · Halo · Division Pants",
-   "femme/enfant · Autry · Wmns Reelwind Low Sneaker",
-   "femme/enfant · Guess USA · Women's Bra Top Pink Agave",
-   "hors marques · Dsquared2 · Trunk Tri-pack 100 White",
-   "hors marques · Awake NY · Canvas Logo Messenger Bag Camo",
-   "hors marques · YEHUAFAN · Brushed Wool Coat",
-   "hors marques · 2100 GAZEX · Merci x Caramel - Drap-Housse En Gaze De Coton - Gris Fusain",
-   "hors marques · KEEN · Men's Hike More Hoodie  |  Blue Spruce"
+   "femme/enfant · Nike · Nike Air Max Tuned 1 - Femme Chaussures",
+   "femme/enfant · UGG · UGG Micro Boot Women's",
+   "femme/enfant · Autry · Wmns Medalist Low Sneaker",
+   "femme/enfant · Studio Nicholson · Attis Drawstring Linen Pant in Spearmint",
+   "hors marques · KANGHYUK · 2.5 Pyramid Embossed Shirt Black",
+   "femme/enfant · tentree · Stoney Dress",
+   "femme/enfant · Nude Project · Husky Long-Sleeve Tee Black",
+   "hors marques · Warehouse & Co · Warehouse & Co - Chemise The King Of Madras JG16 - Marine",
+   "femme/enfant · KEEN · Women's Sparta 2 ESD (Aluminum Toe)  |  Drizzle/Papaya"
   ]
  }
 }
