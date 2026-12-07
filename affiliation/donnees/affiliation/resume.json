@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-07T21:40:05",
- "n_actifs": 1887,
- "n_total": 3160,
+ "maj": "2026-12-07T22:40:04",
+ "n_actifs": 2094,
+ "n_total": 3367,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,10 +10,11 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 112,
-  "nike_total_site": 1253,
+  "nike": 113,
+  "nike_total_site": 1251,
   "footshop": 0,
-  "4elementos.com": 0,
+  "4elementos.com": 200,
+  "4elementos.com_total": 446,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -27,11 +28,11 @@
   "nuit_carhartt.com": 105,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 97,
+  "nuit_footlocker.fr": 192,
   "nuit_footpatrol.fr": 245,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
-  "snipes.com_total": 1529,
+  "snipes.com_total": 1524,
   "solebox.com": 400,
   "solebox.com_total": 2803,
   "scrap_revendeurs": 10,
@@ -40,8 +41,7 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "4 Elementos : Expecting value: line 1 column 1 (char 0)",
-  "Filtre marques du cœur + homme/unisexe : 5617 → 3160 (1419 hors marques, 1038 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5913 → 3367 (1452 hors marques, 1094 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -235,6 +235,7 @@
   }
  ],
  "revendeurs_actifs": [
+  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -259,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5617,
-  "hors_marques": 1419,
-  "femme_enfant": 1038,
-  "apres": 3160,
+  "avant": 5913,
+  "hors_marques": 1452,
+  "femme_enfant": 1094,
+  "apres": 3367,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · adidas · adidas Originals Taekwondo F50 Women's",
-   "femme/enfant · Nike · Air Max Moto 2K",
-   "hors marques · 032c · Tailored Flap Pocket Shirt Apparel",
-   "hors marques · Soulland · Haven Pants",
-   "hors marques · Aries · Aries Heavy Acid Wash Batten Jean - Grey",
-   "hors marques · GALLERY DEPT. · French Collector Tee",
-   "hors marques · Wax London · Kyle - Light Khaki Organic Cotton Twill Shorts",
-   "hors marques · Trunk · Trunk Dufour Suede Chukka Boot: Beige",
-   "femme/enfant · KEEN · Women's Koven Waterproof Shoe  |  Magnet/Violet Quartz"
+   "femme/enfant · Puma · Puma Speedcat Ballet Nova - Femme Chaussures",
+   "femme/enfant · UGG · UGG Lowmel Women's",
+   "hors marques · Billionaire Boys Club · Diamonds & Dollars Argyle Knitted Vest Apparel",
+   "femme/enfant · Studio Nicholson · Messina Skirt in Black",
+   "hors marques · Bode · Woodstock Stripe Trousers Multicolor",
+   "femme/enfant · tentree · EcoWoven Crepe Hopewell Dress",
+   "femme/enfant · Nude Project · Husky Long-Sleeve Tee Ivory",
+   "hors marques · Christian Wijnants · Christian Wijnants - Chemise Tiola - Marron",
+   "femme/enfant · KEEN · Women's San Jose 6\" Boot (Soft Toe)  |  Gingerbread/Off White"
   ]
  }
 }
