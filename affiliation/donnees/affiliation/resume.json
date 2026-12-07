@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-07T17:40:05",
- "n_actifs": 2056,
- "n_total": 3329,
+ "maj": "2026-12-07T18:40:06",
+ "n_actifs": 2050,
+ "n_total": 3323,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,8 +10,8 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 121,
-  "nike_total_site": 1175,
+  "nike": 114,
+  "nike_total_site": 1191,
   "footshop": 0,
   "4elementos.com": 200,
   "4elementos.com_total": 447,
@@ -28,7 +28,7 @@
   "nuit_carhartt.com": 105,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 96,
+  "nuit_footlocker.fr": 97,
   "nuit_footpatrol.fr": 245,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
@@ -41,7 +41,7 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5825 → 3329 (1450 hors marques, 1046 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5819 → 3323 (1450 hors marques, 1046 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -260,10 +260,10 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5825,
+  "avant": 5819,
   "hors_marques": 1450,
   "femme_enfant": 1046,
-  "apres": 3329,
+  "apres": 3323,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
    "femme/enfant · Nike · Nike Air Force 1 '07 Florette - Femme Chaussures",
