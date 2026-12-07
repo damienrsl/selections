@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-07T09:40:05",
- "n_actifs": 2029,
- "n_total": 3302,
+ "maj": "2026-12-07T10:40:06",
+ "n_actifs": 2034,
+ "n_total": 3307,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,7 +10,7 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 120,
+  "nike": 121,
   "nike_total_site": 1174,
   "footshop": 0,
   "4elementos.com": 176,
@@ -32,16 +32,16 @@
   "nuit_footpatrol.fr": 244,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
-  "snipes.com_total": 1592,
+  "snipes.com_total": 1529,
   "solebox.com": 400,
-  "solebox.com_total": 2833,
+  "solebox.com_total": 2820,
   "scrap_revendeurs": 10,
   "tout_scrap": 2500,
   "tout_boutiques": 76
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5799 → 3302 (1446 hors marques, 1051 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5800 → 3307 (1442 hors marques, 1051 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -260,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5799,
-  "hors_marques": 1446,
+  "avant": 5800,
+  "hors_marques": 1442,
   "femme_enfant": 1051,
-  "apres": 3302,
+  "apres": 3307,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
    "femme/enfant · Nike · Nike V5 Rnr - Femme Chaussures",
-   "femme/enfant · adidas Originals · Gazelle Bold",
-   "femme/enfant · Autry · Wmns Reelwind Low Sneaker",
-   "femme/enfant · Our Legacy · Women's Cami Tank Top Washed",
-   "hors marques · OperaSport ApS · Jessy Top",
-   "hors marques · Soulland · Cara Puffer Jacket",
-   "femme/enfant · KUNDO · K- 39 Alzir Diamond Band Ring",
-   "hors marques · 2100 GAZEX · Merci x Caramel - Housse De Couette En Gaze De Coton - Gris Fusain",
-   "femme/enfant · KEEN · Women's Vista Energy (Carbon Toe)  |  Magnet/Rhubarb"
+   "femme/enfant · adidas Originals · Predator Sala (GS)",
+   "femme/enfant · ASICS SportStyle · Wmns Gel-Cumulus 16 Boot Female Pink",
+   "hors marques · PUMA · PUMA Mostro Fey Launch Cool Weather / Puma Black",
+   "femme/enfant · Adidas · Adidas Taekwondo Mei Elite W",
+   "hors marques · CDG Play · CT70 Hi Big Heart Blue",
+   "hors marques · Wax London · Naples - Grey Marl Diamond Stripe Knitted Polo",
+   "hors marques · Trunk · Trunk Duke Cotton 5 Pocket Trousers: Navy",
+   "femme/enfant · KEEN · Women's Koven Waterproof Shoe  |  Magnet/Violet Quartz"
   ]
  }
 }
