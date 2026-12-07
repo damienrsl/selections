@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-07T08:40:06",
- "n_actifs": 1882,
- "n_total": 3155,
+ "maj": "2026-12-07T09:40:05",
+ "n_actifs": 2029,
+ "n_total": 3302,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,9 +11,10 @@
  "sources": {
   "uniqlo": 172,
   "nike": 120,
-  "nike_total_site": 1173,
+  "nike_total_site": 1174,
   "footshop": 0,
-  "4elementos.com": 0,
+  "4elementos.com": 176,
+  "4elementos.com_total": 176,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -28,7 +29,7 @@
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
   "nuit_footlocker.fr": 96,
-  "nuit_footpatrol.fr": 246,
+  "nuit_footpatrol.fr": 244,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
   "snipes.com_total": 1592,
@@ -40,8 +41,7 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "4 Elementos : Expecting value: line 1 column 1 (char 0)",
-  "Filtre marques du cœur + homme/unisexe : 5625 → 3155 (1426 hors marques, 1044 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5799 → 3302 (1446 hors marques, 1051 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -235,6 +235,7 @@
   }
  ],
  "revendeurs_actifs": [
+  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -259,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5625,
-  "hors_marques": 1426,
-  "femme_enfant": 1044,
-  "apres": 3155,
+  "avant": 5799,
+  "hors_marques": 1446,
+  "femme_enfant": 1051,
+  "apres": 3302,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · adidas · adidas x Wales Bonner Gazelle Women's",
-   "femme/enfant · adidas Originals · Firebird Adilenium Track Pants Denim",
-   "hors marques · Ambush · Graphic Tracksuit Jacket Apparel",
-   "hors marques · Soulland · Marion Shorts",
-   "hors marques · CLOT · Puzzle Cardigan (Black)",
-   "hors marques · Yume Yume · Yume Yume Tyre Slide Shiny - Black / Lilac",
-   "hors marques · Wax London · Naples - Light Blue Mini Geometric Knitted Polo",
-   "hors marques · Trunk · Trunk Welbeck Flat Front Cotton Trousers: Bone",
-   "hors marques · KEEN · All Gender UNEEK PLT Sneaker  |  Birch Smooth Lea"
+   "femme/enfant · Nike · Nike V5 Rnr - Femme Chaussures",
+   "femme/enfant · adidas Originals · Gazelle Bold",
+   "femme/enfant · Autry · Wmns Reelwind Low Sneaker",
+   "femme/enfant · Our Legacy · Women's Cami Tank Top Washed",
+   "hors marques · OperaSport ApS · Jessy Top",
+   "hors marques · Soulland · Cara Puffer Jacket",
+   "femme/enfant · KUNDO · K- 39 Alzir Diamond Band Ring",
+   "hors marques · 2100 GAZEX · Merci x Caramel - Housse De Couette En Gaze De Coton - Gris Fusain",
+   "femme/enfant · KEEN · Women's Vista Energy (Carbon Toe)  |  Magnet/Rhubarb"
   ]
  }
 }
