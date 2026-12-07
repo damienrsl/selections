@@ -1,6 +1,6 @@
 {
- "maj": "2026-12-08T03:40:07",
- "n_actifs": 2047,
+ "maj": "2026-12-08T04:40:07",
+ "n_actifs": 2048,
  "n_total": 3324,
  "n_tout": 2500,
  "smi": {
@@ -10,8 +10,8 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 116,
-  "nike_total_site": 1255,
+  "nike": 115,
+  "nike_total_site": 1251,
   "footshop": 0,
   "4elementos.com": 200,
   "4elementos.com_total": 444,
@@ -25,14 +25,14 @@
   "smi_shopify_stadiumgoods.com": 14,
   "smi_shopify_thedoublef.com": 7,
   "smi_shopify_thejacketmaker.com": 6,
-  "nuit_carhartt.com": 109,
+  "nuit_carhartt.com": 108,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 144,
+  "nuit_footlocker.fr": 96,
   "nuit_footpatrol.fr": 245,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
-  "snipes.com_total": 1524,
+  "snipes.com_total": 1512,
   "solebox.com": 400,
   "solebox.com_total": 2795,
   "scrap_revendeurs": 10,
@@ -41,7 +41,7 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5872 → 3324 (1450 hors marques, 1098 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5822 → 3324 (1451 hors marques, 1047 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -260,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5872,
-  "hors_marques": 1450,
-  "femme_enfant": 1098,
+  "avant": 5822,
+  "hors_marques": 1451,
+  "femme_enfant": 1047,
   "apres": 3324,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · adidas · adidas Handball Spezial - Femme Chaussures",
-   "femme/enfant · UGG · UGG Micro Boot Women's",
-   "femme/enfant · Autry · Wmns Medalist Low Sneaker",
-   "femme/enfant · Studio Nicholson · Karya Short in Parchment",
-   "femme/enfant · Undercover · Women's Silk Japanese Paper Camisole Dress Black Stripe",
-   "femme/enfant · tentree · Overlook Dress",
-   "femme/enfant · Nude Project · Cherina Body Black",
-   "hors marques · Warehouse & Co · Warehouse & Co - T shirt Long Sleeve 5914 - Sumikuro",
-   "femme/enfant · KEEN · Women's San Jose 6\" Waterproof Boot (Aluminum Toe)  |  Almond/Gum"
+   "femme/enfant · Nike · Nike Air Force 1 '07 Florette - Femme Chaussures",
+   "hors marques · Halo · Division Pants",
+   "femme/enfant · Autry · Wmns Reelwind Low Sneaker",
+   "femme/enfant · Guess USA · Women's Bra Top Pink Agave",
+   "hors marques · Dsquared2 · Trunk Tri-pack 100 White",
+   "hors marques · Awake NY · Canvas Logo Messenger Bag Camo",
+   "hors marques · YEHUAFAN · Brushed Wool Coat",
+   "hors marques · 2100 GAZEX · Merci x Caramel - Drap-Housse En Gaze De Coton - Gris Fusain",
+   "hors marques · KEEN · Men's Hike More Hoodie  |  Blue Spruce"
   ]
  }
 }
