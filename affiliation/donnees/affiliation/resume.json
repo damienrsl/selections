@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-08T05:40:07",
- "n_actifs": 2095,
- "n_total": 3370,
+ "maj": "2026-12-08T06:40:06",
+ "n_actifs": 2052,
+ "n_total": 3327,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,10 +11,10 @@
  "sources": {
   "uniqlo": 172,
   "nike": 115,
-  "nike_total_site": 1250,
+  "nike_total_site": 1249,
   "footshop": 0,
   "4elementos.com": 200,
-  "4elementos.com_total": 444,
+  "4elementos.com_total": 443,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -28,20 +28,20 @@
   "nuit_carhartt.com": 107,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 192,
+  "nuit_footlocker.fr": 96,
   "nuit_footpatrol.fr": 245,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
   "snipes.com_total": 1512,
   "solebox.com": 400,
-  "solebox.com_total": 2795,
+  "solebox.com_total": 2791,
   "scrap_revendeurs": 10,
   "tout_scrap": 2500,
   "tout_boutiques": 76
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5917 → 3370 (1452 hors marques, 1095 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5821 → 3327 (1447 hors marques, 1047 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -260,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5917,
-  "hors_marques": 1452,
-  "femme_enfant": 1095,
-  "apres": 3370,
+  "avant": 5821,
+  "hors_marques": 1447,
+  "femme_enfant": 1047,
+  "apres": 3327,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Nike · Nike Air Max Tuned 1 - Femme Chaussures",
-   "femme/enfant · UGG · UGG Micro Boot Women's",
-   "femme/enfant · Autry · Wmns Medalist Low Sneaker",
-   "femme/enfant · Studio Nicholson · Attis Drawstring Linen Pant in Spearmint",
-   "hors marques · KANGHYUK · 2.5 Pyramid Embossed Shirt Black",
-   "femme/enfant · tentree · Stoney Dress",
-   "femme/enfant · Nude Project · Husky Long-Sleeve Tee Black",
-   "hors marques · Warehouse & Co · Warehouse & Co - Chemise The King Of Madras JG16 - Marine",
-   "femme/enfant · KEEN · Women's Sparta 2 ESD (Aluminum Toe)  |  Drizzle/Papaya"
+   "femme/enfant · On · On Cloudtilt Remix - Femme Chaussures",
+   "femme/enfant · adidas Originals · Taekwondo Lace",
+   "femme/enfant · ASICS SportStyle · Wmns Gel-Cumulus 16 Boot Female Pink",
+   "hors marques · Kiko Kostadinov · Kiko Kostadinov Inex Cardigan Almond / Purple / Ivory",
+   "hors marques · MSFTSrep · Gilet Uomo/workwear Vest 85",
+   "hors marques · CDG Play · CT70 Hi Big Heart Beige",
+   "femme/enfant · lemontsaintmichel.fr · GIGI – CARDIGAN",
+   "hors marques · Merci · Merci - Housse Canapé Convertible - Bleu Pétrole",
+   "femme/enfant · KEEN · Women's Koven Waterproof Boot  |  Chipmunk/Violet Quartz"
   ]
  }
 }
