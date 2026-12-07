@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-08T02:40:06",
- "n_actifs": 1884,
- "n_total": 3161,
+ "maj": "2026-12-08T03:40:07",
+ "n_actifs": 2047,
+ "n_total": 3324,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,10 +10,11 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 115,
-  "nike_total_site": 1253,
+  "nike": 116,
+  "nike_total_site": 1255,
   "footshop": 0,
-  "4elementos.com": 0,
+  "4elementos.com": 200,
+  "4elementos.com_total": 444,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -27,7 +28,7 @@
   "nuit_carhartt.com": 109,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 96,
+  "nuit_footlocker.fr": 144,
   "nuit_footpatrol.fr": 245,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
@@ -40,8 +41,7 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "4 Elementos : Expecting value: line 1 column 1 (char 0)",
-  "Filtre marques du cœur + homme/unisexe : 5623 → 3161 (1418 hors marques, 1044 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5872 → 3324 (1450 hors marques, 1098 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -235,6 +235,7 @@
   }
  ],
  "revendeurs_actifs": [
+  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -259,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5623,
-  "hors_marques": 1418,
-  "femme_enfant": 1044,
-  "apres": 3161,
+  "avant": 5872,
+  "hors_marques": 1450,
+  "femme_enfant": 1098,
+  "apres": 3324,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "hors marques · Medicom · Medicom BE@RBRICK Hitohata Usagi 1000%",
-   "femme/enfant · Nike · Air Max Moto 2K",
-   "hors marques · Sunnei · Raw Denim Reversible 4 Pockets Jacket Apparel",
-   "femme/enfant · Soulland · Jules Dress",
-   "hors marques · Aries · Aries Heavy Acid Wash Batten Jean - Grey",
-   "hors marques · KINRADEN · Breeze ring",
-   "hors marques · Wax London · Naples - Natural Mini Geometric Knitted Polo",
-   "hors marques · Trunk · Trunk Welbeck Flat Front Cotton Trousers: Bone",
-   "hors marques · KEEN · All Gender UNEEK PLT Mary Jane Sneaker  |  Birch Smooth Lea"
+   "femme/enfant · adidas · adidas Handball Spezial - Femme Chaussures",
+   "femme/enfant · UGG · UGG Micro Boot Women's",
+   "femme/enfant · Autry · Wmns Medalist Low Sneaker",
+   "femme/enfant · Studio Nicholson · Karya Short in Parchment",
+   "femme/enfant · Undercover · Women's Silk Japanese Paper Camisole Dress Black Stripe",
+   "femme/enfant · tentree · Overlook Dress",
+   "femme/enfant · Nude Project · Cherina Body Black",
+   "hors marques · Warehouse & Co · Warehouse & Co - T shirt Long Sleeve 5914 - Sumikuro",
+   "femme/enfant · KEEN · Women's San Jose 6\" Waterproof Boot (Aluminum Toe)  |  Almond/Gum"
   ]
  }
 }
