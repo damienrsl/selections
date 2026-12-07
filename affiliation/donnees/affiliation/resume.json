@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-08T01:40:06",
- "n_actifs": 2048,
- "n_total": 3325,
+ "maj": "2026-12-08T02:40:06",
+ "n_actifs": 1884,
+ "n_total": 3161,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,10 +11,9 @@
  "sources": {
   "uniqlo": 172,
   "nike": 115,
-  "nike_total_site": 1255,
+  "nike_total_site": 1253,
   "footshop": 0,
-  "4elementos.com": 200,
-  "4elementos.com_total": 444,
+  "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -28,7 +27,7 @@
   "nuit_carhartt.com": 109,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 89,
+  "nuit_footlocker.fr": 96,
   "nuit_footpatrol.fr": 245,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
@@ -41,7 +40,8 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5816 → 3325 (1449 hors marques, 1042 femme/enfant)",
+  "4 Elementos : Expecting value: line 1 column 1 (char 0)",
+  "Filtre marques du cœur + homme/unisexe : 5623 → 3161 (1418 hors marques, 1044 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -235,7 +235,6 @@
   }
  ],
  "revendeurs_actifs": [
-  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -260,21 +259,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5816,
-  "hors_marques": 1449,
-  "femme_enfant": 1042,
-  "apres": 3325,
+  "avant": 5623,
+  "hors_marques": 1418,
+  "femme_enfant": 1044,
+  "apres": 3161,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Asics · Asics GEL-KAYANO 14 - Femme Chaussures",
-   "hors marques · Pegador · Troy Plissee Summer Shirt",
-   "femme/enfant · adidas Originals · Wmns Samba LT \"Black Cow Print\" Sneaker",
-   "hors marques · PUMA · PUMA x Louis Gabriel Nouchi Mostro Mule Frosted",
-   "hors marques · SC24 · Luggage Tag T-Shirt - Antique White",
-   "femme/enfant · Nike · Nike WMNS Dunk Low - Sail / Cacao Wow / Coconut Milk",
-   "hors marques · Wax London · Kurt - Black Washed Linen Shorts",
-   "hors marques · Trunk · Trunk Welbeck Flat Front Cotton Trousers: Navy",
-   "hors marques · KEEN · All Gender UNEEK Leather Sneaker  |  Oak Buff/Plaza Taupe"
+   "hors marques · Medicom · Medicom BE@RBRICK Hitohata Usagi 1000%",
+   "femme/enfant · Nike · Air Max Moto 2K",
+   "hors marques · Sunnei · Raw Denim Reversible 4 Pockets Jacket Apparel",
+   "femme/enfant · Soulland · Jules Dress",
+   "hors marques · Aries · Aries Heavy Acid Wash Batten Jean - Grey",
+   "hors marques · KINRADEN · Breeze ring",
+   "hors marques · Wax London · Naples - Natural Mini Geometric Knitted Polo",
+   "hors marques · Trunk · Trunk Welbeck Flat Front Cotton Trousers: Bone",
+   "hors marques · KEEN · All Gender UNEEK PLT Mary Jane Sneaker  |  Birch Smooth Lea"
   ]
  }
 }
