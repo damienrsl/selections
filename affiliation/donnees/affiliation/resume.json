@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-07T23:40:06",
+ "maj": "2026-12-08T00:40:07",
  "n_actifs": 2048,
- "n_total": 3324,
+ "n_total": 3323,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,8 +10,8 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 113,
-  "nike_total_site": 1251,
+  "nike": 116,
+  "nike_total_site": 1255,
   "footshop": 0,
   "4elementos.com": 200,
   "4elementos.com_total": 446,
@@ -25,7 +25,7 @@
   "smi_shopify_stadiumgoods.com": 14,
   "smi_shopify_thedoublef.com": 7,
   "smi_shopify_thejacketmaker.com": 6,
-  "nuit_carhartt.com": 108,
+  "nuit_carhartt.com": 107,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
   "nuit_footlocker.fr": 96,
@@ -34,14 +34,14 @@
   "snipes.com": 400,
   "snipes.com_total": 1524,
   "solebox.com": 400,
-  "solebox.com_total": 2803,
+  "solebox.com_total": 2795,
   "scrap_revendeurs": 10,
   "tout_scrap": 2500,
   "tout_boutiques": 76
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5820 → 3324 (1450 hors marques, 1046 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5822 → 3323 (1450 hors marques, 1049 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -260,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5820,
+  "avant": 5822,
   "hors_marques": 1450,
-  "femme_enfant": 1046,
-  "apres": 3324,
+  "femme_enfant": 1049,
+  "apres": 3323,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · On · On Cloudtilt Remix - Femme Chaussures",
-   "femme/enfant · adidas Originals · Taekwondo Lace",
-   "femme/enfant · ASICS SportStyle · Wmns Gel-Kayano 14 Sneaker",
-   "femme/enfant · Nike · Women's Stüssy Insulated Mini Skirt White",
-   "femme/enfant · GANNI A/S · Stripe Cotton Pleated Mini Skirt",
-   "hors marques · Bricks and Wood · Coffe Heavy Knit Beanie",
-   "femme/enfant · KUNDO · K- 56 Eta Raw Uncut Diamond Ring",
-   "hors marques · 2100 GAZEX · Merci - Drap-Housse En Gaze De Coton - Brun Haussmann",
-   "hors marques · KEEN · Men's Koven Waterproof Hiking Boot  |  Bison/Mars Red"
+   "femme/enfant · New Balance · New Balance Abzorb 2010 - Femme Chaussures",
+   "hors marques · Halo · Division Pants",
+   "femme/enfant · Nike · Wmns Air Max TL 2.5 \"Bred\" Sneaker",
+   "hors marques · Brain Dead · Brooks Brothers California Pleated Corduroy Trousers Midnight Blue",
+   "hors marques · DALA · DALA Alley Jean - Salt",
+   "femme/enfant · Adidas · Campus 00s W Crystal White / Core Black / Off White",
+   "femme/enfant · Brixton · Porto Straw Fedora - Natural",
+   "hors marques · 2100 GAZEX · Merci x Caramel - Housse De Couette En Gaze De Coton - Blanc De Meudon",
+   "hors marques · KEEN · Men's PNW Hoodie  |  Black"
   ]
  }
 }
