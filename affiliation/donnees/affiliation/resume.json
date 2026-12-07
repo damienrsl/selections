@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-07T20:40:05",
- "n_actifs": 2050,
- "n_total": 3323,
+ "maj": "2026-12-07T21:40:05",
+ "n_actifs": 1887,
+ "n_total": 3160,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,11 +10,10 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 113,
-  "nike_total_site": 1254,
+  "nike": 112,
+  "nike_total_site": 1253,
   "footshop": 0,
-  "4elementos.com": 200,
-  "4elementos.com_total": 447,
+  "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -28,7 +27,7 @@
   "nuit_carhartt.com": 105,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 96,
+  "nuit_footlocker.fr": 97,
   "nuit_footpatrol.fr": 245,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
@@ -41,7 +40,8 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5817 → 3323 (1450 hors marques, 1044 femme/enfant)",
+  "4 Elementos : Expecting value: line 1 column 1 (char 0)",
+  "Filtre marques du cœur + homme/unisexe : 5617 → 3160 (1419 hors marques, 1038 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -235,7 +235,6 @@
   }
  ],
  "revendeurs_actifs": [
-  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -260,21 +259,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5817,
-  "hors_marques": 1450,
-  "femme_enfant": 1044,
-  "apres": 3323,
+  "avant": 5617,
+  "hors_marques": 1419,
+  "femme_enfant": 1038,
+  "apres": 3160,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Nike · Nike Zoom Skylon 11 - Femme Chaussures",
-   "femme/enfant · Nike · Pointe",
-   "femme/enfant · adidas Originals · Wmns Mexicana FMF Away Sneaker",
-   "hors marques · Kiko Kostadinov · Kiko Kostadinov Inex Cardigan Almond / Purple / Ivory",
-   "hors marques · MSFTSrep · Gilet Uomo/workwear Vest 85",
-   "hors marques · CDG Play · CT70 Hi Big Heart Beige",
-   "femme/enfant · lemontsaintmichel.fr · GIGI – CARDIGAN",
-   "hors marques · Merci · Merci - Housse Canapé Convertible - Bleu Pétrole",
-   "femme/enfant · KEEN · Women's Koven Waterproof Boot  |  Chipmunk/Violet Quartz"
+   "femme/enfant · adidas · adidas Originals Taekwondo F50 Women's",
+   "femme/enfant · Nike · Air Max Moto 2K",
+   "hors marques · 032c · Tailored Flap Pocket Shirt Apparel",
+   "hors marques · Soulland · Haven Pants",
+   "hors marques · Aries · Aries Heavy Acid Wash Batten Jean - Grey",
+   "hors marques · GALLERY DEPT. · French Collector Tee",
+   "hors marques · Wax London · Kyle - Light Khaki Organic Cotton Twill Shorts",
+   "hors marques · Trunk · Trunk Dufour Suede Chukka Boot: Beige",
+   "femme/enfant · KEEN · Women's Koven Waterproof Shoe  |  Magnet/Violet Quartz"
   ]
  }
 }
