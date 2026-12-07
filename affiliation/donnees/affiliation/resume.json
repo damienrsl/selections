@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-08T07:40:06",
- "n_actifs": 2052,
- "n_total": 3327,
+ "maj": "2026-12-08T08:40:05",
+ "n_actifs": 1885,
+ "n_total": 3160,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,11 +10,10 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 115,
-  "nike_total_site": 1249,
+  "nike": 114,
+  "nike_total_site": 1248,
   "footshop": 0,
-  "4elementos.com": 200,
-  "4elementos.com_total": 443,
+  "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -28,7 +27,7 @@
   "nuit_carhartt.com": 107,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 96,
+  "nuit_footlocker.fr": 95,
   "nuit_footpatrol.fr": 245,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
@@ -41,7 +40,9 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5821 → 3327 (1447 hors marques, 1047 femme/enfant)",
+  "4 Elementos : Expecting value: line 1 column 1 (char 0)",
+  "Filtre marques du cœur + homme/unisexe : 5619 → 3160 (1420 hors marques, 1039 femme/enfant)",
+  "Liens SMI créés en fin de passage : 4/4",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -235,7 +236,6 @@
   }
  ],
  "revendeurs_actifs": [
-  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -260,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5821,
-  "hors_marques": 1447,
-  "femme_enfant": 1047,
-  "apres": 3327,
+  "avant": 5619,
+  "hors_marques": 1420,
+  "femme_enfant": 1039,
+  "apres": 3160,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · On · On Cloudtilt Remix - Femme Chaussures",
-   "femme/enfant · adidas Originals · Taekwondo Lace",
-   "femme/enfant · ASICS SportStyle · Wmns Gel-Cumulus 16 Boot Female Pink",
-   "hors marques · Kiko Kostadinov · Kiko Kostadinov Inex Cardigan Almond / Purple / Ivory",
-   "hors marques · MSFTSrep · Gilet Uomo/workwear Vest 85",
-   "hors marques · CDG Play · CT70 Hi Big Heart Beige",
-   "femme/enfant · lemontsaintmichel.fr · GIGI – CARDIGAN",
-   "hors marques · Merci · Merci - Housse Canapé Convertible - Bleu Pétrole",
-   "femme/enfant · KEEN · Women's Koven Waterproof Boot  |  Chipmunk/Violet Quartz"
+   "hors marques · PUMA · PUMA Klim",
+   "femme/enfant · New Balance · 204L",
+   "hors marques · Sunnei · Raw Denim Reversible 4 Pockets Jacket Apparel",
+   "hors marques · Soulland · Robert Longlseeve polo Shirt",
+   "femme/enfant · Girls Of Dust · Girls Of Dust Sultan Pants - Wheat",
+   "hors marques · The Attico · The Attico Rem Mule 105mm - Black",
+   "hors marques · Wax London · Aldred - Natural Linen-Cotton Revere Overshirt",
+   "hors marques · Trunk · Trunk Welbeck Flat Front Cotton Trousers: Navy",
+   "hors marques · KEEN · Men's Koven Waterproof Hiking Shoe  |  Dark Olive/Symphonic Sunset"
   ]
  }
 }
