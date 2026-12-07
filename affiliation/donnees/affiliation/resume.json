@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-08T00:40:07",
+ "maj": "2026-12-08T01:40:06",
  "n_actifs": 2048,
- "n_total": 3323,
+ "n_total": 3325,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,11 +10,11 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 116,
+  "nike": 115,
   "nike_total_site": 1255,
   "footshop": 0,
   "4elementos.com": 200,
-  "4elementos.com_total": 446,
+  "4elementos.com_total": 444,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -25,10 +25,10 @@
   "smi_shopify_stadiumgoods.com": 14,
   "smi_shopify_thedoublef.com": 7,
   "smi_shopify_thejacketmaker.com": 6,
-  "nuit_carhartt.com": 107,
+  "nuit_carhartt.com": 109,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 96,
+  "nuit_footlocker.fr": 89,
   "nuit_footpatrol.fr": 245,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
@@ -41,7 +41,7 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5822 → 3323 (1450 hors marques, 1049 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5816 → 3325 (1449 hors marques, 1042 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -260,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5822,
-  "hors_marques": 1450,
-  "femme_enfant": 1049,
-  "apres": 3323,
+  "avant": 5816,
+  "hors_marques": 1449,
+  "femme_enfant": 1042,
+  "apres": 3325,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · New Balance · New Balance Abzorb 2010 - Femme Chaussures",
-   "hors marques · Halo · Division Pants",
-   "femme/enfant · Nike · Wmns Air Max TL 2.5 \"Bred\" Sneaker",
-   "hors marques · Brain Dead · Brooks Brothers California Pleated Corduroy Trousers Midnight Blue",
-   "hors marques · DALA · DALA Alley Jean - Salt",
-   "femme/enfant · Adidas · Campus 00s W Crystal White / Core Black / Off White",
-   "femme/enfant · Brixton · Porto Straw Fedora - Natural",
-   "hors marques · 2100 GAZEX · Merci x Caramel - Housse De Couette En Gaze De Coton - Blanc De Meudon",
-   "hors marques · KEEN · Men's PNW Hoodie  |  Black"
+   "femme/enfant · Asics · Asics GEL-KAYANO 14 - Femme Chaussures",
+   "hors marques · Pegador · Troy Plissee Summer Shirt",
+   "femme/enfant · adidas Originals · Wmns Samba LT \"Black Cow Print\" Sneaker",
+   "hors marques · PUMA · PUMA x Louis Gabriel Nouchi Mostro Mule Frosted",
+   "hors marques · SC24 · Luggage Tag T-Shirt - Antique White",
+   "femme/enfant · Nike · Nike WMNS Dunk Low - Sail / Cacao Wow / Coconut Milk",
+   "hors marques · Wax London · Kurt - Black Washed Linen Shorts",
+   "hors marques · Trunk · Trunk Welbeck Flat Front Cotton Trousers: Navy",
+   "hors marques · KEEN · All Gender UNEEK Leather Sneaker  |  Oak Buff/Plaza Taupe"
   ]
  }
 }
