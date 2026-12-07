@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-07T12:40:06",
- "n_actifs": 2056,
- "n_total": 3329,
+ "maj": "2026-12-07T14:11:15",
+ "n_actifs": 1814,
+ "n_total": 3087,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,11 +10,9 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 121,
-  "nike_total_site": 1175,
+  "nike": 0,
   "footshop": 0,
-  "4elementos.com": 200,
-  "4elementos.com_total": 444,
+  "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -40,9 +38,11 @@
   "tout_boutiques": 76
  },
  "notes": [
-  "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5825 → 3329 (1450 hors marques, 1046 femme/enfant)",
-  "Liens SMI créés en fin de passage : 0/5",
+  "Nike : Read from remote host 5.223.39.238: Connection reset by peer\nclient_loop: send disconnect: Broken pipe\nConnection to 100.125.157.100 closed by remote host.\nclient_loop: send disconnect: Broken pipe",
+  "Footshop/Diggeur : The read operation timed out",
+  "4 Elementos : Expecting value: line 1 column 1 (char 0)",
+  "Filtre marques du cœur + homme/unisexe : 5504 → 3087 (1416 hors marques, 1001 femme/enfant)",
+  "Liens SMI créés en fin de passage : 1/1",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -236,7 +236,6 @@
   }
  ],
  "revendeurs_actifs": [
-  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -247,7 +246,6 @@
   "Michele Franzese Moda",
   "Mous",
   "New Era Cap FR",
-  "Nike",
   "Padel Market",
   "Reebok",
   "Reebok FR",
@@ -261,21 +259,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5825,
-  "hors_marques": 1450,
-  "femme_enfant": 1046,
-  "apres": 3329,
+  "avant": 5504,
+  "hors_marques": 1416,
+  "femme_enfant": 1001,
+  "apres": 3087,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Nike · Nike Air Force 1 '07 Florette - Femme Chaussures",
-   "femme/enfant · Nike · Pointe",
-   "femme/enfant · ASICS SportStyle · Wmns Gel-Kayano 14 Sneaker",
-   "femme/enfant · Nike · Women's Stüssy Insulated Mini Skirt White",
-   "femme/enfant · GANNI A/S · Stripe Cotton Pleated Mini Skirt",
-   "hors marques · Bricks and Wood · Coffe Heavy Knit Beanie",
-   "femme/enfant · KUNDO · K- 56 Eta Raw Uncut Diamond Ring",
-   "hors marques · 2100 GAZEX · Merci - Drap-Housse En Gaze De Coton - Brun Haussmann",
-   "hors marques · KEEN · Men's Koven Waterproof Hiking Boot  |  Bison/Mars Red"
+   "femme/enfant · New Balance · New Balance 550 Women's",
+   "femme/enfant · Nike · Sportswear Tank Top",
+   "hors marques · Opening Ceremony · Stripes Asym. S/S Shirt cobalt chocolate Apparel",
+   "hors marques · CLOT · Quilted Chinese Jacket (Olive)",
+   "femme/enfant · Adidas · Adidas Japan W *Leo*",
+   "hors marques · S.W.C · CASSON S-STRIKE LEATHER SUEDE WHITE",
+   "hors marques · Merz b. Schwanen · Merz b. Schwanen 346 Sweatshirt Army",
+   "hors marques · Moonstar · Moonstar SLOC Canvas Chukka Boot: Beige",
+   "hors marques · KEEN · All Gender UNEEK PLT Mary Jane Sneaker  |  Birch Smooth Lea"
   ]
  }
 }
