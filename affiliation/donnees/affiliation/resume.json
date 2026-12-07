@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-07T18:40:06",
- "n_actifs": 2050,
- "n_total": 3323,
+ "maj": "2026-12-07T19:40:05",
+ "n_actifs": 2059,
+ "n_total": 3332,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,8 +10,8 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 114,
-  "nike_total_site": 1191,
+  "nike": 115,
+  "nike_total_site": 1254,
   "footshop": 0,
   "4elementos.com": 200,
   "4elementos.com_total": 447,
@@ -28,7 +28,7 @@
   "nuit_carhartt.com": 105,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 97,
+  "nuit_footlocker.fr": 96,
   "nuit_footpatrol.fr": 245,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
@@ -41,7 +41,7 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5819 → 3323 (1450 hors marques, 1046 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5819 → 3332 (1450 hors marques, 1037 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -262,18 +262,18 @@
  "filtres": {
   "avant": 5819,
   "hors_marques": 1450,
-  "femme_enfant": 1046,
-  "apres": 3323,
+  "femme_enfant": 1037,
+  "apres": 3332,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Nike · Nike Air Force 1 '07 Florette - Femme Chaussures",
-   "hors marques · Halo · Division Pants",
-   "femme/enfant · ASICS SportStyle · Wmns Gel-Kayano 14 Sneaker",
-   "femme/enfant · Nike · Women's Stüssy Insulated Mini Skirt White",
-   "femme/enfant · GANNI A/S · Stripe Cotton Pleated Mini Skirt",
-   "hors marques · Bricks and Wood · Coffe Heavy Knit Beanie",
-   "femme/enfant · KUNDO · K- 56 Eta Raw Uncut Diamond Ring",
-   "hors marques · 2100 GAZEX · Merci - Drap-Housse En Gaze De Coton - Brun Haussmann",
+   "femme/enfant · On · On Cloudtilt Remix - Femme Chaussures",
+   "hors marques · Urban Classics · Ultra Heavy Sweatpants",
+   "femme/enfant · adidas Originals · Wmns Samba LT \"Black Cow Print\" Sneaker",
+   "hors marques · PUMA · PUMA x Louis Gabriel Nouchi Mostro Mule Frosted",
+   "hors marques · 247 · 247 Pant - Taupe",
+   "hors marques · CDG Play · CT70 Hi Big Heart Blue",
+   "femme/enfant · lemontsaintmichel.fr · GIGI – CARDIGAN",
+   "hors marques · 2100 GAZEX · Merci x Caramel - Drap-Housse En Gaze De Coton - Vert 77 Rue De Varenne",
    "hors marques · KEEN · Men's Koven Waterproof Hiking Boot  |  Bison/Mars Red"
   ]
  }
