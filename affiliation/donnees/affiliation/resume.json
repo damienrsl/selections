@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-08T20:40:07",
- "n_actifs": 2058,
- "n_total": 3332,
+ "maj": "2026-12-08T21:40:08",
+ "n_actifs": 2057,
+ "n_total": 3331,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,7 +11,7 @@
  "sources": {
   "uniqlo": 172,
   "nike": 116,
-  "nike_total_site": 1256,
+  "nike_total_site": 1257,
   "footshop": 0,
   "4elementos.com": 200,
   "4elementos.com_total": 443,
@@ -29,7 +29,7 @@
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
   "nuit_footlocker.fr": 96,
-  "nuit_footpatrol.fr": 248,
+  "nuit_footpatrol.fr": 247,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
   "snipes.com_total": 1482,
@@ -41,7 +41,7 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5824 → 3332 (1449 hors marques, 1043 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5823 → 3331 (1449 hors marques, 1043 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -260,10 +260,10 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5824,
+  "avant": 5823,
   "hors_marques": 1449,
   "femme_enfant": 1043,
-  "apres": 3332,
+  "apres": 3331,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
    "femme/enfant · Nike · Nike P-6000 - Femme Chaussures",
