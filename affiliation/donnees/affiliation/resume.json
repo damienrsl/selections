@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-08T23:40:08",
- "n_actifs": 2051,
- "n_total": 3325,
+ "maj": "2026-12-09T00:40:08",
+ "n_actifs": 2048,
+ "n_total": 3322,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,7 +11,7 @@
  "sources": {
   "uniqlo": 172,
   "nike": 116,
-  "nike_total_site": 1257,
+  "nike_total_site": 1259,
   "footshop": 0,
   "4elementos.com": 200,
   "4elementos.com_total": 443,
@@ -28,7 +28,7 @@
   "nuit_carhartt.com": 106,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 96,
+  "nuit_footlocker.fr": 192,
   "nuit_footpatrol.fr": 247,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
@@ -41,7 +41,7 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5823 → 3325 (1459 hors marques, 1039 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5919 → 3322 (1462 hors marques, 1135 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -260,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5823,
-  "hors_marques": 1459,
-  "femme_enfant": 1039,
-  "apres": 3325,
+  "avant": 5919,
+  "hors_marques": 1462,
+  "femme_enfant": 1135,
+  "apres": 3322,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Jordan · Jordan AJ1 Mid - Femme Chaussures",
-   "femme/enfant · True Religion · Wide Belt Joey Low Rise Short Flap",
-   "femme/enfant · ASICS SportStyle · Wmns Gel-Kayano 14 Sneaker",
-   "femme/enfant · Guess USA · Women's Bra Top Pink Agave",
-   "hors marques · Dsquared2 · Trunk Tri-pack 100 White",
-   "hors marques · Awake NY · Canvas Logo Messenger Bag Camo",
-   "hors marques · YEHUAFAN · Brushed Wool Coat",
-   "hors marques · 2100 GAZEX · Merci x Caramel - Drap-Housse En Gaze De Coton - Gris Fusain",
-   "hors marques · KEEN · Men's Hike More Hoodie  |  Blue Spruce"
+   "femme/enfant · New Balance · New Balance 204L - Femme Chaussures",
+   "femme/enfant · adidas · adidas Originals Handball Spezial Women's",
+   "femme/enfant · Autry · Wmns Windspin Low Sneaker",
+   "hors marques · Han Kjobenhavn · Track Top",
+   "hors marques · SC25 · Front Pocket Cargo Short - Champagne",
+   "hors marques · Pyrenex · Doudoune d'intérieur Alva Crepuscule",
+   "femme/enfant · Brixton · Dolly Slim L/S Knit T-Shirt - Gold Metallic",
+   "femme/enfant · RIER · Rier Fleece Wrap Skirt Camoscio",
+   "hors marques · NULL · PHILADELPHIA PHILLIES UNDER BAR '47 FOUNDATION TEE"
   ]
  }
 }
