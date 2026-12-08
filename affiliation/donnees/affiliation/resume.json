@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-08T22:40:09",
- "n_actifs": 2060,
- "n_total": 3334,
+ "maj": "2026-12-08T23:40:08",
+ "n_actifs": 2051,
+ "n_total": 3325,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,7 +10,7 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 115,
+  "nike": 116,
   "nike_total_site": 1257,
   "footshop": 0,
   "4elementos.com": 200,
@@ -28,11 +28,11 @@
   "nuit_carhartt.com": 106,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 143,
+  "nuit_footlocker.fr": 96,
   "nuit_footpatrol.fr": 247,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
-  "snipes.com_total": 1482,
+  "snipes.com_total": 1633,
   "solebox.com": 400,
   "solebox.com_total": 2808,
   "scrap_revendeurs": 10,
@@ -41,7 +41,7 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5869 → 3334 (1446 hors marques, 1089 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5823 → 3325 (1459 hors marques, 1039 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -260,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5869,
-  "hors_marques": 1446,
-  "femme_enfant": 1089,
-  "apres": 3334,
+  "avant": 5823,
+  "hors_marques": 1459,
+  "femme_enfant": 1039,
+  "apres": 3325,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Salomon · Salomon XT-WHISPER VOID - Femme Chaussures",
-   "femme/enfant · Another Cotton Lab · Another Scribble Zipper",
-   "femme/enfant · New Balance · Wmns 204L (U204LMMB) Sneaker",
-   "hors marques · Brain Dead · Kitten Yarn T-Shirt",
-   "femme/enfant · GANNI A/S · Heavy Denim Mini Dress",
-   "hors marques · Rave · 4028 Mule Padmores x Rave Acid Lime",
-   "femme/enfant · Nude Project · Challenger Culotte",
-   "hors marques · ANNE THOMAS · Anne Thomas - Ballerines Pavlova - Noir",
-   "hors marques · KEEN · Men's PNW Hoodie  |  Black"
+   "femme/enfant · Jordan · Jordan AJ1 Mid - Femme Chaussures",
+   "femme/enfant · True Religion · Wide Belt Joey Low Rise Short Flap",
+   "femme/enfant · ASICS SportStyle · Wmns Gel-Kayano 14 Sneaker",
+   "femme/enfant · Guess USA · Women's Bra Top Pink Agave",
+   "hors marques · Dsquared2 · Trunk Tri-pack 100 White",
+   "hors marques · Awake NY · Canvas Logo Messenger Bag Camo",
+   "hors marques · YEHUAFAN · Brushed Wool Coat",
+   "hors marques · 2100 GAZEX · Merci x Caramel - Drap-Housse En Gaze De Coton - Gris Fusain",
+   "hors marques · KEEN · Men's Hike More Hoodie  |  Blue Spruce"
   ]
  }
 }
