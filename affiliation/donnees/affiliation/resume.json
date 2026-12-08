@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-09T06:40:07",
- "n_actifs": 2044,
- "n_total": 3318,
+ "maj": "2026-12-09T07:40:06",
+ "n_actifs": 2042,
+ "n_total": 3316,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,10 +11,10 @@
  "sources": {
   "uniqlo": 172,
   "nike": 116,
-  "nike_total_site": 1256,
+  "nike_total_site": 1258,
   "footshop": 0,
   "4elementos.com": 200,
-  "4elementos.com_total": 443,
+  "4elementos.com_total": 440,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -41,8 +41,7 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5819 → 3318 (1455 hors marques, 1046 femme/enfant)",
-  "Liens SMI créés en fin de passage : 2/2",
+  "Filtre marques du cœur + homme/unisexe : 5819 → 3316 (1457 hors marques, 1046 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -262,20 +261,20 @@
  ],
  "filtres": {
   "avant": 5819,
-  "hors_marques": 1455,
+  "hors_marques": 1457,
   "femme_enfant": 1046,
-  "apres": 3318,
+  "apres": 3316,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Nike · Nike P-6000 - Femme Chaussures",
-   "femme/enfant · True Religion · Wide Belt Joey Low Rise Short Flap",
-   "femme/enfant · ASICS SportStyle · Wmns Gel-Kayano 14 Sneaker",
-   "femme/enfant · Our Legacy · Women's Cami Tank Top Washed",
-   "femme/enfant · GANNI A/S · Stripe Cotton Pleated Mini Skirt",
-   "hors marques · Magic Castles · Crochet Knit Shirt Cacao Gradien",
-   "femme/enfant · lemontsaintmichel.fr · GIGI – CARDIGAN",
-   "hors marques · Trunk · Trunk Duke Cotton 5 Pocket Trousers: Navy",
-   "femme/enfant · KEEN · Women's UNEEK 360 Sneaker  |  Vapor/Star White"
+   "femme/enfant · Asics · Asics GEL-NYC - Femme Chaussures",
+   "hors marques · Sergio Tacchini · Trainingsanzug",
+   "femme/enfant · Nike · Wmns Air Max TL 2.5 \"Bred\" Sneaker",
+   "hors marques · Brain Dead · Brooks Brothers California Pleated Corduroy Trousers Midnight Blue",
+   "hors marques · Dsquared2 · Trunk Tri-pack 100 White",
+   "hors marques · Soulland · Cara Puffer Jacket",
+   "femme/enfant · KUNDO · K- 56 Eta Raw Uncut Diamond Ring",
+   "hors marques · 2100 GAZEX · Merci x Caramel - Drap-Housse En Gaze De Coton - Vert 77 Rue De Varenne",
+   "femme/enfant · KEEN · Women's Koven Waterproof Boot  |  Chipmunk/Violet Quartz"
   ]
  }
 }
