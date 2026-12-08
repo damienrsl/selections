@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-08T12:40:06",
+ "maj": "2026-12-08T13:40:04",
  "n_actifs": 2055,
  "n_total": 3330,
  "n_tout": 2500,
@@ -11,7 +11,7 @@
  "sources": {
   "uniqlo": 172,
   "nike": 114,
-  "nike_total_site": 1250,
+  "nike_total_site": 1251,
   "footshop": 0,
   "4elementos.com": 200,
   "4elementos.com_total": 443,
@@ -266,7 +266,7 @@
   "apres": 3330,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Asics · Asics GEL-NYC - Femme Chaussures",
+   "femme/enfant · Nike · Nike P-6000 - Femme Chaussures",
    "femme/enfant · Converse · Chuck Taylor All Star Lift",
    "femme/enfant · adidas Originals · Wmns Adistar Control 5 Sneaker",
    "hors marques · PUMA · PUMA Mostro Camo Black / Cast Iron",
