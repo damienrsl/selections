@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-09T00:40:08",
- "n_actifs": 2048,
- "n_total": 3322,
+ "maj": "2026-12-09T01:40:13",
+ "n_actifs": 2044,
+ "n_total": 3318,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,8 +10,8 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 116,
-  "nike_total_site": 1259,
+  "nike": 115,
+  "nike_total_site": 1263,
   "footshop": 0,
   "4elementos.com": 200,
   "4elementos.com_total": 443,
@@ -28,7 +28,7 @@
   "nuit_carhartt.com": 106,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 192,
+  "nuit_footlocker.fr": 91,
   "nuit_footpatrol.fr": 247,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
@@ -41,7 +41,7 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5919 → 3322 (1462 hors marques, 1135 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5817 → 3318 (1461 hors marques, 1038 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -260,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5919,
-  "hors_marques": 1462,
-  "femme_enfant": 1135,
-  "apres": 3322,
+  "avant": 5817,
+  "hors_marques": 1461,
+  "femme_enfant": 1038,
+  "apres": 3318,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · New Balance · New Balance 204L - Femme Chaussures",
-   "femme/enfant · adidas · adidas Originals Handball Spezial Women's",
-   "femme/enfant · Autry · Wmns Windspin Low Sneaker",
-   "hors marques · Han Kjobenhavn · Track Top",
-   "hors marques · SC25 · Front Pocket Cargo Short - Champagne",
-   "hors marques · Pyrenex · Doudoune d'intérieur Alva Crepuscule",
-   "femme/enfant · Brixton · Dolly Slim L/S Knit T-Shirt - Gold Metallic",
-   "femme/enfant · RIER · Rier Fleece Wrap Skirt Camoscio",
-   "hors marques · NULL · PHILADELPHIA PHILLIES UNDER BAR '47 FOUNDATION TEE"
+   "femme/enfant · Asics · Asics GEL-NYC - Femme Chaussures",
+   "femme/enfant · Nike · Tennis Classics CS",
+   "femme/enfant · Autry · Wmns Reelwind Low Sneaker",
+   "hors marques · Brain Dead · Brooks Brothers California Pleated Corduroy Trousers Midnight Blue",
+   "hors marques · DALA · DALA Alley Jean - Salt",
+   "femme/enfant · Adidas · Campus 00s W Crystal White / Core Black / Off White",
+   "femme/enfant · Brixton · Porto Straw Fedora - Natural",
+   "hors marques · 2100 GAZEX · Merci x Caramel - Housse De Couette En Gaze De Coton - Blanc De Meudon",
+   "hors marques · KEEN · Men's PNW Hoodie  |  Black"
   ]
  }
 }
