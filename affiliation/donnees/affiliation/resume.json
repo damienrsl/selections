@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-08T13:40:04",
+ "maj": "2026-12-08T14:40:07",
  "n_actifs": 2055,
  "n_total": 3330,
  "n_tout": 2500,
@@ -11,7 +11,7 @@
  "sources": {
   "uniqlo": 172,
   "nike": 114,
-  "nike_total_site": 1251,
+  "nike_total_site": 1252,
   "footshop": 0,
   "4elementos.com": 200,
   "4elementos.com_total": 443,
@@ -28,7 +28,7 @@
   "nuit_carhartt.com": 107,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 96,
+  "nuit_footlocker.fr": 98,
   "nuit_footpatrol.fr": 245,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
@@ -41,7 +41,7 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5820 → 3330 (1449 hors marques, 1041 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5822 → 3330 (1449 hors marques, 1043 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -260,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5820,
+  "avant": 5822,
   "hors_marques": 1449,
-  "femme_enfant": 1041,
+  "femme_enfant": 1043,
   "apres": 3330,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Nike · Nike P-6000 - Femme Chaussures",
-   "femme/enfant · Converse · Chuck Taylor All Star Lift",
-   "femme/enfant · adidas Originals · Wmns Adistar Control 5 Sneaker",
-   "hors marques · PUMA · PUMA Mostro Camo Black / Cast Iron",
-   "hors marques · Rhodolirion · RhodolirioN Strings Pants - Olive",
-   "femme/enfant · Jordan · Jordan WMNS Air Jordan 2 Retro - Off Noir / Sky J Mauve / Guava",
-   "hors marques · Wax London · Sam - Bottle Green Textured Waffle Shorts",
-   "hors marques · Doppiaa · Doppiaa Aalghero Moleskin Pleated Trousers: Navy",
-   "hors marques · KEEN · All Gender UNEEK PLT Mary Jane Sneaker  |  Black Smooth Lea"
+   "femme/enfant · Asics · Asics GEL-NYC - Femme Chaussures",
+   "femme/enfant · adidas Originals · Taekwondo Lace",
+   "femme/enfant · adidas Originals · Wmns Superstar Sq Sneaker",
+   "hors marques · PUMA · PUMA Mostro Fey PRM Warm White / Vapor Grey",
+   "hors marques · 247 · 247 Pant - Taupe",
+   "hors marques · CDG Play · CT70 Hi Big Heart Grey",
+   "hors marques · Wax London · Naples - Ecru Retro Diamond Knitted Polo",
+   "hors marques · Trunk · Trunk Wigmore Wool Flannel Suit Jacket: Charcoal",
+   "femme/enfant · KEEN · Women's UNEEK 360 Sneaker  |  Vapor/Star White"
   ]
  }
 }
