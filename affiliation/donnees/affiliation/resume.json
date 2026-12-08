@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-08T11:40:06",
- "n_actifs": 1891,
- "n_total": 3166,
+ "maj": "2026-12-08T12:40:06",
+ "n_actifs": 2055,
+ "n_total": 3330,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,10 +10,11 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 113,
-  "nike_total_site": 1251,
+  "nike": 114,
+  "nike_total_site": 1250,
   "footshop": 0,
-  "4elementos.com": 0,
+  "4elementos.com": 200,
+  "4elementos.com_total": 443,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -40,8 +41,7 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "4 Elementos : Expecting value: line 1 column 1 (char 0)",
-  "Filtre marques du cœur + homme/unisexe : 5619 → 3166 (1417 hors marques, 1036 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5820 → 3330 (1449 hors marques, 1041 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -235,6 +235,7 @@
   }
  ],
  "revendeurs_actifs": [
+  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -259,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5619,
-  "hors_marques": 1417,
-  "femme_enfant": 1036,
-  "apres": 3166,
+  "avant": 5820,
+  "hors_marques": 1449,
+  "femme_enfant": 1041,
+  "apres": 3330,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "hors marques · UGG · UGG Classic Ultra Mini",
-   "femme/enfant · New Balance · 5030",
-   "hors marques · Ambush · Circle Emblem Shortsleeve Shirt Apparel",
-   "femme/enfant · adidas · Camiseta adidas Equipment  Women's T-Shirt para hombre",
-   "femme/enfant · Adidas · Adidas Taekwondo W",
-   "femme/enfant · M05 · Merci - Sweat Enfant Gothique Non Merci - Gris",
-   "femme/enfant · Nike · Nike WMNS Air Superfly LX",
-   "hors marques · Trunk · Trunk Trebeck Merino Half Zip Sweater: Charcoal",
-   "hors marques · KEEN · All Gender UNEEK PLT Mary Jane Sneaker  |  Birch Smooth Lea"
+   "femme/enfant · Asics · Asics GEL-NYC - Femme Chaussures",
+   "femme/enfant · Converse · Chuck Taylor All Star Lift",
+   "femme/enfant · adidas Originals · Wmns Adistar Control 5 Sneaker",
+   "hors marques · PUMA · PUMA Mostro Camo Black / Cast Iron",
+   "hors marques · Rhodolirion · RhodolirioN Strings Pants - Olive",
+   "femme/enfant · Jordan · Jordan WMNS Air Jordan 2 Retro - Off Noir / Sky J Mauve / Guava",
+   "hors marques · Wax London · Sam - Bottle Green Textured Waffle Shorts",
+   "hors marques · Doppiaa · Doppiaa Aalghero Moleskin Pleated Trousers: Navy",
+   "hors marques · KEEN · All Gender UNEEK PLT Mary Jane Sneaker  |  Black Smooth Lea"
   ]
  }
 }
