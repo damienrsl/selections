@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-08T16:40:05",
- "n_actifs": 2056,
- "n_total": 3331,
+ "maj": "2026-12-08T17:40:07",
+ "n_actifs": 2055,
+ "n_total": 3329,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,8 +10,8 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 115,
-  "nike_total_site": 1251,
+  "nike": 114,
+  "nike_total_site": 1259,
   "footshop": 0,
   "4elementos.com": 200,
   "4elementos.com_total": 443,
@@ -25,7 +25,7 @@
   "smi_shopify_stadiumgoods.com": 14,
   "smi_shopify_thedoublef.com": 7,
   "smi_shopify_thejacketmaker.com": 6,
-  "nuit_carhartt.com": 107,
+  "nuit_carhartt.com": 106,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
   "nuit_footlocker.fr": 96,
@@ -41,7 +41,7 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5821 → 3331 (1449 hors marques, 1041 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5819 → 3329 (1449 hors marques, 1041 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -260,13 +260,13 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5821,
+  "avant": 5819,
   "hors_marques": 1449,
   "femme_enfant": 1041,
-  "apres": 3331,
+  "apres": 3329,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Nike · Nike P-6000 - Femme Chaussures",
+   "femme/enfant · On · On Cloudtilt Remix - Femme Chaussures",
    "femme/enfant · Converse · Chuck Taylor All Star Lift",
    "femme/enfant · adidas Originals · Wmns Adistar Control 5 Sneaker",
    "hors marques · PUMA · PUMA Mostro Camo Black / Cast Iron",
