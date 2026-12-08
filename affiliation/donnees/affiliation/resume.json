@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-09T07:40:06",
- "n_actifs": 2042,
- "n_total": 3316,
+ "maj": "2026-12-09T08:40:07",
+ "n_actifs": 1879,
+ "n_total": 3153,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,10 +11,9 @@
  "sources": {
   "uniqlo": 172,
   "nike": 116,
-  "nike_total_site": 1258,
+  "nike_total_site": 1257,
   "footshop": 0,
-  "4elementos.com": 200,
-  "4elementos.com_total": 440,
+  "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -28,7 +27,7 @@
   "nuit_carhartt.com": 106,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 96,
+  "nuit_footlocker.fr": 47,
   "nuit_footpatrol.fr": 243,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
@@ -41,7 +40,8 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5819 → 3316 (1457 hors marques, 1046 femme/enfant)",
+  "4 Elementos : Expecting value: line 1 column 1 (char 0)",
+  "Filtre marques du cœur + homme/unisexe : 5570 → 3153 (1424 hors marques, 993 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -235,7 +235,6 @@
   }
  ],
  "revendeurs_actifs": [
-  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -260,21 +259,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5819,
-  "hors_marques": 1457,
-  "femme_enfant": 1046,
-  "apres": 3316,
+  "avant": 5570,
+  "hors_marques": 1424,
+  "femme_enfant": 993,
+  "apres": 3153,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Asics · Asics GEL-NYC - Femme Chaussures",
-   "hors marques · Sergio Tacchini · Trainingsanzug",
-   "femme/enfant · Nike · Wmns Air Max TL 2.5 \"Bred\" Sneaker",
-   "hors marques · Brain Dead · Brooks Brothers California Pleated Corduroy Trousers Midnight Blue",
-   "hors marques · Dsquared2 · Trunk Tri-pack 100 White",
-   "hors marques · Soulland · Cara Puffer Jacket",
-   "femme/enfant · KUNDO · K- 56 Eta Raw Uncut Diamond Ring",
-   "hors marques · 2100 GAZEX · Merci x Caramel - Drap-Housse En Gaze De Coton - Vert 77 Rue De Varenne",
-   "femme/enfant · KEEN · Women's Koven Waterproof Boot  |  Chipmunk/Violet Quartz"
+   "hors marques · Aquascutum · Aquascutum 100gsm Hooded Jacket",
+   "femme/enfant · True Religion · Crystal Short Sleeve Baby Tee",
+   "hors marques · GR10K · Solid Shortsleeve Shirt Apparel",
+   "hors marques · CLOT · Quilted Chinese Jacket (Olive)",
+   "femme/enfant · Adidas · Adidas Japan W *Leo*",
+   "hors marques · S.W.C · CASSON S-STRIKE LEATHER SUEDE WHITE",
+   "hors marques · Merz b. Schwanen · Merz b. Schwanen 346 Sweatshirt Army",
+   "hors marques · Moonstar · Moonstar SLOC Canvas Chukka Boot: Beige",
+   "hors marques · KEEN · All Gender UNEEK PLT Mary Jane Sneaker  |  Birch Smooth Lea"
   ]
  }
 }
