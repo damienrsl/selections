@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-09T02:40:07",
- "n_actifs": 2045,
- "n_total": 3319,
+ "maj": "2026-12-09T03:40:07",
+ "n_actifs": 2052,
+ "n_total": 3326,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,7 +10,7 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 117,
+  "nike": 116,
   "nike_total_site": 1260,
   "footshop": 0,
   "4elementos.com": 200,
@@ -41,8 +41,7 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5824 → 3319 (1466 hors marques, 1039 femme/enfant)",
-  "Liens SMI créés en fin de passage : 5/5",
+  "Filtre marques du cœur + homme/unisexe : 5823 → 3326 (1459 hors marques, 1038 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -261,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5824,
-  "hors_marques": 1466,
-  "femme_enfant": 1039,
-  "apres": 3319,
+  "avant": 5823,
+  "hors_marques": 1459,
+  "femme_enfant": 1038,
+  "apres": 3326,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · New Balance · New Balance 2010 - Femme Chaussures",
-   "femme/enfant · adidas Originals · Campus Bold",
-   "hors marques · Billionaire Boys Club · Diamonds & Dollars Oversized SS Denim Shirt Apparel",
-   "hors marques · OAMC Peacemaker · Men's Long Liner Forest Night",
-   "hors marques · Brain Dead · Brain Dead Skull Climber Short - Natural",
-   "femme/enfant · Adidas · Campus 00s W Crystal White / Core Black / Off White",
-   "hors marques · YEHUAFAN · Brushed Wool Coat",
+   "femme/enfant · Nike · Nike P-6000 - Femme Chaussures",
+   "femme/enfant · True Religion · Wide Belt Joey Low Rise Short Flap",
+   "femme/enfant · adidas Originals · x Caroline Hu Edison Chen Wmns Taekwondo Ballet Sneaker",
+   "femme/enfant · Our Legacy · Women's Cami Tank Top Washed",
+   "hors marques · OperaSport ApS · Jessy Top",
+   "hors marques · Soulland · Cara Puffer Jacket",
+   "femme/enfant · KUNDO · K- 39 Alzir Diamond Band Ring",
    "hors marques · 2100 GAZEX · Merci x Caramel - Housse De Couette En Gaze De Coton - Gris Fusain",
-   "hors marques · KEEN · Men's Koven Waterproof Hiking Boot  |  Bison/Mars Red"
+   "femme/enfant · KEEN · Women's Vista Energy (Carbon Toe)  |  Magnet/Rhubarb"
   ]
  }
 }
