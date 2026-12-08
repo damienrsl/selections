@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-08T08:40:05",
- "n_actifs": 1885,
- "n_total": 3160,
+ "maj": "2026-12-08T09:40:06",
+ "n_actifs": 2044,
+ "n_total": 3319,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,10 +10,11 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 114,
-  "nike_total_site": 1248,
+  "nike": 113,
+  "nike_total_site": 1249,
   "footshop": 0,
-  "4elementos.com": 0,
+  "4elementos.com": 200,
+  "4elementos.com_total": 443,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -27,7 +28,7 @@
   "nuit_carhartt.com": 107,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 95,
+  "nuit_footlocker.fr": 93,
   "nuit_footpatrol.fr": 245,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
@@ -40,9 +41,7 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "4 Elementos : Expecting value: line 1 column 1 (char 0)",
-  "Filtre marques du cœur + homme/unisexe : 5619 → 3160 (1420 hors marques, 1039 femme/enfant)",
-  "Liens SMI créés en fin de passage : 4/4",
+  "Filtre marques du cœur + homme/unisexe : 5816 → 3319 (1452 hors marques, 1045 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -236,6 +235,7 @@
   }
  ],
  "revendeurs_actifs": [
+  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -260,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5619,
-  "hors_marques": 1420,
-  "femme_enfant": 1039,
-  "apres": 3160,
+  "avant": 5816,
+  "hors_marques": 1452,
+  "femme_enfant": 1045,
+  "apres": 3319,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "hors marques · PUMA · PUMA Klim",
-   "femme/enfant · New Balance · 204L",
-   "hors marques · Sunnei · Raw Denim Reversible 4 Pockets Jacket Apparel",
-   "hors marques · Soulland · Robert Longlseeve polo Shirt",
-   "femme/enfant · Girls Of Dust · Girls Of Dust Sultan Pants - Wheat",
-   "hors marques · The Attico · The Attico Rem Mule 105mm - Black",
-   "hors marques · Wax London · Aldred - Natural Linen-Cotton Revere Overshirt",
-   "hors marques · Trunk · Trunk Welbeck Flat Front Cotton Trousers: Navy",
-   "hors marques · KEEN · Men's Koven Waterproof Hiking Shoe  |  Dark Olive/Symphonic Sunset"
+   "femme/enfant · adidas · adidas Samba OG - Femme Chaussures",
+   "femme/enfant · adidas Originals · Handball Spezial",
+   "femme/enfant · ASICS SportStyle · Wmns Gel-Kayano 14 Sneaker",
+   "femme/enfant · Our Legacy · Women's Cami Tank Top Washed",
+   "hors marques · OperaSport ApS · Jessy Top",
+   "hors marques · Soulland · Cara Puffer Jacket",
+   "femme/enfant · KUNDO · K- 39 Alzir Diamond Band Ring",
+   "hors marques · 2100 GAZEX · Merci x Caramel - Housse De Couette En Gaze De Coton - Gris Fusain",
+   "femme/enfant · KEEN · Women's Vista Energy (Carbon Toe)  |  Magnet/Rhubarb"
   ]
  }
 }
