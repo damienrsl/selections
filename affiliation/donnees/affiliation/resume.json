@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-08T18:40:03",
- "n_actifs": 2057,
- "n_total": 3331,
+ "maj": "2026-12-08T19:40:17",
+ "n_actifs": 1919,
+ "n_total": 3193,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,11 +10,10 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 115,
-  "nike_total_site": 1258,
+  "nike": 114,
+  "nike_total_site": 1256,
   "footshop": 0,
-  "4elementos.com": 200,
-  "4elementos.com_total": 443,
+  "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -28,7 +27,7 @@
   "nuit_carhartt.com": 106,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 96,
+  "nuit_footlocker.fr": 73,
   "nuit_footpatrol.fr": 248,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
@@ -41,8 +40,8 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5823 → 3331 (1449 hors marques, 1043 femme/enfant)",
-  "Liens SMI créés en fin de passage : 1/1",
+  "4 Elementos : Expecting value: line 1 column 1 (char 0)",
+  "Filtre marques du cœur + homme/unisexe : 5599 → 3193 (1418 hors marques, 988 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -236,7 +235,6 @@
   }
  ],
  "revendeurs_actifs": [
-  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -261,21 +259,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5823,
-  "hors_marques": 1449,
-  "femme_enfant": 1043,
-  "apres": 3331,
+  "avant": 5599,
+  "hors_marques": 1418,
+  "femme_enfant": 988,
+  "apres": 3193,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Asics · Asics GEL-NYC - Femme Chaussures",
-   "femme/enfant · adidas Originals · Taekwondo Lace",
-   "femme/enfant · adidas Originals · Wmns Superstar Sq Sneaker",
-   "hors marques · PUMA · PUMA Mostro Fey PRM Warm White / Vapor Grey",
-   "hors marques · 247 · 247 Pant - Taupe",
-   "hors marques · CDG Play · CT70 Hi Big Heart Grey",
-   "hors marques · Wax London · Naples - Ecru Retro Diamond Knitted Polo",
-   "hors marques · Trunk · Trunk Wigmore Wool Flannel Suit Jacket: Charcoal",
-   "femme/enfant · KEEN · Women's UNEEK 360 Sneaker  |  Vapor/Star White"
+   "femme/enfant · Converse · Converse Chuck 70 Hi Women's",
+   "femme/enfant · adidas Originals · Superstar II",
+   "hors marques · Vivienne Westwood · 2 Button Krall Shirt Apparel",
+   "hors marques · Afew Goods · Afew Goods x ATONE OUTDOOR RESEARCH SWEATER \"BLACK\"",
+   "hors marques · SS26 · Pin Badges - Multi",
+   "hors marques · S.W.C · PRO-CUP 01 LEATHER SPRING RED",
+   "hors marques · 3sixteen · 3sixteen Country Jacket Waxed Nylon Black",
+   "hors marques · Fedeli · Fedeli Light Striped Cashmere Sweater: Honey",
+   "hors marques · KEEN · All Gender UNEEK PLT Sneaker  |  Black Smooth Lea"
   ]
  }
 }
