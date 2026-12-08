@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-09T03:40:07",
- "n_actifs": 2052,
- "n_total": 3326,
+ "maj": "2026-12-09T04:40:08",
+ "n_actifs": 2097,
+ "n_total": 3371,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,8 +10,8 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 116,
-  "nike_total_site": 1260,
+  "nike": 115,
+  "nike_total_site": 1261,
   "footshop": 0,
   "4elementos.com": 200,
   "4elementos.com_total": 443,
@@ -28,7 +28,7 @@
   "nuit_carhartt.com": 106,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 96,
+  "nuit_footlocker.fr": 143,
   "nuit_footpatrol.fr": 247,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
@@ -41,7 +41,7 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5823 → 3326 (1459 hors marques, 1038 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5869 → 3371 (1461 hors marques, 1037 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -260,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5823,
-  "hors_marques": 1459,
-  "femme_enfant": 1038,
-  "apres": 3326,
+  "avant": 5869,
+  "hors_marques": 1461,
+  "femme_enfant": 1037,
+  "apres": 3371,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Nike · Nike P-6000 - Femme Chaussures",
-   "femme/enfant · True Religion · Wide Belt Joey Low Rise Short Flap",
-   "femme/enfant · adidas Originals · x Caroline Hu Edison Chen Wmns Taekwondo Ballet Sneaker",
-   "femme/enfant · Our Legacy · Women's Cami Tank Top Washed",
-   "hors marques · OperaSport ApS · Jessy Top",
-   "hors marques · Soulland · Cara Puffer Jacket",
-   "femme/enfant · KUNDO · K- 39 Alzir Diamond Band Ring",
-   "hors marques · 2100 GAZEX · Merci x Caramel - Housse De Couette En Gaze De Coton - Gris Fusain",
-   "femme/enfant · KEEN · Women's Vista Energy (Carbon Toe)  |  Magnet/Rhubarb"
+   "hors marques · Street · Street Cartel Russo - Homme Hoodies",
+   "femme/enfant · Nike · Tennis Classics CS",
+   "femme/enfant · ASICS SportStyle · Wmns Gel-Kayano 14 Sneaker",
+   "femme/enfant · Guess USA · Women's Bra Top Pink Agave",
+   "hors marques · Dsquared2 · Trunk Tri-pack 100 White",
+   "hors marques · Awake NY · Canvas Logo Messenger Bag Camo",
+   "hors marques · YEHUAFAN · Brushed Wool Coat",
+   "hors marques · 2100 GAZEX · Merci x Caramel - Drap-Housse En Gaze De Coton - Gris Fusain",
+   "hors marques · KEEN · Men's Hike More Hoodie  |  Blue Spruce"
   ]
  }
 }
