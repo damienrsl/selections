@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-08T21:40:08",
- "n_actifs": 2057,
- "n_total": 3331,
+ "maj": "2026-12-08T22:40:09",
+ "n_actifs": 2060,
+ "n_total": 3334,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,7 +10,7 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 116,
+  "nike": 115,
   "nike_total_site": 1257,
   "footshop": 0,
   "4elementos.com": 200,
@@ -28,7 +28,7 @@
   "nuit_carhartt.com": 106,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 96,
+  "nuit_footlocker.fr": 143,
   "nuit_footpatrol.fr": 247,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
@@ -41,7 +41,7 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5823 → 3331 (1449 hors marques, 1043 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5869 → 3334 (1446 hors marques, 1089 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -260,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5823,
-  "hors_marques": 1449,
-  "femme_enfant": 1043,
-  "apres": 3331,
+  "avant": 5869,
+  "hors_marques": 1446,
+  "femme_enfant": 1089,
+  "apres": 3334,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Nike · Nike P-6000 - Femme Chaussures",
-   "femme/enfant · adidas Originals · Taekwondo Lace",
-   "femme/enfant · adidas Originals · Wmns Samba LT \"Black Cow Print\" Sneaker",
-   "hors marques · PUMA · PUMA Mostro Fey PRM Warm White / Vapor Grey",
-   "hors marques · 247 · 247 Pant - Taupe",
-   "hors marques · CDG Play · CT70 Hi Big Heart Grey",
-   "hors marques · Wax London · Naples - Ecru Retro Diamond Knitted Polo",
-   "hors marques · Trunk · Trunk Wigmore Wool Flannel Suit Jacket: Charcoal",
-   "femme/enfant · KEEN · Women's UNEEK 360 Sneaker  |  Vapor/Star White"
+   "femme/enfant · Salomon · Salomon XT-WHISPER VOID - Femme Chaussures",
+   "femme/enfant · Another Cotton Lab · Another Scribble Zipper",
+   "femme/enfant · New Balance · Wmns 204L (U204LMMB) Sneaker",
+   "hors marques · Brain Dead · Kitten Yarn T-Shirt",
+   "femme/enfant · GANNI A/S · Heavy Denim Mini Dress",
+   "hors marques · Rave · 4028 Mule Padmores x Rave Acid Lime",
+   "femme/enfant · Nude Project · Challenger Culotte",
+   "hors marques · ANNE THOMAS · Anne Thomas - Ballerines Pavlova - Noir",
+   "hors marques · KEEN · Men's PNW Hoodie  |  Black"
   ]
  }
 }
