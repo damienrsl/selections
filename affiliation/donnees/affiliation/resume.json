@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-09T15:40:07",
- "n_actifs": 2044,
- "n_total": 3318,
+ "maj": "2026-12-09T16:40:09",
+ "n_actifs": 1883,
+ "n_total": 3157,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,11 +10,10 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 117,
-  "nike_total_site": 1261,
+  "nike": 116,
+  "nike_total_site": 1259,
   "footshop": 0,
-  "4elementos.com": 200,
-  "4elementos.com_total": 440,
+  "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -41,7 +40,8 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5821 → 3318 (1456 hors marques, 1047 femme/enfant)",
+  "4 Elementos : Expecting value: line 1 column 1 (char 0)",
+  "Filtre marques du cœur + homme/unisexe : 5620 → 3157 (1422 hors marques, 1041 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -235,7 +235,6 @@
   }
  ],
  "revendeurs_actifs": [
-  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -260,21 +259,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5821,
-  "hors_marques": 1456,
-  "femme_enfant": 1047,
-  "apres": 3318,
+  "avant": 5620,
+  "hors_marques": 1422,
+  "femme_enfant": 1041,
+  "apres": 3157,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Nike · Nike V5 Rnr - Femme Chaussures",
-   "femme/enfant · Nike · Tennis Classics CS",
-   "hors marques · Zellerfeld · MarsMellow by CRO Shoe Sneaker",
-   "hors marques · Brain Dead · Brooks Brothers California Pleated Corduroy Trousers Midnight Blue",
-   "hors marques · Dsquared2 · Trunk Tri-pack 100 White",
-   "hors marques · Soulland · Cara Puffer Jacket",
-   "femme/enfant · KUNDO · K- 56 Eta Raw Uncut Diamond Ring",
-   "hors marques · 2100 GAZEX · Merci x Caramel - Drap-Housse En Gaze De Coton - Vert 77 Rue De Varenne",
-   "femme/enfant · KEEN · Women's Koven Waterproof Boot  |  Chipmunk/Violet Quartz"
+   "hors marques · UGG · UGG Classic Ultra Mini",
+   "femme/enfant · adidas Originals · Adistar Control 5 MJ",
+   "hors marques · MM6 Maison Margiela · Long-Sleeved denim Shirt Apparel",
+   "hors marques · Soulland · Robert Longlseeve polo Shirt",
+   "femme/enfant · Clarks · Clarks Meridor Lo W",
+   "hors marques · GALLERY DEPT. · French Collector Tee",
+   "hors marques · Wax London · Naples - Light Blue Mini Geometric Knitted Polo",
+   "hors marques · Mühlbauer · Mühlbauer Fur Felt Trilby Hat: Navy",
+   "hors marques · KEEN · All Gender UNEEK PLT Mary Jane Sneaker  |  Black Smooth Lea"
   ]
  }
 }
