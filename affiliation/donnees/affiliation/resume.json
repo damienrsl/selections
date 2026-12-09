@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-09T14:40:25",
- "n_actifs": 1868,
- "n_total": 3142,
+ "maj": "2026-12-09T15:40:07",
+ "n_actifs": 2044,
+ "n_total": 3318,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,10 +10,11 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 116,
-  "nike_total_site": 1260,
+  "nike": 117,
+  "nike_total_site": 1261,
   "footshop": 0,
-  "4elementos.com": 0,
+  "4elementos.com": 200,
+  "4elementos.com_total": 440,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -33,16 +34,14 @@
   "snipes.com": 400,
   "snipes.com_total": 1512,
   "solebox.com": 400,
-  "solebox.com_total": 2789,
+  "solebox.com_total": 2855,
   "scrap_revendeurs": 10,
   "tout_scrap": 2500,
   "tout_boutiques": 76
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "4 Elementos : Expecting value: line 1 column 1 (char 0)",
-  "Filtre marques du cœur + homme/unisexe : 5620 → 3142 (1435 hors marques, 1043 femme/enfant)",
-  "Liens SMI créés en fin de passage : 17/17",
+  "Filtre marques du cœur + homme/unisexe : 5821 → 3318 (1456 hors marques, 1047 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -236,6 +235,7 @@
   }
  ],
  "revendeurs_actifs": [
+  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -260,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5620,
-  "hors_marques": 1435,
-  "femme_enfant": 1043,
-  "apres": 3142,
+  "avant": 5821,
+  "hors_marques": 1456,
+  "femme_enfant": 1047,
+  "apres": 3318,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Timberland · Timberland 3 Eye Authentic Boat Shoe Women's",
-   "femme/enfant · Karl Kani · Prime Runner 2 Enfants",
-   "hors marques · Marni · Trousers Apparel",
-   "hors marques · Sun Buddies · Sun Buddies Rei Tangerine",
-   "hors marques · Asphaltgold · Asphaltgold Knitted Shorts",
-   "femme/enfant · Jordan · Jordan WMNS Air Jordan 2 Retro - Off Noir / Sky J Mauve / Guava",
-   "hors marques · Wax London · Naples - Ecru Retro Diamond Knitted Polo",
-   "hors marques · Merci · Merci - Housse Canapé Convertible - Bleu Pétrole",
-   "hors marques · KEEN · Men's Koven Waterproof Hiking Boot  |  Bison/Mars Red"
+   "femme/enfant · Nike · Nike V5 Rnr - Femme Chaussures",
+   "femme/enfant · Nike · Tennis Classics CS",
+   "hors marques · Zellerfeld · MarsMellow by CRO Shoe Sneaker",
+   "hors marques · Brain Dead · Brooks Brothers California Pleated Corduroy Trousers Midnight Blue",
+   "hors marques · Dsquared2 · Trunk Tri-pack 100 White",
+   "hors marques · Soulland · Cara Puffer Jacket",
+   "femme/enfant · KUNDO · K- 56 Eta Raw Uncut Diamond Ring",
+   "hors marques · 2100 GAZEX · Merci x Caramel - Drap-Housse En Gaze De Coton - Vert 77 Rue De Varenne",
+   "femme/enfant · KEEN · Women's Koven Waterproof Boot  |  Chipmunk/Violet Quartz"
   ]
  }
 }
