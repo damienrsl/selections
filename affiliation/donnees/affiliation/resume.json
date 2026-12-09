@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-10T05:40:03",
- "n_actifs": 2048,
- "n_total": 3324,
+ "maj": "2026-12-10T06:40:03",
+ "n_actifs": 1844,
+ "n_total": 3120,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,7 +11,7 @@
  "sources": {
   "uniqlo": 172,
   "nike": 121,
-  "nike_total_site": 1256,
+  "nike_total_site": 1254,
   "footshop": 0,
   "4elementos.com": 200,
   "4elementos.com_total": 437,
@@ -28,11 +28,10 @@
   "nuit_carhartt.com": 108,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 48,
+  "nuit_footlocker.fr": 96,
   "nuit_footpatrol.fr": 243,
   "nuit_sizeofficial.fr": 400,
-  "snipes.com": 400,
-  "snipes.com_total": 1554,
+  "snipes.com": 0,
   "solebox.com": 400,
   "solebox.com_total": 2839,
   "scrap_revendeurs": 10,
@@ -41,7 +40,8 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5778 → 3324 (1457 hors marques, 997 femme/enfant)",
+  "Snipes (flux Awin) : The read operation timed out",
+  "Filtre marques du cœur + homme/unisexe : 5426 → 3120 (1388 hors marques, 918 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -252,7 +252,6 @@
   "Reebok FR",
   "Size Official",
   "Sneakersnstuff",
-  "Snipes",
   "Stadium Goods FR",
   "The DoubleF",
   "The Jacket Maker",
@@ -260,21 +259,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5778,
-  "hors_marques": 1457,
-  "femme_enfant": 997,
-  "apres": 3324,
+  "avant": 5426,
+  "hors_marques": 1388,
+  "femme_enfant": 918,
+  "apres": 3120,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Nike · Nike Air Rift Women's",
-   "femme/enfant · adidas Originals · Taekwondo MJ (GS)",
-   "hors marques · GR10K · Knit Sweater Apparel",
-   "hors marques · Soulland · Becca shorts",
-   "femme/enfant · Adidas · Adidas Taekwondo Mei Ballet W",
-   "hors marques · AMEN CANDLES · Luminous Beings Hikari Sculpture",
-   "hors marques · Wax London · Tellaro - Light Blue Flower Jacquard Shirt",
-   "hors marques · Trunk · Trunk Welbeck Flat Front Cotton Trousers: Bone",
-   "hors marques · KEEN · All Gender UNEEK PLT Mary Jane Sneaker  |  Black Smooth Lea"
+   "femme/enfant · Nike · Nike Air Zoom Pegasus 42 - Femme Chaussures",
+   "femme/enfant · Birkenstock · Birkenstock Naples Wrapped Women's",
+   "hors marques · Crocs · Trailbreak 2 Tech Low Shoe",
+   "hors marques · Neighborhood · Jersey / Ce-crew . Ls White",
+   "hors marques · CALIFORNIA CUSTOM CAPS · HARDCORE CAP",
+   "femme/enfant · Organic Basics · Active Run Shorts",
+   "hors marques · Houston · Houston (FFA) Printed Ringer T-Shirt White/Navy",
+   "hors marques · Fedeli · Fedeli Basket Wool Cashmere Mix Long Sleeve Knit Polo Shirt: Tan",
+   "femme/enfant · KEEN · Women's Elle Mila Backstrap Sandal  |  Black/Multi Black"
   ]
  }
 }
