@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-09T11:40:06",
- "n_actifs": 1885,
- "n_total": 3159,
+ "maj": "2026-12-09T12:40:06",
+ "n_actifs": 2042,
+ "n_total": 3316,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,9 +11,10 @@
  "sources": {
   "uniqlo": 172,
   "nike": 116,
-  "nike_total_site": 1256,
+  "nike_total_site": 1254,
   "footshop": 0,
-  "4elementos.com": 0,
+  "4elementos.com": 200,
+  "4elementos.com_total": 440,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -27,11 +28,11 @@
   "nuit_carhartt.com": 106,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 103,
+  "nuit_footlocker.fr": 96,
   "nuit_footpatrol.fr": 243,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
-  "snipes.com_total": 1532,
+  "snipes.com_total": 1512,
   "solebox.com": 400,
   "solebox.com_total": 2789,
   "scrap_revendeurs": 10,
@@ -40,8 +41,7 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "4 Elementos : Expecting value: line 1 column 1 (char 0)",
-  "Filtre marques du cœur + homme/unisexe : 5626 → 3159 (1423 hors marques, 1044 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5819 → 3316 (1456 hors marques, 1047 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -235,6 +235,7 @@
   }
  ],
  "revendeurs_actifs": [
+  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -259,20 +260,20 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5626,
-  "hors_marques": 1423,
-  "femme_enfant": 1044,
-  "apres": 3159,
+  "avant": 5819,
+  "hors_marques": 1456,
+  "femme_enfant": 1047,
+  "apres": 3316,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "hors marques · PUMA · PUMA Klim",
-   "femme/enfant · Converse · Chuck Taylor All Star",
-   "hors marques · 1017 ALYX 9SM · Longsleeve Curpo Shirt with Eyelets Apparel",
-   "hors marques · Nadia Wire ApS · Secret stripes jumper",
-   "hors marques · 247 · 247 DNA Seamless Shorts - Titanium",
-   "hors marques · By Far · By Far Clara Gloss - Olive",
-   "hors marques · Wax London · Luca - Washed Beige Organic Cotton Denim Shorts",
-   "hors marques · Trunk · Trunk Welbeck Flat Front Cotton Trousers: Navy",
+   "femme/enfant · Nike · Nike V5 Rnr - Femme Chaussures",
+   "femme/enfant · adidas Originals · Mega Ghostride",
+   "femme/enfant · Autry · Wmns Reelwind Low Sneaker",
+   "hors marques · Brain Dead · Brooks Brothers California Pleated Corduroy Trousers Midnight Blue",
+   "hors marques · Dsquared2 · Trunk Tri-pack 100 White",
+   "hors marques · Soulland · Cara Puffer Jacket",
+   "femme/enfant · KUNDO · K- 56 Eta Raw Uncut Diamond Ring",
+   "hors marques · 2100 GAZEX · Merci x Caramel - Drap-Housse En Gaze De Coton - Vert 77 Rue De Varenne",
    "femme/enfant · KEEN · Women's Koven Waterproof Boot  |  Chipmunk/Violet Quartz"
   ]
  }
