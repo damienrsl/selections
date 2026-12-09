@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-09T09:40:05",
- "n_actifs": 1856,
- "n_total": 3130,
+ "maj": "2026-12-09T10:40:07",
+ "n_actifs": 1880,
+ "n_total": 3154,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,8 +10,8 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 104,
-  "nike_total_site": 1258,
+  "nike": 115,
+  "nike_total_site": 1249,
   "footshop": 0,
   "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
@@ -41,8 +41,7 @@
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
   "4 Elementos : Expecting value: line 1 column 1 (char 0)",
-  "Filtre marques du cœur + homme/unisexe : 5607 → 3130 (1433 hors marques, 1044 femme/enfant)",
-  "Liens SMI créés en fin de passage : 27/27",
+  "Filtre marques du cœur + homme/unisexe : 5618 → 3154 (1423 hors marques, 1041 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -260,21 +259,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5607,
-  "hors_marques": 1433,
-  "femme_enfant": 1044,
-  "apres": 3130,
+  "avant": 5618,
+  "hors_marques": 1423,
+  "femme_enfant": 1041,
+  "apres": 3154,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "hors marques · Medicom · Medicom BE@RBRICK Gayer-Anderson Cat 1000%",
-   "hors marques · Urban Classics · Ultra Heavy Sweatpants",
-   "hors marques · GR10K · Hooded Jacket Apparel",
-   "hors marques · Très Bien · TRÈS BIEN everywear Shopper XL Technical Nylon Print",
-   "hors marques · Soulland · Soulland Eden Polo T-Shirt - Grey",
-   "hors marques · The Attico · The Attico Devon Mule 115mm - Raso Pink",
-   "hors marques · Wax London · Kurt - Black Washed Linen Shorts",
-   "hors marques · Trunk · Trunk Duke Cotton 5 Pocket Trousers: Navy",
-   "hors marques · KEEN · Men's Koven Waterproof Hiking Shoe  |  Dark Olive/Symphonic Sunset"
+   "femme/enfant · adidas · adidas Originals Taekwondo F50 Women's",
+   "femme/enfant · adidas Originals · Teamgeist Tracktop",
+   "hors marques · Sunnei · Raw Denim Reversible 4 Pockets Jacket Apparel",
+   "hors marques · ALIS ApS · Okie Icon",
+   "femme/enfant · Girls Of Dust · Girls Of Dust Sultan Pants - Wheat",
+   "hors marques · Yume Yume · Yume Yume Tyre Slide Shiny - Black / Lilac",
+   "hors marques · Wax London · Kyle - Light Khaki Organic Cotton Twill Shorts",
+   "hors marques · Merz b. Schwanen · Merz b. Schwanen Relaxed Fit Cotton Pyjama Top: Striped Chambray",
+   "hors marques · KEEN · All Gender UNEEK Leather Sneaker  |  Oak Buff/Plaza Taupe"
   ]
  }
 }
