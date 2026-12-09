@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-09T10:40:07",
- "n_actifs": 1880,
- "n_total": 3154,
+ "maj": "2026-12-09T11:40:06",
+ "n_actifs": 1885,
+ "n_total": 3159,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,8 +10,8 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 115,
-  "nike_total_site": 1249,
+  "nike": 116,
+  "nike_total_site": 1256,
   "footshop": 0,
   "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
@@ -27,7 +27,7 @@
   "nuit_carhartt.com": 106,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 96,
+  "nuit_footlocker.fr": 103,
   "nuit_footpatrol.fr": 243,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
@@ -41,7 +41,7 @@
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
   "4 Elementos : Expecting value: line 1 column 1 (char 0)",
-  "Filtre marques du cœur + homme/unisexe : 5618 → 3154 (1423 hors marques, 1041 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5626 → 3159 (1423 hors marques, 1044 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -259,21 +259,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5618,
+  "avant": 5626,
   "hors_marques": 1423,
-  "femme_enfant": 1041,
-  "apres": 3154,
+  "femme_enfant": 1044,
+  "apres": 3159,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · adidas · adidas Originals Taekwondo F50 Women's",
-   "femme/enfant · adidas Originals · Teamgeist Tracktop",
-   "hors marques · Sunnei · Raw Denim Reversible 4 Pockets Jacket Apparel",
-   "hors marques · ALIS ApS · Okie Icon",
-   "femme/enfant · Girls Of Dust · Girls Of Dust Sultan Pants - Wheat",
-   "hors marques · Yume Yume · Yume Yume Tyre Slide Shiny - Black / Lilac",
-   "hors marques · Wax London · Kyle - Light Khaki Organic Cotton Twill Shorts",
-   "hors marques · Merz b. Schwanen · Merz b. Schwanen Relaxed Fit Cotton Pyjama Top: Striped Chambray",
-   "hors marques · KEEN · All Gender UNEEK Leather Sneaker  |  Oak Buff/Plaza Taupe"
+   "hors marques · PUMA · PUMA Klim",
+   "femme/enfant · Converse · Chuck Taylor All Star",
+   "hors marques · 1017 ALYX 9SM · Longsleeve Curpo Shirt with Eyelets Apparel",
+   "hors marques · Nadia Wire ApS · Secret stripes jumper",
+   "hors marques · 247 · 247 DNA Seamless Shorts - Titanium",
+   "hors marques · By Far · By Far Clara Gloss - Olive",
+   "hors marques · Wax London · Luca - Washed Beige Organic Cotton Denim Shorts",
+   "hors marques · Trunk · Trunk Welbeck Flat Front Cotton Trousers: Navy",
+   "femme/enfant · KEEN · Women's Koven Waterproof Boot  |  Chipmunk/Violet Quartz"
   ]
  }
 }
