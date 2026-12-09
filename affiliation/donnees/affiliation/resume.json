@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-09T21:40:06",
- "n_actifs": 2026,
- "n_total": 3300,
+ "maj": "2026-12-09T22:40:06",
+ "n_actifs": 2040,
+ "n_total": 3314,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,11 +10,11 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 116,
-  "nike_total_site": 1259,
+  "nike": 114,
+  "nike_total_site": 1266,
   "footshop": 0,
   "4elementos.com": 200,
-  "4elementos.com_total": 440,
+  "4elementos.com_total": 439,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -28,21 +28,20 @@
   "nuit_carhartt.com": 106,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 137,
+  "nuit_footlocker.fr": 96,
   "nuit_footpatrol.fr": 244,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
   "snipes.com_total": 1598,
   "solebox.com": 400,
-  "solebox.com_total": 2855,
+  "solebox.com_total": 2842,
   "scrap_revendeurs": 10,
   "tout_scrap": 2500,
   "tout_boutiques": 76
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5861 → 3300 (1470 hors marques, 1091 femme/enfant)",
-  "Liens SMI créés en fin de passage : 5/5",
+  "Filtre marques du cœur + homme/unisexe : 5818 → 3314 (1462 hors marques, 1042 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -261,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5861,
-  "hors_marques": 1470,
-  "femme_enfant": 1091,
-  "apres": 3300,
+  "avant": 5818,
+  "hors_marques": 1462,
+  "femme_enfant": 1042,
+  "apres": 3314,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Jordan · Jordan AJ1 Mid - Femme Chaussures",
-   "femme/enfant · Nike · Nike Air Force 1 Low Women's",
-   "femme/enfant · Autry · Wmns Shorts Apparel",
-   "femme/enfant · Studio Nicholson · Elkin Jacket in Alabaster",
-   "femme/enfant · Thinking MU · Vestido marrón flower Helen",
-   "femme/enfant · tentree · Robins Shirt",
-   "femme/enfant · Nude Project · Husky Long-Sleeve Tee Black",
-   "hors marques · Warehouse & Co · Warehouse & Co - Pantalon 1990 - Check",
-   "hors marques · KEEN · Men's Hike More Hoodie  |  Blue Spruce"
+   "femme/enfant · Nike · Nike P-6000 - Femme Chaussures",
+   "femme/enfant · Jordan · Air Jordan 1 Mid",
+   "hors marques · Zellerfeld · MarsMellow by CRO Shoe Sneaker",
+   "hors marques · OAMC Peacemaker · Men's Bird Loose Fit Crewneck Sweatshirt Snow White",
+   "hors marques · DALA · DALA Alley Jean - Salt",
+   "hors marques · Awake NY · Canvas Logo Messenger Bag Camo",
+   "femme/enfant · KUNDO · K- 39 Alzir Diamond Band Ring",
+   "hors marques · 2100 GAZEX · Merci - Drap-Housse En Gaze De Coton - Brun Haussmann",
+   "hors marques · KEEN · Men's Koven Waterproof Hiking Shoe  |  Dark Olive/Symphonic Sunset"
   ]
  }
 }
