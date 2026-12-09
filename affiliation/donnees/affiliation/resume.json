@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-09T08:40:07",
- "n_actifs": 1879,
- "n_total": 3153,
+ "maj": "2026-12-09T09:40:05",
+ "n_actifs": 1856,
+ "n_total": 3130,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,8 +10,8 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 116,
-  "nike_total_site": 1257,
+  "nike": 104,
+  "nike_total_site": 1258,
   "footshop": 0,
   "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
@@ -27,13 +27,13 @@
   "nuit_carhartt.com": 106,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 47,
+  "nuit_footlocker.fr": 96,
   "nuit_footpatrol.fr": 243,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
   "snipes.com_total": 1532,
   "solebox.com": 400,
-  "solebox.com_total": 2797,
+  "solebox.com_total": 2789,
   "scrap_revendeurs": 10,
   "tout_scrap": 2500,
   "tout_boutiques": 76
@@ -41,7 +41,8 @@
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
   "4 Elementos : Expecting value: line 1 column 1 (char 0)",
-  "Filtre marques du cœur + homme/unisexe : 5570 → 3153 (1424 hors marques, 993 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5607 → 3130 (1433 hors marques, 1044 femme/enfant)",
+  "Liens SMI créés en fin de passage : 27/27",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -259,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5570,
-  "hors_marques": 1424,
-  "femme_enfant": 993,
-  "apres": 3153,
+  "avant": 5607,
+  "hors_marques": 1433,
+  "femme_enfant": 1044,
+  "apres": 3130,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "hors marques · Aquascutum · Aquascutum 100gsm Hooded Jacket",
-   "femme/enfant · True Religion · Crystal Short Sleeve Baby Tee",
-   "hors marques · GR10K · Solid Shortsleeve Shirt Apparel",
-   "hors marques · CLOT · Quilted Chinese Jacket (Olive)",
-   "femme/enfant · Adidas · Adidas Japan W *Leo*",
-   "hors marques · S.W.C · CASSON S-STRIKE LEATHER SUEDE WHITE",
-   "hors marques · Merz b. Schwanen · Merz b. Schwanen 346 Sweatshirt Army",
-   "hors marques · Moonstar · Moonstar SLOC Canvas Chukka Boot: Beige",
-   "hors marques · KEEN · All Gender UNEEK PLT Mary Jane Sneaker  |  Birch Smooth Lea"
+   "hors marques · Medicom · Medicom BE@RBRICK Gayer-Anderson Cat 1000%",
+   "hors marques · Urban Classics · Ultra Heavy Sweatpants",
+   "hors marques · GR10K · Hooded Jacket Apparel",
+   "hors marques · Très Bien · TRÈS BIEN everywear Shopper XL Technical Nylon Print",
+   "hors marques · Soulland · Soulland Eden Polo T-Shirt - Grey",
+   "hors marques · The Attico · The Attico Devon Mule 115mm - Raso Pink",
+   "hors marques · Wax London · Kurt - Black Washed Linen Shorts",
+   "hors marques · Trunk · Trunk Duke Cotton 5 Pocket Trousers: Navy",
+   "hors marques · KEEN · Men's Koven Waterproof Hiking Shoe  |  Dark Olive/Symphonic Sunset"
   ]
  }
 }
