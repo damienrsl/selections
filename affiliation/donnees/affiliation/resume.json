@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-09T12:40:06",
- "n_actifs": 2042,
- "n_total": 3316,
+ "maj": "2026-12-09T13:40:04",
+ "n_actifs": 2041,
+ "n_total": 3315,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,7 +11,7 @@
  "sources": {
   "uniqlo": 172,
   "nike": 116,
-  "nike_total_site": 1254,
+  "nike_total_site": 1259,
   "footshop": 0,
   "4elementos.com": 200,
   "4elementos.com_total": 440,
@@ -29,7 +29,7 @@
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
   "nuit_footlocker.fr": 96,
-  "nuit_footpatrol.fr": 243,
+  "nuit_footpatrol.fr": 244,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
   "snipes.com_total": 1512,
@@ -41,7 +41,7 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5819 → 3316 (1456 hors marques, 1047 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5820 → 3315 (1457 hors marques, 1048 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -260,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5819,
-  "hors_marques": 1456,
-  "femme_enfant": 1047,
-  "apres": 3316,
+  "avant": 5820,
+  "hors_marques": 1457,
+  "femme_enfant": 1048,
+  "apres": 3315,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Nike · Nike V5 Rnr - Femme Chaussures",
-   "femme/enfant · adidas Originals · Mega Ghostride",
-   "femme/enfant · Autry · Wmns Reelwind Low Sneaker",
-   "hors marques · Brain Dead · Brooks Brothers California Pleated Corduroy Trousers Midnight Blue",
-   "hors marques · Dsquared2 · Trunk Tri-pack 100 White",
-   "hors marques · Soulland · Cara Puffer Jacket",
-   "femme/enfant · KUNDO · K- 56 Eta Raw Uncut Diamond Ring",
-   "hors marques · 2100 GAZEX · Merci x Caramel - Drap-Housse En Gaze De Coton - Vert 77 Rue De Varenne",
-   "femme/enfant · KEEN · Women's Koven Waterproof Boot  |  Chipmunk/Violet Quartz"
+   "femme/enfant · adidas · adidas Samba OG - Femme Chaussures",
+   "femme/enfant · Nike · Tennis Classics CS",
+   "femme/enfant · Jordan · Wmns Air Foamposite One \"Galaxy\" Sneaker",
+   "hors marques · OAMC Peacemaker · Men's Long Liner Forest Night",
+   "hors marques · Brain Dead · Brain Dead Skull Climber Short - Natural",
+   "femme/enfant · Adidas · Campus 00s W Crystal White / Core Black / Off White",
+   "hors marques · YEHUAFAN · Brushed Wool Coat",
+   "hors marques · 2100 GAZEX · Merci x Caramel - Housse De Couette En Gaze De Coton - Gris Fusain",
+   "hors marques · KEEN · Men's Koven Waterproof Hiking Boot  |  Bison/Mars Red"
   ]
  }
 }
