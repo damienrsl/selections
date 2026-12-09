@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-10T02:40:06",
- "n_actifs": 2050,
- "n_total": 3326,
+ "maj": "2026-12-10T03:40:07",
+ "n_actifs": 2094,
+ "n_total": 3370,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,7 +11,7 @@
  "sources": {
   "uniqlo": 172,
   "nike": 121,
-  "nike_total_site": 1260,
+  "nike_total_site": 1259,
   "footshop": 0,
   "4elementos.com": 200,
   "4elementos.com_total": 438,
@@ -28,7 +28,7 @@
   "nuit_carhartt.com": 108,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 96,
+  "nuit_footlocker.fr": 144,
   "nuit_footpatrol.fr": 242,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
@@ -41,7 +41,8 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5825 → 3326 (1456 hors marques, 1043 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5873 → 3370 (1460 hors marques, 1043 femme/enfant)",
+  "Liens SMI créés en fin de passage : 3/3",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -260,21 +261,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5825,
-  "hors_marques": 1456,
+  "avant": 5873,
+  "hors_marques": 1460,
   "femme_enfant": 1043,
-  "apres": 3326,
+  "apres": 3370,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Nike · Nike Air Force 1 '07 Florette - Femme Chaussures",
-   "hors marques · Another Cotton Lab · The Short Sleeve Shirt",
-   "femme/enfant · Jordan · Wmns Air Foamposite One \"Galaxy\" Sneaker",
+   "hors marques · Street · Street Cartel Theory - Homme Hoodies",
+   "femme/enfant · New Balance · Interlock Full Zip",
+   "hors marques · Billionaire Boys Club · Diamonds & Dollars Oversized SS Denim Shirt Apparel",
    "hors marques · Brain Dead · Brooks Brothers California Pleated Corduroy Trousers Midnight Blue",
-   "hors marques · DALA · DALA Alley Jean - Salt",
-   "femme/enfant · Adidas · Campus 00s W Crystal White / Core Black / Off White",
-   "femme/enfant · Brixton · Porto Straw Fedora - Natural",
-   "hors marques · 2100 GAZEX · Merci x Caramel - Housse De Couette En Gaze De Coton - Blanc De Meudon",
-   "hors marques · KEEN · Men's PNW Hoodie  |  Black"
+   "hors marques · Dsquared2 · Trunk Tri-pack 100 White",
+   "hors marques · Soulland · Cara Puffer Jacket",
+   "femme/enfant · KUNDO · K- 56 Eta Raw Uncut Diamond Ring",
+   "hors marques · 2100 GAZEX · Merci x Caramel - Drap-Housse En Gaze De Coton - Vert 77 Rue De Varenne",
+   "femme/enfant · KEEN · Women's Koven Waterproof Boot  |  Chipmunk/Violet Quartz"
   ]
  }
 }
