@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-09T22:40:06",
- "n_actifs": 2040,
- "n_total": 3314,
+ "maj": "2026-12-09T23:40:06",
+ "n_actifs": 1882,
+ "n_total": 3158,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,10 +11,9 @@
  "sources": {
   "uniqlo": 172,
   "nike": 114,
-  "nike_total_site": 1266,
+  "nike_total_site": 1263,
   "footshop": 0,
-  "4elementos.com": 200,
-  "4elementos.com_total": 439,
+  "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -25,7 +24,7 @@
   "smi_shopify_stadiumgoods.com": 14,
   "smi_shopify_thedoublef.com": 7,
   "smi_shopify_thejacketmaker.com": 6,
-  "nuit_carhartt.com": 106,
+  "nuit_carhartt.com": 108,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
   "nuit_footlocker.fr": 96,
@@ -41,7 +40,8 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5818 → 3314 (1462 hors marques, 1042 femme/enfant)",
+  "4 Elementos : Expecting value: line 1 column 1 (char 0)",
+  "Filtre marques du cœur + homme/unisexe : 5620 → 3158 (1425 hors marques, 1037 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -235,7 +235,6 @@
   }
  ],
  "revendeurs_actifs": [
-  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -260,21 +259,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5818,
-  "hors_marques": 1462,
-  "femme_enfant": 1042,
-  "apres": 3314,
+  "avant": 5620,
+  "hors_marques": 1425,
+  "femme_enfant": 1037,
+  "apres": 3158,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Nike · Nike P-6000 - Femme Chaussures",
-   "femme/enfant · Jordan · Air Jordan 1 Mid",
-   "hors marques · Zellerfeld · MarsMellow by CRO Shoe Sneaker",
-   "hors marques · OAMC Peacemaker · Men's Bird Loose Fit Crewneck Sweatshirt Snow White",
-   "hors marques · DALA · DALA Alley Jean - Salt",
-   "hors marques · Awake NY · Canvas Logo Messenger Bag Camo",
-   "femme/enfant · KUNDO · K- 39 Alzir Diamond Band Ring",
-   "hors marques · 2100 GAZEX · Merci - Drap-Housse En Gaze De Coton - Brun Haussmann",
-   "hors marques · KEEN · Men's Koven Waterproof Hiking Shoe  |  Dark Olive/Symphonic Sunset"
+   "hors marques · PUMA · PUMA x A$AP Rocky Straycat",
+   "hors marques · Pegador · Jovren Structured Shirt Washed",
+   "hors marques · Sunnei · Raw Denim Reversible 4 Pockets Jacket Apparel",
+   "femme/enfant · Soulland · Jules Dress",
+   "hors marques · Aries · Aries Heavy Acid Wash Batten Jean - Grey",
+   "hors marques · KINRADEN · Breeze ring",
+   "hors marques · Wax London · Naples - Natural Mini Geometric Knitted Polo",
+   "hors marques · Trunk · Trunk Welbeck Flat Front Cotton Trousers: Bone",
+   "hors marques · KEEN · All Gender UNEEK PLT Mary Jane Sneaker  |  Birch Smooth Lea"
   ]
  }
 }
