@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-09T20:40:06",
- "n_actifs": 2044,
- "n_total": 3318,
+ "maj": "2026-12-09T21:40:06",
+ "n_actifs": 2026,
+ "n_total": 3300,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,7 +11,7 @@
  "sources": {
   "uniqlo": 172,
   "nike": 116,
-  "nike_total_site": 1261,
+  "nike_total_site": 1259,
   "footshop": 0,
   "4elementos.com": 200,
   "4elementos.com_total": 440,
@@ -28,7 +28,7 @@
   "nuit_carhartt.com": 106,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 144,
+  "nuit_footlocker.fr": 137,
   "nuit_footpatrol.fr": 244,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
@@ -41,7 +41,8 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5868 → 3318 (1458 hors marques, 1092 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5861 → 3300 (1470 hors marques, 1091 femme/enfant)",
+  "Liens SMI créés en fin de passage : 5/5",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -260,21 +261,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5868,
-  "hors_marques": 1458,
-  "femme_enfant": 1092,
-  "apres": 3318,
+  "avant": 5861,
+  "hors_marques": 1470,
+  "femme_enfant": 1091,
+  "apres": 3300,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Nike · Nike Air Max Tuned 1 - Femme Chaussures",
-   "femme/enfant · adidas · adidas Originals Samba Jane Women's",
-   "hors marques · _J.L-A.L_ · Sinh Jacket Apparel",
-   "femme/enfant · Studio Nicholson · Messina Skirt in Black",
-   "hors marques · Cav Empt · S.O.M 1994 Denim Pants Multicolor",
-   "femme/enfant · tentree · Kits Dress",
-   "femme/enfant · Nude Project · Amber Baby Tee White",
-   "hors marques · Momoni · Momoni - Pantalon Jacques - Beige",
-   "hors marques · KEEN · Men's Koven Waterproof Hiking Boot  |  Bison/Mars Red"
+   "femme/enfant · Jordan · Jordan AJ1 Mid - Femme Chaussures",
+   "femme/enfant · Nike · Nike Air Force 1 Low Women's",
+   "femme/enfant · Autry · Wmns Shorts Apparel",
+   "femme/enfant · Studio Nicholson · Elkin Jacket in Alabaster",
+   "femme/enfant · Thinking MU · Vestido marrón flower Helen",
+   "femme/enfant · tentree · Robins Shirt",
+   "femme/enfant · Nude Project · Husky Long-Sleeve Tee Black",
+   "hors marques · Warehouse & Co · Warehouse & Co - Pantalon 1990 - Check",
+   "hors marques · KEEN · Men's Hike More Hoodie  |  Blue Spruce"
   ]
  }
 }
