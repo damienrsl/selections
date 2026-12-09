@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-09T23:40:06",
- "n_actifs": 1882,
- "n_total": 3158,
+ "maj": "2026-12-10T00:40:07",
+ "n_actifs": 2041,
+ "n_total": 3317,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,9 +11,10 @@
  "sources": {
   "uniqlo": 172,
   "nike": 114,
-  "nike_total_site": 1263,
+  "nike_total_site": 1261,
   "footshop": 0,
-  "4elementos.com": 0,
+  "4elementos.com": 200,
+  "4elementos.com_total": 438,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -28,7 +29,7 @@
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
   "nuit_footlocker.fr": 96,
-  "nuit_footpatrol.fr": 244,
+  "nuit_footpatrol.fr": 243,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
   "snipes.com_total": 1598,
@@ -40,8 +41,7 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "4 Elementos : Expecting value: line 1 column 1 (char 0)",
-  "Filtre marques du cœur + homme/unisexe : 5620 → 3158 (1425 hors marques, 1037 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5819 → 3317 (1460 hors marques, 1042 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -235,6 +235,7 @@
   }
  ],
  "revendeurs_actifs": [
+  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -259,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5620,
-  "hors_marques": 1425,
-  "femme_enfant": 1037,
-  "apres": 3158,
+  "avant": 5819,
+  "hors_marques": 1460,
+  "femme_enfant": 1042,
+  "apres": 3317,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "hors marques · PUMA · PUMA x A$AP Rocky Straycat",
-   "hors marques · Pegador · Jovren Structured Shirt Washed",
-   "hors marques · Sunnei · Raw Denim Reversible 4 Pockets Jacket Apparel",
-   "femme/enfant · Soulland · Jules Dress",
-   "hors marques · Aries · Aries Heavy Acid Wash Batten Jean - Grey",
-   "hors marques · KINRADEN · Breeze ring",
-   "hors marques · Wax London · Naples - Natural Mini Geometric Knitted Polo",
-   "hors marques · Trunk · Trunk Welbeck Flat Front Cotton Trousers: Bone",
-   "hors marques · KEEN · All Gender UNEEK PLT Mary Jane Sneaker  |  Birch Smooth Lea"
+   "femme/enfant · On · On Cloudtilt Remix - Femme Chaussures",
+   "hors marques · Another Cotton Lab · Another Linen Short Sleeve Shirt",
+   "femme/enfant · Jordan · Wmns Air Foamposite One \"Galaxy\" Sneaker",
+   "femme/enfant · Guess USA · Women's Bra Top Pink Agave",
+   "hors marques · OperaSport ApS · Jessy Top",
+   "hors marques · Bricks and Wood · Coffe Heavy Knit Beanie",
+   "femme/enfant · KUNDO · K-40 Vega Diamond Band Ring",
+   "hors marques · Merci · Merci - Housse Canapé Convertible - Bleu Pétrole",
+   "femme/enfant · KEEN · Women's Koven Waterproof Shoe  |  Magnet/Violet Quartz"
   ]
  }
 }
