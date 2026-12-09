@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-10T04:40:06",
- "n_actifs": 2047,
- "n_total": 3323,
+ "maj": "2026-12-10T05:40:03",
+ "n_actifs": 2048,
+ "n_total": 3324,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,7 +11,7 @@
  "sources": {
   "uniqlo": 172,
   "nike": 121,
-  "nike_total_site": 1259,
+  "nike_total_site": 1256,
   "footshop": 0,
   "4elementos.com": 200,
   "4elementos.com_total": 437,
@@ -28,8 +28,8 @@
   "nuit_carhartt.com": 108,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 96,
-  "nuit_footpatrol.fr": 241,
+  "nuit_footlocker.fr": 48,
+  "nuit_footpatrol.fr": 243,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
   "snipes.com_total": 1554,
@@ -41,7 +41,7 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5824 → 3323 (1457 hors marques, 1044 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5778 → 3324 (1457 hors marques, 997 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -260,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5824,
+  "avant": 5778,
   "hors_marques": 1457,
-  "femme_enfant": 1044,
-  "apres": 3323,
+  "femme_enfant": 997,
+  "apres": 3324,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Asics · Asics GEL-NYC - Femme Chaussures",
-   "hors marques · Another Cotton Lab · The Short Sleeve Shirt",
-   "femme/enfant · Nike · Wmns Air Max TL 2.5 \"Bred\" Sneaker",
-   "femme/enfant · Our Legacy · Women's Cami Tank Top Washed",
-   "femme/enfant · GANNI A/S · Stripe Cotton Pleated Mini Skirt",
-   "hors marques · Magic Castles · Crochet Knit Shirt Cacao Gradien",
-   "femme/enfant · lemontsaintmichel.fr · GIGI – CARDIGAN",
-   "hors marques · Trunk · Trunk Duke Cotton 5 Pocket Trousers: Navy",
-   "femme/enfant · KEEN · Women's UNEEK 360 Sneaker  |  Vapor/Star White"
+   "femme/enfant · Nike · Nike Air Rift Women's",
+   "femme/enfant · adidas Originals · Taekwondo MJ (GS)",
+   "hors marques · GR10K · Knit Sweater Apparel",
+   "hors marques · Soulland · Becca shorts",
+   "femme/enfant · Adidas · Adidas Taekwondo Mei Ballet W",
+   "hors marques · AMEN CANDLES · Luminous Beings Hikari Sculpture",
+   "hors marques · Wax London · Tellaro - Light Blue Flower Jacquard Shirt",
+   "hors marques · Trunk · Trunk Welbeck Flat Front Cotton Trousers: Bone",
+   "hors marques · KEEN · All Gender UNEEK PLT Mary Jane Sneaker  |  Black Smooth Lea"
   ]
  }
 }
