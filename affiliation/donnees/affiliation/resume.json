@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-09T17:40:07",
+ "maj": "2026-12-09T18:40:07",
  "n_actifs": 2045,
  "n_total": 3319,
  "n_tout": 2500,
@@ -11,7 +11,7 @@
  "sources": {
   "uniqlo": 172,
   "nike": 116,
-  "nike_total_site": 1265,
+  "nike_total_site": 1266,
   "footshop": 0,
   "4elementos.com": 200,
   "4elementos.com_total": 440,
@@ -266,7 +266,7 @@
   "apres": 3319,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Asics · Asics GEL-NYC - Femme Chaussures",
+   "femme/enfant · Asics · Asics GT-2160 - Femme Chaussures",
    "femme/enfant · adidas Originals · Mega Ghostride",
    "femme/enfant · Jordan · Wmns Air Foamposite One \"Galaxy\" Sneaker",
    "femme/enfant · Our Legacy · Women's Cami Tank Top Washed",
