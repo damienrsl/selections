@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-10T11:40:06",
+ "maj": "2026-12-10T12:40:12",
  "n_actifs": 2041,
  "n_total": 3317,
  "n_tout": 2500,
@@ -11,7 +11,7 @@
  "sources": {
   "uniqlo": 172,
   "nike": 124,
-  "nike_total_site": 1258,
+  "nike_total_site": 1257,
   "footshop": 0,
   "4elementos.com": 200,
   "4elementos.com_total": 437,
@@ -28,7 +28,7 @@
   "nuit_carhartt.com": 108,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 96,
+  "nuit_footlocker.fr": 144,
   "nuit_footpatrol.fr": 241,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
@@ -41,7 +41,7 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5827 → 3317 (1455 hors marques, 1055 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5875 → 3317 (1455 hors marques, 1103 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -260,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5827,
+  "avant": 5875,
   "hors_marques": 1455,
-  "femme_enfant": 1055,
+  "femme_enfant": 1103,
   "apres": 3317,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · adidas · adidas Samba OG - Femme Chaussures",
-   "femme/enfant · New Balance · Interlock Full Zip",
-   "hors marques · Marni · Fussbett Sabot Low Shoe",
-   "hors marques · OAMC Peacemaker · Padded Waistbag Ice Flow",
-   "hors marques · Brain Dead · Brain Dead Skull Climber Short - Natural",
-   "hors marques · Awake NY · Canvas Logo Messenger Bag Camo",
-   "femme/enfant · KUNDO · K- 56 Eta Raw Uncut Diamond Ring",
-   "hors marques · Merci · Merci - Housse Canapé Convertible - Bleu Pétrole",
-   "femme/enfant · KEEN · Women's UNEEK 360 Sneaker  |  Vapor/Star White"
+   "femme/enfant · adidas · adidas Samba Jane - Femme Chaussures",
+   "femme/enfant · Converse · Converse x Collina Strada Chuck 70 Low Women's",
+   "femme/enfant · Crocs · Wmns Terre Tech Low Shoe",
+   "femme/enfant · Studio Nicholson · Rond T-Shirt in Black Grape",
+   "femme/enfant · Nike · Nike WMNS LD-1000 SP",
+   "hors marques · Deus Womens · Project Mayhem Moto Tank - Thunder",
+   "femme/enfant · NUDE PROJECT · Type Shit Tee Grey",
+   "hors marques · SOCQUE · Socque - Mocassin Totem - Crème",
+   "hors marques · NULL · PHILADELPHIA PHILLIES CARTOON '47 FOUNDATION HOOD"
   ]
  }
 }
