@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-10T15:40:06",
- "n_actifs": 2045,
- "n_total": 3320,
+ "maj": "2026-12-10T16:40:06",
+ "n_actifs": 2046,
+ "n_total": 3321,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,8 +10,8 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 126,
-  "nike_total_site": 1261,
+  "nike": 127,
+  "nike_total_site": 1259,
   "footshop": 0,
   "4elementos.com": 200,
   "4elementos.com_total": 437,
@@ -41,7 +41,7 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5829 → 3320 (1454 hors marques, 1055 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5830 → 3321 (1454 hors marques, 1055 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -260,13 +260,13 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5829,
+  "avant": 5830,
   "hors_marques": 1454,
   "femme_enfant": 1055,
-  "apres": 3320,
+  "apres": 3321,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Nike · Nike Air Force 1 '07 Florette - Femme Chaussures",
+   "femme/enfant · Nike · Nike Zoom Skylon 11 - Femme Chaussures",
    "femme/enfant · adidas Originals · Campus Bold",
    "femme/enfant · Carhartt WIP · Marvin Skirt Apparel",
    "femme/enfant · Guess USA · Women's Crackle Denim Dress Dark Brown Earth",
