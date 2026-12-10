@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-10T23:40:06",
- "n_actifs": 2047,
- "n_total": 3325,
+ "maj": "2026-12-11T00:40:06",
+ "n_actifs": 1887,
+ "n_total": 3165,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,10 +11,9 @@
  "sources": {
   "uniqlo": 172,
   "nike": 125,
-  "nike_total_site": 1263,
+  "nike_total_site": 1270,
   "footshop": 0,
-  "4elementos.com": 200,
-  "4elementos.com_total": 437,
+  "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -28,20 +27,21 @@
   "nuit_carhartt.com": 110,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 96,
+  "nuit_footlocker.fr": 143,
   "nuit_footpatrol.fr": 242,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
   "snipes.com_total": 1496,
   "solebox.com": 400,
-  "solebox.com_total": 2852,
+  "solebox.com_total": 2838,
   "scrap_revendeurs": 10,
   "tout_scrap": 2500,
   "tout_boutiques": 76
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5831 → 3325 (1455 hors marques, 1051 femme/enfant)",
+  "4 Elementos : Expecting value: line 1 column 1 (char 0)",
+  "Filtre marques du cœur + homme/unisexe : 5678 → 3165 (1419 hors marques, 1094 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -235,7 +235,6 @@
   }
  ],
  "revendeurs_actifs": [
-  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -260,21 +259,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5831,
-  "hors_marques": 1455,
-  "femme_enfant": 1051,
-  "apres": 3325,
+  "avant": 5678,
+  "hors_marques": 1419,
+  "femme_enfant": 1094,
+  "apres": 3165,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · On · On Cloudswift Amp - Femme Chaussures",
-   "hors marques · Another Cotton Lab · The Short Sleeve Shirt",
-   "femme/enfant · Jordan · Wmns Air Foamposite One \"Galaxy\" Sneaker",
-   "hors marques · OAMC Peacemaker · Padded Waistbag Ice Flow",
-   "hors marques · Coming Of Age · Coming Of Age Short Sleeve Hoodie - White",
-   "hors marques · MP5 · Calot Grey / White",
+   "femme/enfant · Asics · Asics GEL-NYC - Femme Chaussures",
+   "hors marques · Sergio Tacchini · Nayla 024 Pants",
+   "hors marques · Marni · Fussbett Sabot Low Shoe",
+   "femme/enfant · Guess USA · Women's Crackle Denim Dress Dark Brown Earth",
+   "femme/enfant · OperaSport ApS · Victoria Ruched Dress",
+   "hors marques · MP5 · Calot Cream / Silver",
    "femme/enfant · Brixton · Porto Straw Fedora - Natural",
-   "hors marques · 2100 GAZEX · Merci x Caramel - Drap-Housse En Gaze De Coton - Gris Fusain",
-   "femme/enfant · KEEN · Women's Vista Energy (Carbon Toe)  |  Magnet/Rhubarb"
+   "hors marques · 2100 GAZEX · Merci x Caramel - Housse De Couette En Gaze De Coton - Gris Fusain",
+   "hors marques · KEEN · Men's Koven Waterproof Hiking Shoe  |  Dark Olive/Symphonic Sunset"
   ]
  }
 }
