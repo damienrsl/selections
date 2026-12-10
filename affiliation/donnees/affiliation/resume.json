@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-10T18:40:06",
- "n_actifs": 1883,
- "n_total": 3158,
+ "maj": "2026-12-10T19:40:07",
+ "n_actifs": 2048,
+ "n_total": 3323,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -13,7 +13,8 @@
   "nike": 126,
   "nike_total_site": 1258,
   "footshop": 0,
-  "4elementos.com": 0,
+  "4elementos.com": 200,
+  "4elementos.com_total": 437,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -27,11 +28,11 @@
   "nuit_carhartt.com": 107,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 96,
+  "nuit_footlocker.fr": 100,
   "nuit_footpatrol.fr": 242,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
-  "snipes.com_total": 1508,
+  "snipes.com_total": 1496,
   "solebox.com": 400,
   "solebox.com_total": 2852,
   "scrap_revendeurs": 10,
@@ -40,8 +41,7 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "4 Elementos : Expecting value: line 1 column 1 (char 0)",
-  "Filtre marques du cœur + homme/unisexe : 5629 → 3158 (1420 hors marques, 1051 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5833 → 3323 (1456 hors marques, 1054 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -235,6 +235,7 @@
   }
  ],
  "revendeurs_actifs": [
+  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -259,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5629,
-  "hors_marques": 1420,
-  "femme_enfant": 1051,
-  "apres": 3158,
+  "avant": 5833,
+  "hors_marques": 1456,
+  "femme_enfant": 1054,
+  "apres": 3323,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "hors marques · UGG · UGG Classic Ultra Mini",
-   "femme/enfant · adidas Originals · Adistar Control 5 MJ",
-   "hors marques · Ambush · Track Pants Apparel",
-   "hors marques · Nadia Wire ApS · Secret stripes jumper",
-   "femme/enfant · CLOT · Kids Chinese Shirt (Blue)",
-   "hors marques · The Attico · The Attico Rem Mule 105mm - Black",
-   "hors marques · Wax London · Kyle - Light Khaki Organic Cotton Twill Shorts",
-   "hors marques · Mühlbauer · Mühlbauer Fur Felt Trilby Hat: Navy",
-   "hors marques · KEEN · All Gender UNEEK PLT Mary Jane Sneaker  |  Birch Smooth Lea"
+   "femme/enfant · adidas · adidas Handball Spezial - Femme Chaussures",
+   "femme/enfant · New Balance · Interlock Full Zip",
+   "hors marques · Billionaire Boys Club · Diamonds & Dollars Oversized SS Denim Shirt Apparel",
+   "hors marques · OAMC Peacemaker · Padded Waistbag Ice Flow",
+   "hors marques · Brain Dead · Brain Dead Skull Climber Short - Natural",
+   "hors marques · Awake NY · Canvas Logo Messenger Bag Camo",
+   "femme/enfant · KUNDO · K- 56 Eta Raw Uncut Diamond Ring",
+   "hors marques · Merci · Merci - Housse Canapé Convertible - Bleu Pétrole",
+   "femme/enfant · KEEN · Women's UNEEK 360 Sneaker  |  Vapor/Star White"
   ]
  }
 }
