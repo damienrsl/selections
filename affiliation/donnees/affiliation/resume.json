@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-10T16:40:06",
- "n_actifs": 2046,
- "n_total": 3321,
+ "maj": "2026-12-10T17:40:06",
+ "n_actifs": 1930,
+ "n_total": 3205,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,11 +10,10 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 127,
-  "nike_total_site": 1259,
+  "nike": 126,
+  "nike_total_site": 1257,
   "footshop": 0,
-  "4elementos.com": 200,
-  "4elementos.com_total": 437,
+  "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -28,20 +27,21 @@
   "nuit_carhartt.com": 107,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 96,
+  "nuit_footlocker.fr": 144,
   "nuit_footpatrol.fr": 242,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
   "snipes.com_total": 1508,
   "solebox.com": 400,
-  "solebox.com_total": 2833,
+  "solebox.com_total": 2852,
   "scrap_revendeurs": 10,
   "tout_scrap": 2500,
   "tout_boutiques": 76
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5830 → 3321 (1454 hors marques, 1055 femme/enfant)",
+  "4 Elementos : Expecting value: line 1 column 1 (char 0)",
+  "Filtre marques du cœur + homme/unisexe : 5677 → 3205 (1421 hors marques, 1051 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -235,7 +235,6 @@
   }
  ],
  "revendeurs_actifs": [
-  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -260,21 +259,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5830,
-  "hors_marques": 1454,
-  "femme_enfant": 1055,
-  "apres": 3321,
+  "avant": 5677,
+  "hors_marques": 1421,
+  "femme_enfant": 1051,
+  "apres": 3205,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Nike · Nike Zoom Skylon 11 - Femme Chaussures",
-   "femme/enfant · adidas Originals · Campus Bold",
-   "femme/enfant · Carhartt WIP · Marvin Skirt Apparel",
-   "femme/enfant · Guess USA · Women's Crackle Denim Dress Dark Brown Earth",
-   "hors marques · Phingerin · Phingerin Checker Web Skipper Polo - Brown",
-   "hors marques · MP5 · Calot Black / Silver",
-   "hors marques · CLAE · MONROE VENICE",
-   "hors marques · 2100 GAZEX · Merci x Caramel - Housse De Couette En Gaze De Coton - Rose De Bagatelle",
-   "hors marques · KEEN · Men's PNW Hoodie  |  Olivine"
+   "hors marques · PUMA · PUMA Klim",
+   "femme/enfant · adidas Originals · Firebird Adilenium Track Pants Denim",
+   "hors marques · Ambush · Graphic Tracksuit Jacket Apparel",
+   "hors marques · CLOT · Corduroy Hooded Shirt (Beige)",
+   "hors marques · 247 · 247 DNA Seamless Shorts - Titanium",
+   "hors marques · The Attico · The Attico Cheope Mule - Degrade Blue",
+   "hors marques · Wax London · Didcot - Blue Double-Weave Seersucker Short-Sleeve Shirt",
+   "hors marques · Merz b. Schwanen · Merz b. Schwanen Relaxed Fit Cotton Pyjama Top: Striped Chambray",
+   "hors marques · KEEN · All Gender UNEEK PLT Mary Jane Sneaker  |  Black Smooth Lea"
   ]
  }
 }
