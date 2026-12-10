@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-10T21:40:07",
- "n_actifs": 2045,
- "n_total": 3320,
+ "maj": "2026-12-10T22:40:06",
+ "n_actifs": 2046,
+ "n_total": 3325,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,8 +10,8 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 126,
-  "nike_total_site": 1262,
+  "nike": 124,
+  "nike_total_site": 1263,
   "footshop": 0,
   "4elementos.com": 200,
   "4elementos.com_total": 437,
@@ -25,7 +25,7 @@
   "smi_shopify_stadiumgoods.com": 14,
   "smi_shopify_thedoublef.com": 7,
   "smi_shopify_thejacketmaker.com": 6,
-  "nuit_carhartt.com": 107,
+  "nuit_carhartt.com": 111,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
   "nuit_footlocker.fr": 96,
@@ -41,7 +41,7 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5829 → 3320 (1455 hors marques, 1054 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5831 → 3325 (1455 hors marques, 1051 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -260,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5829,
+  "avant": 5831,
   "hors_marques": 1455,
-  "femme_enfant": 1054,
-  "apres": 3320,
+  "femme_enfant": 1051,
+  "apres": 3325,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Nike · Nike Air Force 1 '07 Florette - Femme Chaussures",
-   "femme/enfant · adidas Originals · Campus Bold",
-   "hors marques · AMI PARIS · Wide Fit Pants Apparel",
-   "femme/enfant · Guess USA · Women's Crackle Denim Dress Dark Brown Earth",
-   "hors marques · Phingerin · Phingerin Checker Web Skipper Polo - Brown",
-   "hors marques · MP5 · Calot Black / Silver",
-   "hors marques · CLAE · MONROE VENICE",
-   "hors marques · 2100 GAZEX · Merci x Caramel - Housse De Couette En Gaze De Coton - Rose De Bagatelle",
-   "hors marques · KEEN · Men's PNW Hoodie  |  Olivine"
+   "femme/enfant · Nike · Nike V5 Rnr - Femme Chaussures",
+   "hors marques · Another Cotton Lab · The Short Sleeve Shirt",
+   "femme/enfant · Jordan · Wmns Air Foamposite One \"Galaxy\" Sneaker",
+   "hors marques · OAMC Peacemaker · Padded Waistbag Ice Flow",
+   "hors marques · Coming Of Age · Coming Of Age Short Sleeve Hoodie - White",
+   "hors marques · MP5 · Calot Grey / White",
+   "femme/enfant · Brixton · Porto Straw Fedora - Natural",
+   "hors marques · 2100 GAZEX · Merci x Caramel - Drap-Housse En Gaze De Coton - Gris Fusain",
+   "femme/enfant · KEEN · Women's Vista Energy (Carbon Toe)  |  Magnet/Rhubarb"
   ]
  }
 }
