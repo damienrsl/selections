@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-11T06:40:07",
+ "maj": "2026-12-11T07:40:01",
  "n_actifs": 2044,
- "n_total": 3320,
+ "n_total": 3321,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,7 +11,7 @@
  "sources": {
   "uniqlo": 172,
   "nike": 125,
-  "nike_total_site": 1272,
+  "nike_total_site": 1271,
   "footshop": 0,
   "4elementos.com": 200,
   "4elementos.com_total": 438,
@@ -25,7 +25,7 @@
   "smi_shopify_stadiumgoods.com": 14,
   "smi_shopify_thedoublef.com": 7,
   "smi_shopify_thejacketmaker.com": 6,
-  "nuit_carhartt.com": 108,
+  "nuit_carhartt.com": 109,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
   "nuit_footlocker.fr": 96,
@@ -41,7 +41,8 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5829 → 3320 (1458 hors marques, 1051 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5830 → 3321 (1458 hors marques, 1051 femme/enfant)",
+  "Liens SMI créés en fin de passage : 0/2",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -260,13 +261,13 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5829,
+  "avant": 5830,
   "hors_marques": 1458,
   "femme_enfant": 1051,
-  "apres": 3320,
+  "apres": 3321,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · adidas · adidas Samba OG - Femme Chaussures",
+   "femme/enfant · Nike · Nike Air Max 90 - Femme Chaussures",
    "hors marques · Halo · Division Shorts",
    "hors marques · AMI PARIS · Wide Fit Pants Apparel",
    "femme/enfant · Guess USA · Women's Crackle Denim Dress Dark Brown Earth",
