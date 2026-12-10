@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-11T00:40:06",
+ "maj": "2026-12-11T01:40:02",
  "n_actifs": 1887,
- "n_total": 3165,
+ "n_total": 3164,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,7 +10,7 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 125,
+  "nike": 126,
   "nike_total_site": 1270,
   "footshop": 0,
   "4elementos.com": 0,
@@ -24,10 +24,10 @@
   "smi_shopify_stadiumgoods.com": 14,
   "smi_shopify_thedoublef.com": 7,
   "smi_shopify_thejacketmaker.com": 6,
-  "nuit_carhartt.com": 110,
+  "nuit_carhartt.com": 109,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 143,
+  "nuit_footlocker.fr": 48,
   "nuit_footpatrol.fr": 242,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
@@ -41,7 +41,7 @@
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
   "4 Elementos : Expecting value: line 1 column 1 (char 0)",
-  "Filtre marques du cœur + homme/unisexe : 5678 → 3165 (1419 hors marques, 1094 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5583 → 3164 (1421 hors marques, 998 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -259,21 +259,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5678,
-  "hors_marques": 1419,
-  "femme_enfant": 1094,
-  "apres": 3165,
+  "avant": 5583,
+  "hors_marques": 1421,
+  "femme_enfant": 998,
+  "apres": 3164,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Asics · Asics GEL-NYC - Femme Chaussures",
-   "hors marques · Sergio Tacchini · Nayla 024 Pants",
-   "hors marques · Marni · Fussbett Sabot Low Shoe",
-   "femme/enfant · Guess USA · Women's Crackle Denim Dress Dark Brown Earth",
-   "femme/enfant · OperaSport ApS · Victoria Ruched Dress",
-   "hors marques · MP5 · Calot Cream / Silver",
-   "femme/enfant · Brixton · Porto Straw Fedora - Natural",
-   "hors marques · 2100 GAZEX · Merci x Caramel - Housse De Couette En Gaze De Coton - Gris Fusain",
-   "hors marques · KEEN · Men's Koven Waterproof Hiking Shoe  |  Dark Olive/Symphonic Sunset"
+   "hors marques · Aquascutum · Aquascutum Active Small Logo Sweatshirt",
+   "femme/enfant · True Religion · Contrast Raglan Baby Tee",
+   "hors marques · Phipps · Dad Shorts Apparel",
+   "hors marques · CLOT x Mitchell & Ness · 76ers 96-97 Knit Jacquard Shorts",
+   "femme/enfant · Adidas · Adidas Paris W",
+   "hors marques · S.W.C · PRO-CUP 01 S-STRIKE LEATHER SPRING GREEN",
+   "femme/enfant · lemontsaintmichel.fr · TAMIETTE – T-SHIRT BICOLORE",
+   "hors marques · Trunk · Trunk Welbeck Flat Front Cotton Trousers: Greige",
+   "hors marques · KEEN · All Gender UNEEK Leather Sneaker  |  Oak Buff/Plaza Taupe"
   ]
  }
 }
