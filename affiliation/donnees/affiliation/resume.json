@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-11T02:40:03",
- "n_actifs": 2047,
- "n_total": 3324,
+ "maj": "2026-12-11T03:40:04",
+ "n_actifs": 2094,
+ "n_total": 3371,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,10 +11,10 @@
  "sources": {
   "uniqlo": 172,
   "nike": 125,
-  "nike_total_site": 1269,
+  "nike_total_site": 1268,
   "footshop": 0,
   "4elementos.com": 200,
-  "4elementos.com_total": 436,
+  "4elementos.com_total": 438,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -28,7 +28,7 @@
   "nuit_carhartt.com": 109,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 98,
+  "nuit_footlocker.fr": 144,
   "nuit_footpatrol.fr": 242,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
@@ -41,7 +41,7 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5832 → 3324 (1459 hors marques, 1049 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5878 → 3371 (1458 hors marques, 1049 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -260,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5832,
-  "hors_marques": 1459,
+  "avant": 5878,
+  "hors_marques": 1458,
   "femme_enfant": 1049,
-  "apres": 3324,
+  "apres": 3371,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "hors marques · Street · Street Cartel Russo - Homme Pantalons",
-   "femme/enfant · adidas Originals · Megaride O1",
-   "hors marques · Zellerfeld · MarsMellow by CRO Shoe Sneaker",
-   "hors marques · Phipps · Treescape Blanket Multicolor",
-   "femme/enfant · OperaSport ApS · Victoria Ruched Dress",
-   "hors marques · MP5 · Calot Burgundy / Gold",
-   "hors marques · CLAE · DEANE",
-   "hors marques · 2100 GAZEX · Merci x Caramel - Drap-Housse En Gaze De Coton - Blanc De Meudon",
-   "hors marques · KEEN · Men's PNW Hoodie  |  Black"
+   "femme/enfant · Asics · Asics GEL-NYC - Femme Chaussures",
+   "femme/enfant · adidas Originals · Campus Bold",
+   "hors marques · Billionaire Boys Club · Diamonds & Dollars Oversized SS Denim Shirt Apparel",
+   "hors marques · Guess USA · Two Tone Hooded Sweatshirt Red",
+   "hors marques · 247 · 247 Technical Cargo Pant - Terrain",
+   "hors marques · MP5 · Calot Cream / Silver",
+   "hors marques · CLAE · DAVIS",
+   "hors marques · 2100 GAZEX · Merci x Caramel - Housse De Couette En Gaze De Coton - Blanc De Meudon",
+   "hors marques · KEEN · Men's Hike More Hoodie  |  Blue Spruce"
   ]
  }
 }
