@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-10T08:40:06",
+ "maj": "2026-12-10T09:40:08",
  "n_actifs": 2040,
  "n_total": 3316,
  "n_tout": 2500,
@@ -41,7 +41,7 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5824 → 3316 (1455 hors marques, 1053 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5824 → 3316 (1454 hors marques, 1054 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -261,8 +261,8 @@
  ],
  "filtres": {
   "avant": 5824,
-  "hors_marques": 1455,
-  "femme_enfant": 1053,
+  "hors_marques": 1454,
+  "femme_enfant": 1054,
   "apres": 3316,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
