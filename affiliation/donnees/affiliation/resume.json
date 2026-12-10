@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-11T04:40:06",
- "n_actifs": 2094,
- "n_total": 3371,
+ "maj": "2026-12-11T05:40:07",
+ "n_actifs": 2047,
+ "n_total": 3323,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,8 +10,8 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 126,
-  "nike_total_site": 1271,
+  "nike": 125,
+  "nike_total_site": 1272,
   "footshop": 0,
   "4elementos.com": 200,
   "4elementos.com_total": 438,
@@ -25,10 +25,10 @@
   "smi_shopify_stadiumgoods.com": 14,
   "smi_shopify_thedoublef.com": 7,
   "smi_shopify_thejacketmaker.com": 6,
-  "nuit_carhartt.com": 109,
+  "nuit_carhartt.com": 108,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 144,
+  "nuit_footlocker.fr": 98,
   "nuit_footpatrol.fr": 242,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
@@ -41,7 +41,7 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5879 → 3371 (1458 hors marques, 1050 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5831 → 3323 (1458 hors marques, 1050 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -260,13 +260,13 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5879,
+  "avant": 5831,
   "hors_marques": 1458,
   "femme_enfant": 1050,
-  "apres": 3371,
+  "apres": 3323,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Nike · Nike Air Force 1 '07 Florette - Femme Chaussures",
+   "femme/enfant · Asics · Asics GEL-NYC - Femme Chaussures",
    "femme/enfant · adidas Originals · Megaride O1",
    "hors marques · Zellerfeld · MarsMellow by CRO Shoe Sneaker",
    "hors marques · Phipps · Treescape Blanket Multicolor",
