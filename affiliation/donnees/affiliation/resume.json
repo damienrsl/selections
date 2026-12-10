@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-10T10:40:05",
- "n_actifs": 2085,
- "n_total": 3361,
+ "maj": "2026-12-10T11:40:06",
+ "n_actifs": 2041,
+ "n_total": 3317,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -28,20 +28,20 @@
   "nuit_carhartt.com": 108,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 142,
+  "nuit_footlocker.fr": 96,
   "nuit_footpatrol.fr": 241,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
   "snipes.com_total": 1522,
   "solebox.com": 400,
-  "solebox.com_total": 2839,
+  "solebox.com_total": 2833,
   "scrap_revendeurs": 10,
   "tout_scrap": 2500,
   "tout_boutiques": 76
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5873 → 3361 (1456 hors marques, 1056 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5827 → 3317 (1455 hors marques, 1055 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -260,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5873,
-  "hors_marques": 1456,
-  "femme_enfant": 1056,
-  "apres": 3361,
+  "avant": 5827,
+  "hors_marques": 1455,
+  "femme_enfant": 1055,
+  "apres": 3317,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "hors marques · Street · Street Cartel Theory - Homme Hoodies",
-   "hors marques · Halo · Division Shorts",
-   "hors marques · Billionaire Boys Club · Astro Denim Pant Apparel",
-   "hors marques · Phipps · Treescape Blanket Multicolor",
-   "hors marques · 247 · 247 Technical Cargo Pant - Terrain",
-   "hors marques · MP5 · Calot Grey / White",
-   "hors marques · YEHUAFAN · Brushed Wool Coat",
-   "hors marques · 2100 GAZEX · Merci - Drap-Housse En Gaze De Coton - Brun Haussmann",
-   "femme/enfant · KEEN · Women's Koven Waterproof Boot  |  Chipmunk/Violet Quartz"
+   "femme/enfant · adidas · adidas Samba OG - Femme Chaussures",
+   "femme/enfant · New Balance · Interlock Full Zip",
+   "hors marques · Marni · Fussbett Sabot Low Shoe",
+   "hors marques · OAMC Peacemaker · Padded Waistbag Ice Flow",
+   "hors marques · Brain Dead · Brain Dead Skull Climber Short - Natural",
+   "hors marques · Awake NY · Canvas Logo Messenger Bag Camo",
+   "femme/enfant · KUNDO · K- 56 Eta Raw Uncut Diamond Ring",
+   "hors marques · Merci · Merci - Housse Canapé Convertible - Bleu Pétrole",
+   "femme/enfant · KEEN · Women's UNEEK 360 Sneaker  |  Vapor/Star White"
   ]
  }
 }
