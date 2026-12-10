@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-10T09:40:08",
- "n_actifs": 2040,
- "n_total": 3316,
+ "maj": "2026-12-10T10:40:05",
+ "n_actifs": 2085,
+ "n_total": 3361,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,7 +10,7 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 121,
+  "nike": 124,
   "nike_total_site": 1258,
   "footshop": 0,
   "4elementos.com": 200,
@@ -28,7 +28,7 @@
   "nuit_carhartt.com": 108,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 96,
+  "nuit_footlocker.fr": 142,
   "nuit_footpatrol.fr": 241,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
@@ -41,7 +41,7 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5824 → 3316 (1454 hors marques, 1054 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5873 → 3361 (1456 hors marques, 1056 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -260,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5824,
-  "hors_marques": 1454,
-  "femme_enfant": 1054,
-  "apres": 3316,
+  "avant": 5873,
+  "hors_marques": 1456,
+  "femme_enfant": 1056,
+  "apres": 3361,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Nike · Nike Air Force 1 '07 Florette - Femme Chaussures",
-   "femme/enfant · adidas Originals · Campus Bold",
-   "femme/enfant · Carhartt WIP · Marvin Skirt Apparel",
+   "hors marques · Street · Street Cartel Theory - Homme Hoodies",
+   "hors marques · Halo · Division Shorts",
+   "hors marques · Billionaire Boys Club · Astro Denim Pant Apparel",
    "hors marques · Phipps · Treescape Blanket Multicolor",
-   "femme/enfant · OperaSport ApS · Victoria Ruched Dress",
-   "hors marques · MP5 · Calot Burgundy / Gold",
-   "hors marques · CLAE · DEANE",
-   "hors marques · 2100 GAZEX · Merci x Caramel - Drap-Housse En Gaze De Coton - Blanc De Meudon",
-   "hors marques · KEEN · Men's PNW Hoodie  |  Black"
+   "hors marques · 247 · 247 Technical Cargo Pant - Terrain",
+   "hors marques · MP5 · Calot Grey / White",
+   "hors marques · YEHUAFAN · Brushed Wool Coat",
+   "hors marques · 2100 GAZEX · Merci - Drap-Housse En Gaze De Coton - Brun Haussmann",
+   "femme/enfant · KEEN · Women's Koven Waterproof Boot  |  Chipmunk/Violet Quartz"
   ]
  }
 }
