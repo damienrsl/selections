@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-11T07:40:01",
- "n_actifs": 2044,
- "n_total": 3321,
+ "maj": "2026-12-11T08:40:09",
+ "n_actifs": 2046,
+ "n_total": 3323,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,7 +11,7 @@
  "sources": {
   "uniqlo": 172,
   "nike": 125,
-  "nike_total_site": 1271,
+  "nike_total_site": 1272,
   "footshop": 0,
   "4elementos.com": 200,
   "4elementos.com_total": 438,
@@ -41,8 +41,8 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5830 → 3321 (1458 hors marques, 1051 femme/enfant)",
-  "Liens SMI créés en fin de passage : 0/2",
+  "Filtre marques du cœur + homme/unisexe : 5830 → 3323 (1457 hors marques, 1050 femme/enfant)",
+  "Liens SMI créés en fin de passage : 0/3",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -262,20 +262,20 @@
  ],
  "filtres": {
   "avant": 5830,
-  "hors_marques": 1458,
-  "femme_enfant": 1051,
-  "apres": 3321,
+  "hors_marques": 1457,
+  "femme_enfant": 1050,
+  "apres": 3323,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Nike · Nike Air Max 90 - Femme Chaussures",
-   "hors marques · Halo · Division Shorts",
-   "hors marques · AMI PARIS · Wide Fit Pants Apparel",
-   "femme/enfant · Guess USA · Women's Crackle Denim Dress Dark Brown Earth",
-   "hors marques · Phingerin · Phingerin Checker Web Skipper Polo - Brown",
-   "hors marques · MP5 · Calot Black / Silver",
-   "hors marques · CLAE · MONROE VENICE",
-   "hors marques · 2100 GAZEX · Merci x Caramel - Housse De Couette En Gaze De Coton - Rose De Bagatelle",
-   "hors marques · KEEN · Men's PNW Hoodie  |  Olivine"
+   "femme/enfant · adidas · adidas Handball Spezial - Femme Chaussures",
+   "femme/enfant · adidas Originals · Campus Bold",
+   "hors marques · Billionaire Boys Club · Diamonds & Dollars Oversized SS Denim Shirt Apparel",
+   "hors marques · Guess USA · Two Tone Hooded Sweatshirt Red",
+   "hors marques · 247 · 247 Technical Cargo Pant - Terrain",
+   "hors marques · MP5 · Calot Cream / Silver",
+   "hors marques · CLAE · DAVIS",
+   "hors marques · 2100 GAZEX · Merci x Caramel - Housse De Couette En Gaze De Coton - Blanc De Meudon",
+   "hors marques · KEEN · Men's Hike More Hoodie  |  Blue Spruce"
   ]
  }
 }
