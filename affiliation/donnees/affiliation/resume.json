@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-11T10:40:07",
- "n_actifs": 2045,
- "n_total": 3321,
+ "maj": "2026-12-11T13:40:11",
+ "n_actifs": 1883,
+ "n_total": 3159,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,11 +10,10 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 124,
-  "nike_total_site": 1271,
+  "nike": 123,
+  "nike_total_site": 1273,
   "footshop": 0,
-  "4elementos.com": 200,
-  "4elementos.com_total": 438,
+  "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -28,7 +27,7 @@
   "nuit_carhartt.com": 108,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 96,
+  "nuit_footlocker.fr": 97,
   "nuit_footpatrol.fr": 242,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
@@ -41,7 +40,8 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5828 → 3321 (1459 hors marques, 1048 femme/enfant)",
+  "4 Elementos : Connection timed out during banner exchange\nConnection to UNKNOWN port 65535 timed out",
+  "Filtre marques du cœur + homme/unisexe : 5628 → 3159 (1424 hors marques, 1045 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -235,7 +235,6 @@
   }
  ],
  "revendeurs_actifs": [
-  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -260,21 +259,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5828,
-  "hors_marques": 1459,
-  "femme_enfant": 1048,
-  "apres": 3321,
+  "avant": 5628,
+  "hors_marques": 1424,
+  "femme_enfant": 1045,
+  "apres": 3159,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Nike · Nike Air Force 1 '07 Florette - Femme Chaussures",
-   "femme/enfant · adidas Originals · Campus Bold",
-   "hors marques · Billionaire Boys Club · Diamonds & Dollars Oversized SS Denim Shirt Apparel",
-   "hors marques · Guess USA · Two Tone Hooded Sweatshirt Red",
-   "hors marques · 247 · 247 Technical Cargo Pant - Terrain",
-   "hors marques · MP5 · Calot Cream / Silver",
-   "hors marques · CLAE · DAVIS",
-   "hors marques · 2100 GAZEX · Merci x Caramel - Housse De Couette En Gaze De Coton - Blanc De Meudon",
-   "hors marques · KEEN · Men's Hike More Hoodie  |  Blue Spruce"
+   "femme/enfant · Nike · Nike Air Rift Women's",
+   "hors marques · Pegador · Jovren Structured Shirt Washed",
+   "hors marques · Ambush · Track Pants Apparel",
+   "hors marques · Canada Goose · Canada Goose Broadview T-Shirt",
+   "hors marques · Andersson Bell · Argyle Crew-neck Sweater (Black)",
+   "hors marques · Coperni · Coperni Zip Ankle Boot - Black",
+   "hors marques · Wax London · Sam - Bottle Green Textured Waffle Shorts",
+   "hors marques · Trunk · Trunk Duke Cotton 5 Pocket Trousers: Navy",
+   "hors marques · KEEN · Men's Koven Waterproof Hiking Boot  |  Bison/Mars Red"
   ]
  }
 }
