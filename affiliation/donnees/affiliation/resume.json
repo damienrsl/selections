@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-11T16:40:14",
- "n_actifs": 1962,
- "n_total": 3238,
+ "maj": "2026-12-11T17:43:06",
+ "n_actifs": 1885,
+ "n_total": 3160,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,10 +10,10 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 0,
+  "nike": 120,
+  "nike_total_site": 1275,
   "footshop": 0,
-  "4elementos.com": 200,
-  "4elementos.com_total": 438,
+  "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -24,10 +24,10 @@
   "smi_shopify_stadiumgoods.com": 14,
   "smi_shopify_thedoublef.com": 7,
   "smi_shopify_thejacketmaker.com": 6,
-  "nuit_carhartt.com": 108,
+  "nuit_carhartt.com": 107,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 97,
+  "nuit_footlocker.fr": 96,
   "nuit_footpatrol.fr": 242,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
@@ -39,9 +39,10 @@
   "tout_boutiques": 76
  },
  "notes": [
-  "Nike : ssh: connect to host 5.223.39.238 port 22: Operation timed out\nConnection closed by UNKNOWN port 65535",
-  "Footshop/Diggeur : <urlopen error [Errno 60] Operation timed out>",
-  "Filtre marques du cœur + homme/unisexe : 5705 → 3238 (1460 hors marques, 1007 femme/enfant)",
+  "Nike : HTTP Error 400: Bad Request",
+  "Footshop/Diggeur : The read operation timed out",
+  "4 Elementos : Connection timed out during banner exchange\nConnection to UNKNOWN port 65535 timed out",
+  "Filtre marques du cœur + homme/unisexe : 5623 → 3160 (1423 hors marques, 1040 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -235,7 +236,6 @@
   }
  ],
  "revendeurs_actifs": [
-  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -246,6 +246,7 @@
   "Michele Franzese Moda",
   "Mous",
   "New Era Cap FR",
+  "Nike",
   "Padel Market",
   "Reebok",
   "Reebok FR",
@@ -259,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5705,
-  "hors_marques": 1460,
-  "femme_enfant": 1007,
-  "apres": 3238,
+  "avant": 5623,
+  "hors_marques": 1423,
+  "femme_enfant": 1040,
+  "apres": 3160,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "hors marques · PUMA · PUMA Klim",
-   "femme/enfant · adidas Originals · Adistar Control 5 MJ",
-   "hors marques · 1017 ALYX 9SM · Longsleeve Curpo Shirt with Eyelets Apparel",
-   "hors marques · Nadia Wire ApS · Secret stripes jumper",
-   "hors marques · 247 · 247 DNA Seamless Shorts - Titanium",
-   "hors marques · By Far · By Far Clara Gloss - Olive",
-   "hors marques · Wax London · Luca - Washed Beige Organic Cotton Denim Shorts",
-   "hors marques · Trunk · Trunk Welbeck Flat Front Cotton Trousers: Navy",
-   "femme/enfant · KEEN · Women's Koven Waterproof Boot  |  Chipmunk/Violet Quartz"
+   "hors marques · PUMA · PUMA x A$AP Rocky Straycat",
+   "femme/enfant · Nike · Sportswear Oversized Jersey",
+   "hors marques · 032c · Tailored Flap Pocket Shirt Apparel",
+   "hors marques · Soulland · Robert Longlseeve polo Shirt",
+   "femme/enfant · Clarks · Clarks Meridor Lo W",
+   "hors marques · GALLERY DEPT. · French Collector Tee",
+   "hors marques · Wax London · Naples - Light Blue Mini Geometric Knitted Polo",
+   "hors marques · Mühlbauer · Mühlbauer Fur Felt Trilby Hat: Navy",
+   "hors marques · KEEN · All Gender UNEEK PLT Mary Jane Sneaker  |  Black Smooth Lea"
   ]
  }
 }
