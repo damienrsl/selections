@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-12T00:40:06",
- "n_actifs": 2043,
- "n_total": 3319,
+ "maj": "2026-12-12T01:40:07",
+ "n_actifs": 2042,
+ "n_total": 3318,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,7 +11,7 @@
  "sources": {
   "uniqlo": 172,
   "nike": 125,
-  "nike_total_site": 1262,
+  "nike_total_site": 1264,
   "footshop": 0,
   "4elementos.com": 200,
   "4elementos.com_total": 439,
@@ -41,7 +41,7 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5829 → 3319 (1454 hors marques, 1056 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5829 → 3318 (1455 hors marques, 1056 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -261,20 +261,20 @@
  ],
  "filtres": {
   "avant": 5829,
-  "hors_marques": 1454,
+  "hors_marques": 1455,
   "femme_enfant": 1056,
-  "apres": 3319,
+  "apres": 3318,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · adidas · adidas Handball Spezial - Femme Chaussures",
-   "femme/enfant · adidas Originals · Mega Ghostride",
-   "hors marques · Ugg · Heritage Utility Axoid Crackle Sneaker",
-   "hors marques · OAMC Peacemaker · Padded Waistbag Ice Flow",
-   "hors marques · Brain Dead · Brain Dead Skull Climber Short - Natural",
-   "hors marques · Awake NY · Canvas Logo Messenger Bag Camo",
-   "femme/enfant · KUNDO · K- 56 Eta Raw Uncut Diamond Ring",
-   "hors marques · Merci · Merci - Housse Canapé Convertible - Bleu Pétrole",
-   "femme/enfant · KEEN · Women's UNEEK 360 Sneaker  |  Vapor/Star White"
+   "femme/enfant · Puma · Puma Speedcat Wedge - Femme Chaussures",
+   "femme/enfant · True Religion · Wide Belt Joey Low Rise Short Flap",
+   "femme/enfant · Jordan · Wmns Air Foamposite One \"Galaxy\" Sneaker",
+   "hors marques · Guess USA · Two Tone Hooded Sweatshirt Red",
+   "hors marques · Coming Of Age · Coming Of Age Short Sleeve Hoodie - White",
+   "femme/enfant · Adidas · Campus 00s W Crystal White / Core Black / Off White",
+   "femme/enfant · KUNDO · K- 39 Alzir Diamond Band Ring",
+   "hors marques · 2100 GAZEX · Merci x Caramel - Drap-Housse En Gaze De Coton - Vert 77 Rue De Varenne",
+   "femme/enfant · KEEN · Women's Koven Waterproof Shoe  |  Magnet/Violet Quartz"
   ]
  }
 }
