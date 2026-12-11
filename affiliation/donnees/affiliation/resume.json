@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-11T17:43:06",
- "n_actifs": 1885,
- "n_total": 3160,
+ "maj": "2026-12-11T18:42:05",
+ "n_actifs": 1957,
+ "n_total": 3232,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,10 +10,10 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 120,
-  "nike_total_site": 1275,
+  "nike": 0,
   "footshop": 0,
-  "4elementos.com": 0,
+  "4elementos.com": 200,
+  "4elementos.com_total": 438,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -33,16 +33,15 @@
   "snipes.com": 400,
   "snipes.com_total": 1461,
   "solebox.com": 400,
-  "solebox.com_total": 2831,
+  "solebox.com_total": 2879,
   "scrap_revendeurs": 10,
   "tout_scrap": 2500,
   "tout_boutiques": 76
  },
  "notes": [
-  "Nike : HTTP Error 400: Bad Request",
-  "Footshop/Diggeur : The read operation timed out",
-  "4 Elementos : Connection timed out during banner exchange\nConnection to UNKNOWN port 65535 timed out",
-  "Filtre marques du cœur + homme/unisexe : 5623 → 3160 (1423 hors marques, 1040 femme/enfant)",
+  "Nike : Connection timed out during banner exchange\nConnection to 5.223.39.238 port 22 timed out\nConnection closed by UNKNOWN port 65535",
+  "Footshop/Diggeur : [Errno 60] Operation timed out",
+  "Filtre marques du cœur + homme/unisexe : 5703 → 3232 (1460 hors marques, 1011 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -236,6 +235,7 @@
   }
  ],
  "revendeurs_actifs": [
+  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -246,7 +246,6 @@
   "Michele Franzese Moda",
   "Mous",
   "New Era Cap FR",
-  "Nike",
   "Padel Market",
   "Reebok",
   "Reebok FR",
@@ -260,21 +259,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5623,
-  "hors_marques": 1423,
-  "femme_enfant": 1040,
-  "apres": 3160,
+  "avant": 5703,
+  "hors_marques": 1460,
+  "femme_enfant": 1011,
+  "apres": 3232,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
    "hors marques · PUMA · PUMA x A$AP Rocky Straycat",
-   "femme/enfant · Nike · Sportswear Oversized Jersey",
-   "hors marques · 032c · Tailored Flap Pocket Shirt Apparel",
-   "hors marques · Soulland · Robert Longlseeve polo Shirt",
-   "femme/enfant · Clarks · Clarks Meridor Lo W",
-   "hors marques · GALLERY DEPT. · French Collector Tee",
-   "hors marques · Wax London · Naples - Light Blue Mini Geometric Knitted Polo",
+   "femme/enfant · Jordan · Air Jordan 3 \"Spring is in the Air\"",
+   "hors marques · MM6 Maison Margiela · Long-Sleeved denim Shirt Apparel",
+   "hors marques · Nadia Wire ApS · Secret stripes jumper",
+   "femme/enfant · CLOT · Kids Chinese Shirt (Blue)",
+   "hors marques · The Attico · The Attico Rem Mule 105mm - Black",
+   "hors marques · Wax London · Kyle - Light Khaki Organic Cotton Twill Shorts",
    "hors marques · Mühlbauer · Mühlbauer Fur Felt Trilby Hat: Navy",
-   "hors marques · KEEN · All Gender UNEEK PLT Mary Jane Sneaker  |  Black Smooth Lea"
+   "hors marques · KEEN · All Gender UNEEK PLT Mary Jane Sneaker  |  Birch Smooth Lea"
   ]
  }
 }
