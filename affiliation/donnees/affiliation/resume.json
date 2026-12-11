@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-11T22:40:08",
- "n_actifs": 1800,
- "n_total": 3076,
+ "maj": "2026-12-11T23:40:05",
+ "n_actifs": 2043,
+ "n_total": 3319,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,9 +10,11 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 0,
+  "nike": 125,
+  "nike_total_site": 1265,
   "footshop": 0,
-  "4elementos.com": 0,
+  "4elementos.com": 200,
+  "4elementos.com_total": 439,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -38,10 +40,8 @@
   "tout_boutiques": 76
  },
  "notes": [
-  "Nike : Command '['/Users/damienroussel/.local/share/damienprime/cerveau/ssh', 'python3 ~/tokn/outils/nike-wall.py 8']' timed out after 300 seconds",
-  "Footshop/Diggeur : <urlopen error [Errno 8] nodename nor servname provided, or not known>",
-  "4 Elementos : Command '['/Users/damienroussel/.local/share/damienprime/cerveau/ssh', \"curl -s -A 'Mozilla/5.0' -m 40 'https://4element",
-  "Filtre marques du cœur + homme/unisexe : 5504 → 3076 (1420 hors marques, 1008 femme/enfant)",
+  "Nike : HTTP Error 400: Bad Request",
+  "Filtre marques du cœur + homme/unisexe : 5829 → 3319 (1454 hors marques, 1056 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -235,6 +235,7 @@
   }
  ],
  "revendeurs_actifs": [
+  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -245,6 +246,7 @@
   "Michele Franzese Moda",
   "Mous",
   "New Era Cap FR",
+  "Nike",
   "Padel Market",
   "Reebok",
   "Reebok FR",
@@ -258,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5504,
-  "hors_marques": 1420,
-  "femme_enfant": 1008,
-  "apres": 3076,
+  "avant": 5829,
+  "hors_marques": 1454,
+  "femme_enfant": 1056,
+  "apres": 3319,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Converse · Converse Chuck 70 'Glow-In-The-Dark' Women's",
-   "femme/enfant · True Religion · Crystal Short Sleeve Baby Tee",
-   "hors marques · Opening Ceremony · Str. Alloverroses Cutout Jeans Apparel",
-   "hors marques · CLOT · Elastic Shorts (Blue)",
-   "hors marques · Comme des Garcons Homme · Comme des Garcons Homme Layered T-Shirt",
-   "hors marques · S.W.C · PRO-CUP 01 LEATHER WHITE-GREEN",
-   "hors marques · Houston · Houston Powder Frost Military (U.S. Air Force) Print T-Shirt White",
-   "hors marques · Trunk · Trunk Harley Merino Crew Neck Sweater: Dark Olive",
-   "hors marques · KEEN · All Gender UNEEK Leather Sneaker  |  Oak Buff/Plaza Taupe"
+   "femme/enfant · adidas · adidas Samba OG - Femme Chaussures",
+   "femme/enfant · adidas Originals · Mega Ghostride",
+   "hors marques · Ugg · Heritage Utility Axoid Crackle Sneaker",
+   "hors marques · OAMC Peacemaker · Padded Waistbag Ice Flow",
+   "hors marques · Brain Dead · Brain Dead Skull Climber Short - Natural",
+   "hors marques · Awake NY · Canvas Logo Messenger Bag Camo",
+   "femme/enfant · KUNDO · K- 56 Eta Raw Uncut Diamond Ring",
+   "hors marques · Merci · Merci - Housse Canapé Convertible - Bleu Pétrole",
+   "femme/enfant · KEEN · Women's UNEEK 360 Sneaker  |  Vapor/Star White"
   ]
  }
 }
