@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-12T07:40:14",
- "n_actifs": 2045,
- "n_total": 3320,
+ "maj": "2026-12-12T08:40:13",
+ "n_actifs": 2023,
+ "n_total": 3298,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,7 +10,7 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 124,
+  "nike": 107,
   "nike_total_site": 1259,
   "footshop": 0,
   "4elementos.com": 200,
@@ -28,21 +28,21 @@
   "nuit_carhartt.com": 107,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 96,
+  "nuit_footlocker.fr": 143,
   "nuit_footpatrol.fr": 246,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
   "snipes.com_total": 4453,
   "solebox.com": 400,
-  "solebox.com_total": 2852,
+  "solebox.com_total": 2849,
   "scrap_revendeurs": 10,
   "tout_scrap": 2500,
   "tout_boutiques": 76
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5831 → 3320 (1462 hors marques, 1049 femme/enfant)",
-  "Liens SMI créés en fin de passage : 0/4",
+  "Filtre marques du cœur + homme/unisexe : 5861 → 3298 (1466 hors marques, 1097 femme/enfant)",
+  "Liens SMI créés en fin de passage : 0/10",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -261,21 +261,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5831,
-  "hors_marques": 1462,
-  "femme_enfant": 1049,
-  "apres": 3320,
+  "avant": 5861,
+  "hors_marques": 1466,
+  "femme_enfant": 1097,
+  "apres": 3298,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Asics · Asics GEL-NYC - Femme Chaussures",
-   "femme/enfant · Reebok · Cardi Slide",
-   "femme/enfant · Jordan · Wmns Air Foamposite One \"Galaxy\" Sneaker",
-   "hors marques · Guess USA · Two Tone Hooded Sweatshirt Red",
-   "hors marques · Coming Of Age · Coming Of Age Short Sleeve Hoodie - White",
-   "femme/enfant · Adidas · Campus 00s W Crystal White / Core Black / Off White",
-   "femme/enfant · KUNDO · K- 39 Alzir Diamond Band Ring",
-   "hors marques · 2100 GAZEX · Merci x Caramel - Drap-Housse En Gaze De Coton - Vert 77 Rue De Varenne",
-   "femme/enfant · KEEN · Women's Koven Waterproof Shoe  |  Magnet/Violet Quartz"
+   "femme/enfant · Nike · Nike Zoom Vomero 18 - Femme Chaussures",
+   "femme/enfant · Nike · Nike Air Max 95 Women's",
+   "hors marques · Daily Paper · Overload Hoodie Apparel",
+   "femme/enfant · OFFLINE · Acuna Cotton Pant in Ice",
+   "femme/enfant · Nike · Nike WMNS LD-1000 SP",
+   "hors marques · Deus Womens · Project Mayhem Moto Tank - Cherry",
+   "femme/enfant · NUDE PROJECT · Typa Day Shorts Ash",
+   "hors marques · Warehouse & Co · Warehouse & Co - Chemise The King Of Madras JG16 - Marine",
+   "hors marques · KEEN · Men's PNW Hoodie  |  Olivine"
   ]
  }
 }
