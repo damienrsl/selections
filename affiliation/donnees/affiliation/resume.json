@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-11T13:40:11",
- "n_actifs": 1883,
- "n_total": 3159,
+ "maj": "2026-12-11T14:40:21",
+ "n_actifs": 1729,
+ "n_total": 3005,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -9,9 +9,9 @@
  },
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
-  "uniqlo": 172,
-  "nike": 123,
-  "nike_total_site": 1273,
+  "uniqlo": 0,
+  "nike": 125,
+  "nike_total_site": 1272,
   "footshop": 0,
   "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
@@ -39,9 +39,10 @@
   "tout_boutiques": 76
  },
  "notes": [
+  "Uniqlo : Connection timed out during banner exchange\nConnection to UNKNOWN port 65535 timed out",
   "Nike : HTTP Error 400: Bad Request",
-  "4 Elementos : Connection timed out during banner exchange\nConnection to UNKNOWN port 65535 timed out",
-  "Filtre marques du cœur + homme/unisexe : 5628 → 3159 (1424 hors marques, 1045 femme/enfant)",
+  "4 Elementos : Expecting value: line 1 column 1 (char 0)",
+  "Filtre marques du cœur + homme/unisexe : 5458 → 3005 (1424 hors marques, 1029 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -255,25 +256,24 @@
   "Stadium Goods FR",
   "The DoubleF",
   "The Jacket Maker",
-  "Uniqlo",
   "solebox"
  ],
  "filtres": {
-  "avant": 5628,
+  "avant": 5458,
   "hors_marques": 1424,
-  "femme_enfant": 1045,
-  "apres": 3159,
+  "femme_enfant": 1029,
+  "apres": 3005,
   "exemples_retires": [
-   "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Nike · Nike Air Rift Women's",
-   "hors marques · Pegador · Jovren Structured Shirt Washed",
-   "hors marques · Ambush · Track Pants Apparel",
-   "hors marques · Canada Goose · Canada Goose Broadview T-Shirt",
-   "hors marques · Andersson Bell · Argyle Crew-neck Sweater (Black)",
-   "hors marques · Coperni · Coperni Zip Ankle Boot - Black",
-   "hors marques · Wax London · Sam - Bottle Green Textured Waffle Shorts",
-   "hors marques · Trunk · Trunk Duke Cotton 5 Pocket Trousers: Navy",
-   "hors marques · KEEN · Men's Koven Waterproof Hiking Boot  |  Bison/Mars Red"
+   "femme/enfant · Nike · Nike · Ensemble deux pièces à zip Club pour bébé (12 - 24 mois)",
+   "hors marques · Kickers · x A-COLD-WALL* Kick Hi",
+   "femme/enfant · New Balance · 204L",
+   "hors marques · Kenzo · Overshirt Apparel",
+   "femme/enfant · adidas · Camiseta adidas Equipment  Women's T-Shirt para hombre",
+   "femme/enfant · Adidas · Adidas Taekwondo W",
+   "femme/enfant · M05 · Merci - Sweat Enfant Gothique Non Merci - Gris",
+   "femme/enfant · Nike · Nike WMNS Air Superfly LX",
+   "hors marques · Trunk · Trunk Trebeck Merino Half Zip Sweater: Charcoal",
+   "hors marques · KEEN · All Gender UNEEK PLT Mary Jane Sneaker  |  Birch Smooth Lea"
   ]
  }
 }
