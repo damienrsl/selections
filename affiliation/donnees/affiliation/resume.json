@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-12T06:40:09",
- "n_actifs": 1885,
- "n_total": 3160,
+ "maj": "2026-12-12T07:40:14",
+ "n_actifs": 2045,
+ "n_total": 3320,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,9 +11,10 @@
  "sources": {
   "uniqlo": 172,
   "nike": 124,
-  "nike_total_site": 1261,
+  "nike_total_site": 1259,
   "footshop": 0,
-  "4elementos.com": 0,
+  "4elementos.com": 200,
+  "4elementos.com_total": 438,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -27,7 +28,7 @@
   "nuit_carhartt.com": 107,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 97,
+  "nuit_footlocker.fr": 96,
   "nuit_footpatrol.fr": 246,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
@@ -40,8 +41,7 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "4 Elementos : Expecting value: line 1 column 1 (char 0)",
-  "Filtre marques du cœur + homme/unisexe : 5632 → 3160 (1428 hors marques, 1044 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5831 → 3320 (1462 hors marques, 1049 femme/enfant)",
   "Liens SMI créés en fin de passage : 0/4",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
@@ -236,6 +236,7 @@
   }
  ],
  "revendeurs_actifs": [
+  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -260,21 +261,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5632,
-  "hors_marques": 1428,
-  "femme_enfant": 1044,
-  "apres": 3160,
+  "avant": 5831,
+  "hors_marques": 1462,
+  "femme_enfant": 1049,
+  "apres": 3320,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "hors marques · UGG · UGG Classic Ultra Mini",
-   "femme/enfant · Jordan · Air Jordan 3 \"Spring is in the Air\"",
-   "hors marques · 1017 ALYX 9SM · Longsleeve Curpo Shirt with Eyelets Apparel",
-   "hors marques · CLOT · Corduroy Hooded Shirt (Beige)",
-   "hors marques · 247 · 247 DNA Seamless Shorts - Titanium",
-   "hors marques · The Attico · The Attico Cheope Mule - Degrade Blue",
-   "hors marques · Wax London · Didcot - Blue Double-Weave Seersucker Short-Sleeve Shirt",
-   "hors marques · Merz b. Schwanen · Merz b. Schwanen Relaxed Fit Cotton Pyjama Top: Striped Chambray",
-   "hors marques · KEEN · All Gender UNEEK PLT Mary Jane Sneaker  |  Black Smooth Lea"
+   "femme/enfant · Asics · Asics GEL-NYC - Femme Chaussures",
+   "femme/enfant · Reebok · Cardi Slide",
+   "femme/enfant · Jordan · Wmns Air Foamposite One \"Galaxy\" Sneaker",
+   "hors marques · Guess USA · Two Tone Hooded Sweatshirt Red",
+   "hors marques · Coming Of Age · Coming Of Age Short Sleeve Hoodie - White",
+   "femme/enfant · Adidas · Campus 00s W Crystal White / Core Black / Off White",
+   "femme/enfant · KUNDO · K- 39 Alzir Diamond Band Ring",
+   "hors marques · 2100 GAZEX · Merci x Caramel - Drap-Housse En Gaze De Coton - Vert 77 Rue De Varenne",
+   "femme/enfant · KEEN · Women's Koven Waterproof Shoe  |  Magnet/Violet Quartz"
   ]
  }
 }
