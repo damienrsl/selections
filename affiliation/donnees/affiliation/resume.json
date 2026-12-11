@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-11T23:40:05",
+ "maj": "2026-12-12T00:40:06",
  "n_actifs": 2043,
  "n_total": 3319,
  "n_tout": 2500,
@@ -11,7 +11,7 @@
  "sources": {
   "uniqlo": 172,
   "nike": 125,
-  "nike_total_site": 1265,
+  "nike_total_site": 1262,
   "footshop": 0,
   "4elementos.com": 200,
   "4elementos.com_total": 439,
@@ -266,7 +266,7 @@
   "apres": 3319,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · adidas · adidas Samba OG - Femme Chaussures",
+   "femme/enfant · adidas · adidas Handball Spezial - Femme Chaussures",
    "femme/enfant · adidas Originals · Mega Ghostride",
    "hors marques · Ugg · Heritage Utility Axoid Crackle Sneaker",
    "hors marques · OAMC Peacemaker · Padded Waistbag Ice Flow",
