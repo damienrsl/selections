@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-11T21:40:02",
- "n_actifs": 2039,
- "n_total": 3314,
+ "maj": "2026-12-11T22:40:08",
+ "n_actifs": 1800,
+ "n_total": 3076,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,11 +10,9 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 125,
-  "nike_total_site": 1264,
+  "nike": 0,
   "footshop": 0,
-  "4elementos.com": 200,
-  "4elementos.com_total": 438,
+  "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -25,14 +23,14 @@
   "smi_shopify_stadiumgoods.com": 14,
   "smi_shopify_thedoublef.com": 7,
   "smi_shopify_thejacketmaker.com": 6,
-  "nuit_carhartt.com": 107,
+  "nuit_carhartt.com": 108,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
   "nuit_footlocker.fr": 96,
   "nuit_footpatrol.fr": 242,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
-  "snipes.com_total": 1461,
+  "snipes.com_total": 1469,
   "solebox.com": 400,
   "solebox.com_total": 2879,
   "scrap_revendeurs": 10,
@@ -40,8 +38,10 @@
   "tout_boutiques": 76
  },
  "notes": [
-  "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5828 → 3314 (1460 hors marques, 1054 femme/enfant)",
+  "Nike : Command '['/Users/damienroussel/.local/share/damienprime/cerveau/ssh', 'python3 ~/tokn/outils/nike-wall.py 8']' timed out after 300 seconds",
+  "Footshop/Diggeur : <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+  "4 Elementos : Command '['/Users/damienroussel/.local/share/damienprime/cerveau/ssh', \"curl -s -A 'Mozilla/5.0' -m 40 'https://4element",
+  "Filtre marques du cœur + homme/unisexe : 5504 → 3076 (1420 hors marques, 1008 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -235,7 +235,6 @@
   }
  ],
  "revendeurs_actifs": [
-  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -246,7 +245,6 @@
   "Michele Franzese Moda",
   "Mous",
   "New Era Cap FR",
-  "Nike",
   "Padel Market",
   "Reebok",
   "Reebok FR",
@@ -260,21 +258,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5828,
-  "hors_marques": 1460,
-  "femme_enfant": 1054,
-  "apres": 3314,
+  "avant": 5504,
+  "hors_marques": 1420,
+  "femme_enfant": 1008,
+  "apres": 3076,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · adidas · adidas Samba OG - Femme Chaussures",
-   "femme/enfant · True Religion · Wide Belt Joey Low Rise Short Flap",
-   "hors marques · AMI PARIS · Wide Fit Pants Apparel",
-   "hors marques · OAMC Peacemaker · Men's Long Liner Sand",
-   "hors marques · Phingerin · Phingerin Checker Web Skipper Polo - Brown",
-   "hors marques · MP5 · Calot Burgundy / Gold",
-   "hors marques · CLAE · DAVIS",
-   "hors marques · 2100 GAZEX · Merci x Caramel - Drap-Housse En Gaze De Coton - Gris Fusain",
-   "hors marques · KEEN · Men's Koven Waterproof Hiking Boot  |  Bison/Mars Red"
+   "femme/enfant · Converse · Converse Chuck 70 'Glow-In-The-Dark' Women's",
+   "femme/enfant · True Religion · Crystal Short Sleeve Baby Tee",
+   "hors marques · Opening Ceremony · Str. Alloverroses Cutout Jeans Apparel",
+   "hors marques · CLOT · Elastic Shorts (Blue)",
+   "hors marques · Comme des Garcons Homme · Comme des Garcons Homme Layered T-Shirt",
+   "hors marques · S.W.C · PRO-CUP 01 LEATHER WHITE-GREEN",
+   "hors marques · Houston · Houston Powder Frost Military (U.S. Air Force) Print T-Shirt White",
+   "hors marques · Trunk · Trunk Harley Merino Crew Neck Sweater: Dark Olive",
+   "hors marques · KEEN · All Gender UNEEK Leather Sneaker  |  Oak Buff/Plaza Taupe"
   ]
  }
 }
