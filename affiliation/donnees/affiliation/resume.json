@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-11T18:42:05",
- "n_actifs": 1957,
- "n_total": 3232,
+ "maj": "2026-12-11T20:40:07",
+ "n_actifs": 2039,
+ "n_total": 3314,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,7 +10,8 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 0,
+  "nike": 125,
+  "nike_total_site": 1266,
   "footshop": 0,
   "4elementos.com": 200,
   "4elementos.com_total": 438,
@@ -39,9 +40,8 @@
   "tout_boutiques": 76
  },
  "notes": [
-  "Nike : Connection timed out during banner exchange\nConnection to 5.223.39.238 port 22 timed out\nConnection closed by UNKNOWN port 65535",
-  "Footshop/Diggeur : [Errno 60] Operation timed out",
-  "Filtre marques du cœur + homme/unisexe : 5703 → 3232 (1460 hors marques, 1011 femme/enfant)",
+  "Nike : HTTP Error 400: Bad Request",
+  "Filtre marques du cœur + homme/unisexe : 5828 → 3314 (1460 hors marques, 1054 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -246,6 +246,7 @@
   "Michele Franzese Moda",
   "Mous",
   "New Era Cap FR",
+  "Nike",
   "Padel Market",
   "Reebok",
   "Reebok FR",
@@ -259,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5703,
+  "avant": 5828,
   "hors_marques": 1460,
-  "femme_enfant": 1011,
-  "apres": 3232,
+  "femme_enfant": 1054,
+  "apres": 3314,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "hors marques · PUMA · PUMA x A$AP Rocky Straycat",
-   "femme/enfant · Jordan · Air Jordan 3 \"Spring is in the Air\"",
-   "hors marques · MM6 Maison Margiela · Long-Sleeved denim Shirt Apparel",
-   "hors marques · Nadia Wire ApS · Secret stripes jumper",
-   "femme/enfant · CLOT · Kids Chinese Shirt (Blue)",
-   "hors marques · The Attico · The Attico Rem Mule 105mm - Black",
-   "hors marques · Wax London · Kyle - Light Khaki Organic Cotton Twill Shorts",
-   "hors marques · Mühlbauer · Mühlbauer Fur Felt Trilby Hat: Navy",
-   "hors marques · KEEN · All Gender UNEEK PLT Mary Jane Sneaker  |  Birch Smooth Lea"
+   "femme/enfant · adidas · adidas Samba OG - Femme Chaussures",
+   "femme/enfant · True Religion · Wide Belt Joey Low Rise Short Flap",
+   "hors marques · AMI PARIS · Wide Fit Pants Apparel",
+   "hors marques · OAMC Peacemaker · Men's Long Liner Sand",
+   "hors marques · Phingerin · Phingerin Checker Web Skipper Polo - Brown",
+   "hors marques · MP5 · Calot Burgundy / Gold",
+   "hors marques · CLAE · DAVIS",
+   "hors marques · 2100 GAZEX · Merci x Caramel - Drap-Housse En Gaze De Coton - Gris Fusain",
+   "hors marques · KEEN · Men's Koven Waterproof Hiking Boot  |  Bison/Mars Red"
   ]
  }
 }
