@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-12T05:40:06",
- "n_actifs": 2091,
- "n_total": 3366,
+ "maj": "2026-12-12T06:40:09",
+ "n_actifs": 1885,
+ "n_total": 3160,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,11 +10,10 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 125,
+  "nike": 124,
   "nike_total_site": 1261,
   "footshop": 0,
-  "4elementos.com": 200,
-  "4elementos.com_total": 438,
+  "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -28,7 +27,7 @@
   "nuit_carhartt.com": 107,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 144,
+  "nuit_footlocker.fr": 97,
   "nuit_footpatrol.fr": 246,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
@@ -41,7 +40,8 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5880 → 3366 (1465 hors marques, 1049 femme/enfant)",
+  "4 Elementos : Expecting value: line 1 column 1 (char 0)",
+  "Filtre marques du cœur + homme/unisexe : 5632 → 3160 (1428 hors marques, 1044 femme/enfant)",
   "Liens SMI créés en fin de passage : 0/4",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
@@ -236,7 +236,6 @@
   }
  ],
  "revendeurs_actifs": [
-  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -261,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5880,
-  "hors_marques": 1465,
-  "femme_enfant": 1049,
-  "apres": 3366,
+  "avant": 5632,
+  "hors_marques": 1428,
+  "femme_enfant": 1044,
+  "apres": 3160,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · adidas · adidas Handball Spezial - Femme Chaussures",
-   "femme/enfant · adidas Originals · Mega Ghostride",
-   "hors marques · AMI PARIS · Wide Fit Pants Apparel",
-   "hors marques · OAMC Peacemaker · Men's Long Liner Sand",
-   "hors marques · Phingerin · Phingerin Checker Web Skipper Polo - Brown",
-   "hors marques · MP5 · Calot Burgundy / Gold",
-   "hors marques · CLAE · DAVIS",
-   "hors marques · 2100 GAZEX · Merci x Caramel - Drap-Housse En Gaze De Coton - Gris Fusain",
-   "hors marques · KEEN · Men's Koven Waterproof Hiking Boot  |  Bison/Mars Red"
+   "hors marques · UGG · UGG Classic Ultra Mini",
+   "femme/enfant · Jordan · Air Jordan 3 \"Spring is in the Air\"",
+   "hors marques · 1017 ALYX 9SM · Longsleeve Curpo Shirt with Eyelets Apparel",
+   "hors marques · CLOT · Corduroy Hooded Shirt (Beige)",
+   "hors marques · 247 · 247 DNA Seamless Shorts - Titanium",
+   "hors marques · The Attico · The Attico Cheope Mule - Degrade Blue",
+   "hors marques · Wax London · Didcot - Blue Double-Weave Seersucker Short-Sleeve Shirt",
+   "hors marques · Merz b. Schwanen · Merz b. Schwanen Relaxed Fit Cotton Pyjama Top: Striped Chambray",
+   "hors marques · KEEN · All Gender UNEEK PLT Mary Jane Sneaker  |  Black Smooth Lea"
   ]
  }
 }
