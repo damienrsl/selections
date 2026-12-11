@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-11T08:40:09",
- "n_actifs": 2046,
- "n_total": 3323,
+ "maj": "2026-12-11T09:40:11",
+ "n_actifs": 2050,
+ "n_total": 3326,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,8 +10,8 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 125,
-  "nike_total_site": 1272,
+  "nike": 124,
+  "nike_total_site": 1271,
   "footshop": 0,
   "4elementos.com": 200,
   "4elementos.com_total": 438,
@@ -25,14 +25,14 @@
   "smi_shopify_stadiumgoods.com": 14,
   "smi_shopify_thedoublef.com": 7,
   "smi_shopify_thejacketmaker.com": 6,
-  "nuit_carhartt.com": 109,
+  "nuit_carhartt.com": 108,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
   "nuit_footlocker.fr": 96,
   "nuit_footpatrol.fr": 242,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
-  "snipes.com_total": 1486,
+  "snipes.com_total": 1472,
   "solebox.com": 400,
   "solebox.com_total": 2831,
   "scrap_revendeurs": 10,
@@ -41,8 +41,7 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5830 → 3323 (1457 hors marques, 1050 femme/enfant)",
-  "Liens SMI créés en fin de passage : 0/3",
+  "Filtre marques du cœur + homme/unisexe : 5828 → 3326 (1454 hors marques, 1048 femme/enfant)",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -261,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5830,
-  "hors_marques": 1457,
-  "femme_enfant": 1050,
-  "apres": 3323,
+  "avant": 5828,
+  "hors_marques": 1454,
+  "femme_enfant": 1048,
+  "apres": 3326,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · adidas · adidas Handball Spezial - Femme Chaussures",
-   "femme/enfant · adidas Originals · Campus Bold",
-   "hors marques · Billionaire Boys Club · Diamonds & Dollars Oversized SS Denim Shirt Apparel",
-   "hors marques · Guess USA · Two Tone Hooded Sweatshirt Red",
-   "hors marques · 247 · 247 Technical Cargo Pant - Terrain",
-   "hors marques · MP5 · Calot Cream / Silver",
-   "hors marques · CLAE · DAVIS",
-   "hors marques · 2100 GAZEX · Merci x Caramel - Housse De Couette En Gaze De Coton - Blanc De Meudon",
-   "hors marques · KEEN · Men's Hike More Hoodie  |  Blue Spruce"
+   "femme/enfant · Asics · Asics GEL-NYC - Femme Chaussures",
+   "femme/enfant · True Religion · Wide Belt Joey Low Rise Short Flap",
+   "femme/enfant · adidas Originals · x Caroline Hu Edison Chen Wmns Taekwondo Ballet Sneaker",
+   "femme/enfant · Guess USA · Women's Bra Top Pink Agave",
+   "hors marques · OperaSport ApS · Jessy Top",
+   "hors marques · Bricks and Wood · Coffe Heavy Knit Beanie",
+   "femme/enfant · KUNDO · K-40 Vega Diamond Band Ring",
+   "hors marques · Merci · Merci - Housse Canapé Convertible - Bleu Pétrole",
+   "femme/enfant · KEEN · Women's Koven Waterproof Shoe  |  Magnet/Violet Quartz"
   ]
  }
 }
