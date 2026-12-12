@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-12T22:47:39",
- "n_actifs": 1599,
- "n_total": 2872,
+ "maj": "2026-12-12T23:52:50",
+ "n_actifs": 1240,
+ "n_total": 2513,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -29,10 +29,8 @@
   "nuit_footlocker.fr": 0,
   "nuit_footpatrol.fr": 246,
   "nuit_sizeofficial.fr": 400,
-  "snipes.com": 400,
-  "snipes.com_total": 4421,
-  "solebox.com": 400,
-  "solebox.com_total": 2862,
+  "snipes.com": 0,
+  "solebox.com": 0,
   "scrap_revendeurs": 10,
   "tout_scrap": 2500,
   "tout_boutiques": 76
@@ -42,7 +40,9 @@
   "Nike : ssh: connect to host 5.223.39.238 port 22: Network is unreachable\nConnection closed by UNKNOWN port 65535",
   "Footshop/Diggeur : <urlopen error [Errno 8] nodename nor servname provided, or not known>",
   "4 Elementos : ssh: connect to host 5.223.39.238 port 22: Network is unreachable\nConnection closed by UNKNOWN port 65535",
-  "Filtre marques du cœur + homme/unisexe : 5237 → 2872 (1423 hors marques, 942 femme/enfant)",
+  "Snipes (flux Awin) : <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+  "solebox (flux Awin) : <urlopen error [Errno 8] nodename nor servname provided, or not known>",
+  "Filtre marques du cœur + homme/unisexe : 4437 → 2513 (1221 hors marques, 703 femme/enfant)",
   "Liens SMI créés en fin de passage : 0/1",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
@@ -251,28 +251,26 @@
   "Reebok FR",
   "Size Official",
   "Sneakersnstuff",
-  "Snipes",
   "Stadium Goods FR",
   "The DoubleF",
-  "The Jacket Maker",
-  "solebox"
+  "The Jacket Maker"
  ],
  "filtres": {
-  "avant": 5237,
-  "hors_marques": 1423,
-  "femme_enfant": 942,
-  "apres": 2872,
+  "avant": 4437,
+  "hors_marques": 1221,
+  "femme_enfant": 703,
+  "apres": 2513,
   "exemples_retires": [
    "femme/enfant · Carhartt · Veste isolée décontractée Carhartt Montana",
-   "hors marques · Sergio Tacchini · Sergio Tacchini Cave Sweater",
-   "hors marques · Another Cotton Lab · Adults Only T-Shirt",
-   "hors marques · Opening Ceremony · TD 4 Boxes Print Reg. T-Shirt black multicolor Apparel",
-   "hors marques · Lems Shoes · Men's Breck Boot Waterproof",
-   "hors marques · Stan Ray · Big Job Short (Lite Blue Denim)",
-   "hors marques · S.W.C · PEARL S-STRIKE SUEDE LIGHT GREY-WHITE",
-   "hors marques · Stan Ray · Wide 5 (Cosmic Purple Twill)",
-   "hors marques · Boglioli · Boglioli Tropical Wool Travel Trousers: Navy",
-   "femme/enfant · KEEN · Women's UNEEK Sneaker  |  Lily Pad/Peach Fuzz"
+   "femme/enfant · adidas · adidas Originals Superstar ST Women's",
+   "hors marques · 27 · ASICS Ub13-S Gel-SD-Lyte (Kelp Sage)",
+   "hors marques · OAMC Peacemaker · Men's Leaf Double Layer Boxy T-Shirt Snow White",
+   "hors marques · CALIFORNIA CUSTOM CAPS · HARDCORE CAP",
+   "hors marques · S.W.C · PRO-CUP 01 S-STRIKE LEATHER WHITE-BLACK",
+   "femme/enfant · NUDE PROJECT · Typa Day Shorts Marshmallow",
+   "hors marques · Flea-T · Flea-T T-Shirt Plain Royal",
+   "hors marques · Garmont Outdoor · CHRONO LOW GTX®",
+   "hors marques · NULL · MICHIGAN WOLVERINES BRRR ROSCOE MESH '47 HITCH"
   ]
  }
 }
