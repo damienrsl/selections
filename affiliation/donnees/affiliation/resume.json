@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-12T11:40:07",
- "n_actifs": 2030,
- "n_total": 3304,
+ "maj": "2026-12-12T14:41:03",
+ "n_actifs": 1841,
+ "n_total": 3115,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,11 +10,10 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 121,
-  "nike_total_site": 1259,
+  "nike": 122,
+  "nike_total_site": 1263,
   "footshop": 0,
-  "4elementos.com": 200,
-  "4elementos.com_total": 438,
+  "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -28,11 +27,11 @@
   "nuit_carhartt.com": 106,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 96,
+  "nuit_footlocker.fr": 0,
   "nuit_footpatrol.fr": 246,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
-  "snipes.com_total": 4453,
+  "snipes.com_total": 4435,
   "solebox.com": 400,
   "solebox.com_total": 2849,
   "scrap_revendeurs": 10,
@@ -41,8 +40,9 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5827 → 3304 (1476 hors marques, 1047 femme/enfant)",
-  "Liens SMI créés en fin de passage : 0/22",
+  "4 Elementos : Connection timed out during banner exchange\nConnection to UNKNOWN port 65535 timed out",
+  "Filtre marques du cœur + homme/unisexe : 5532 → 3115 (1424 hors marques, 993 femme/enfant)",
+  "Liens SMI créés en fin de passage : 0/1",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -236,11 +236,9 @@
   }
  ],
  "revendeurs_actifs": [
-  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
-  "Foot Locker",
   "Footpatrol",
   "Grifo210",
   "Kappa",
@@ -261,21 +259,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5827,
-  "hors_marques": 1476,
-  "femme_enfant": 1047,
-  "apres": 3304,
+  "avant": 5532,
+  "hors_marques": 1424,
+  "femme_enfant": 993,
+  "apres": 3115,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Nike · Nike Air Max 90 - Femme Chaussures",
-   "hors marques · Halo · Division Shorts",
-   "hors marques · Marni · Jacket Apparel",
-   "femme/enfant · Nike · Women's Mid-Rise Pleated Skirt Chalk",
-   "hors marques · Aries · Aries Aged Temple Camo Sweat - Desert",
-   "hors marques · MP5 · Calot Black / Black",
-   "hors marques · CLAE · MONROE VENICE",
-   "hors marques · 2100 GAZEX · Merci x Caramel - Housse De Couette En Gaze De Coton - Blanc De Meudon",
-   "hors marques · KEEN · Men's Koven Waterproof Hiking Boot  |  Bison/Mars Red"
+   "femme/enfant · New Balance · New Balance 2002 'Refined Future' - size? exclusive Women's",
+   "femme/enfant · ASICS SportStyle · GEL Kinetic Fluent",
+   "hors marques · 032c · Team Cargo Shorts Apparel",
+   "hors marques · CLOT · Quilted Chinese Jacket (Olive)",
+   "femme/enfant · Adidas · Adidas Japan W *Leo*",
+   "hors marques · S.W.C · CASSON S-STRIKE LEATHER SUEDE WHITE",
+   "hors marques · Merz b. Schwanen · Merz b. Schwanen 346 Sweatshirt Army",
+   "hors marques · Moonstar · Moonstar SLOC Canvas Chukka Boot: Beige",
+   "hors marques · KEEN · All Gender UNEEK PLT Mary Jane Sneaker  |  Birch Smooth Lea"
   ]
  }
 }
