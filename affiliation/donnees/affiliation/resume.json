@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-13T10:40:04",
- "n_actifs": 2037,
- "n_total": 3308,
+ "maj": "2026-12-13T11:40:23",
+ "n_actifs": 2042,
+ "n_total": 3313,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,7 +10,7 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 122,
+  "nike": 119,
   "nike_total_site": 1253,
   "footshop": 0,
   "4elementos.com": 200,
@@ -41,8 +41,8 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5825 → 3308 (1473 hors marques, 1044 femme/enfant)",
-  "Liens SMI créés en fin de passage : 0/16",
+  "Filtre marques du cœur + homme/unisexe : 5822 → 3313 (1466 hors marques, 1043 femme/enfant)",
+  "Liens SMI créés en fin de passage : 0/1",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -261,21 +261,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5825,
-  "hors_marques": 1473,
-  "femme_enfant": 1044,
-  "apres": 3308,
+  "avant": 5822,
+  "hors_marques": 1466,
+  "femme_enfant": 1043,
+  "apres": 3313,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · adidas · adidas Samba OG - Femme Chaussures",
-   "femme/enfant · True Religion · Wide Belt Joey Low Rise Short Flap",
-   "femme/enfant · Carhartt WIP · Marvin Skirt Apparel",
-   "hors marques · OAMC Peacemaker · Men's Long Liner Ice Flow",
-   "hors marques · Aries · Aries Aged Temple Camo Sweatshort - Desert",
-   "hors marques · MP5 · Calot Black / Black",
-   "femme/enfant · Nude Project · Rally Tee",
+   "femme/enfant · On · On Cloudtilt Remix - Femme Chaussures",
+   "femme/enfant · Felicious · Washed cropped Sweat Jacket",
+   "hors marques · Billionaire Boys Club · Diamonds & Dollars Oversized SS Denim Shirt Apparel",
+   "femme/enfant · Guess USA · Women's Crackle Denim Dress Dark Brown Earth",
+   "hors marques · Phingerin · Phingerin Checker Web Skipper Polo - Brown",
+   "hors marques · MP5 · Calot Black / Silver",
+   "hors marques · CLAE · MONROE VENICE",
    "hors marques · 2100 GAZEX · Merci x Caramel - Housse De Couette En Gaze De Coton - Rose De Bagatelle",
-   "hors marques · KEEN · Men's PNW Hoodie  |  Black"
+   "hors marques · KEEN · Men's PNW Hoodie  |  Olivine"
   ]
  }
 }
