@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-13T19:40:19",
- "n_actifs": 2079,
- "n_total": 3350,
+ "maj": "2026-12-13T20:40:23",
+ "n_actifs": 2056,
+ "n_total": 3327,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,8 +10,8 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 126,
-  "nike_total_site": 1252,
+  "nike": 125,
+  "nike_total_site": 1251,
   "footshop": 0,
   "4elementos.com": 200,
   "4elementos.com_total": 423,
@@ -28,8 +28,8 @@
   "nuit_carhartt.com": 103,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 140,
-  "nuit_footpatrol.fr": 217,
+  "nuit_footlocker.fr": 48,
+  "nuit_footpatrol.fr": 242,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
   "snipes.com_total": 4313,
@@ -41,8 +41,8 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5844 → 3350 (1464 hors marques, 1030 femme/enfant)",
-  "Liens SMI créés en fin de passage : 0/39",
+  "Filtre marques du cœur + homme/unisexe : 5776 → 3327 (1467 hors marques, 982 femme/enfant)",
+  "Liens SMI créés en fin de passage : 0/36",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -261,20 +261,20 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5844,
-  "hors_marques": 1464,
-  "femme_enfant": 1030,
-  "apres": 3350,
+  "avant": 5776,
+  "hors_marques": 1467,
+  "femme_enfant": 982,
+  "apres": 3327,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Asics · Asics GEL-NYC - Femme Chaussures",
-   "femme/enfant · Karl Kani · Prime Runner 2 Enfants",
-   "femme/enfant · adidas Originals · Wmns Samba LT \"Black Cow Print\" Sneaker",
-   "hors marques · Kiko Kostadinov · Kiko Kostadinov Inex Cardigan Almond / Purple / Ivory",
-   "hors marques · MSFTSrep · Gilet Uomo/workwear Vest 85",
-   "hors marques · CDG Play · CT70 Hi Big Heart Beige",
-   "femme/enfant · lemontsaintmichel.fr · GIGI – CARDIGAN",
-   "hors marques · Merci · Merci - Housse Canapé Convertible - Bleu Pétrole",
+   "hors marques · Kickers · x A-COLD-WALL* Kick Hi",
+   "hors marques · Karl Kani · 89 2K Tongue Tape",
+   "hors marques · UNDERCOVER · Pants Apparel",
+   "femme/enfant · adidas · Camiseta adidas Equipment  Women's T-Shirt para hombre",
+   "femme/enfant · Adidas · Adidas Taekwondo Mei Ballet W",
+   "hors marques · KINRADEN · Unity ring",
+   "hors marques · Wax London · Naples - Light Blue Mini Geometric Knitted Polo",
+   "hors marques · Trunk · Trunk Dufour Suede Chukka Boot: Beige",
    "femme/enfant · KEEN · Women's Koven Waterproof Boot  |  Chipmunk/Violet Quartz"
   ]
  }
