@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-13T16:42:06",
- "n_actifs": 2046,
- "n_total": 3318,
+ "maj": "2026-12-13T09:40:07",
+ "n_actifs": 2047,
+ "n_total": 3319,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,8 +10,8 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 119,
-  "nike_total_site": 1254,
+  "nike": 120,
+  "nike_total_site": 1253,
   "footshop": 0,
   "4elementos.com": 200,
   "4elementos.com_total": 423,
@@ -41,7 +41,7 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5928 → 3318 (1463 hors marques, 1147 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5929 → 3319 (1463 hors marques, 1147 femme/enfant)",
   "Liens SMI créés en fin de passage : 0/1",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
@@ -261,10 +261,10 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5928,
+  "avant": 5929,
   "hors_marques": 1463,
   "femme_enfant": 1147,
-  "apres": 3318,
+  "apres": 3319,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
    "femme/enfant · New Balance · New Balance Fresh Foam Trainer - Femme Chaussures",
