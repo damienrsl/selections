@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-13T14:47:59",
- "n_actifs": 1473,
- "n_total": 2744,
+ "maj": "2026-12-13T19:40:19",
+ "n_actifs": 2079,
+ "n_total": 3350,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -9,10 +9,12 @@
  },
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
-  "uniqlo": 0,
-  "nike": 0,
+  "uniqlo": 172,
+  "nike": 126,
+  "nike_total_site": 1252,
   "footshop": 0,
-  "4elementos.com": 0,
+  "4elementos.com": 200,
+  "4elementos.com_total": 423,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -29,7 +31,8 @@
   "nuit_footlocker.fr": 140,
   "nuit_footpatrol.fr": 217,
   "nuit_sizeofficial.fr": 400,
-  "snipes.com": 0,
+  "snipes.com": 400,
+  "snipes.com_total": 4313,
   "solebox.com": 400,
   "solebox.com_total": 2829,
   "scrap_revendeurs": 10,
@@ -37,12 +40,8 @@
   "tout_boutiques": 76
  },
  "notes": [
-  "Uniqlo : Connection timed out during banner exchange\nConnection to UNKNOWN port 65535 timed out",
-  "Nike : Connection timed out during banner exchange\nConnection to UNKNOWN port 65535 timed out",
-  "Footshop/Diggeur : The read operation timed out",
-  "4 Elementos : Connection timed out during banner exchange\nConnection to UNKNOWN port 65535 timed out",
-  "Snipes (flux Awin) : The read operation timed out",
-  "Filtre marques du cœur + homme/unisexe : 4946 → 2744 (1357 hors marques, 845 femme/enfant)",
+  "Nike : HTTP Error 400: Bad Request",
+  "Filtre marques du cœur + homme/unisexe : 5844 → 3350 (1464 hors marques, 1030 femme/enfant)",
   "Liens SMI créés en fin de passage : 0/39",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
@@ -237,6 +236,7 @@
   }
  ],
  "revendeurs_actifs": [
+  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -247,32 +247,35 @@
   "Michele Franzese Moda",
   "Mous",
   "New Era Cap FR",
+  "Nike",
   "Padel Market",
   "Reebok",
   "Reebok FR",
   "Size Official",
   "Sneakersnstuff",
+  "Snipes",
   "Stadium Goods FR",
   "The DoubleF",
   "The Jacket Maker",
+  "Uniqlo",
   "solebox"
  ],
  "filtres": {
-  "avant": 4946,
-  "hors_marques": 1357,
-  "femme_enfant": 845,
-  "apres": 2744,
+  "avant": 5844,
+  "hors_marques": 1464,
+  "femme_enfant": 1030,
+  "apres": 3350,
   "exemples_retires": [
-   "femme/enfant · Carhartt · Veste isolée décontractée Carhartt Montana",
-   "femme/enfant · adidas · adidas Originals Japan Lux Women's",
-   "hors marques · Billionaire Boys Club · Diamond Script Logo T-Shirt Apparel",
-   "femme/enfant · Nike · Nike WMNS Total 90 (Black/Coconut Milk-Gum Dark Brown)",
-   "hors marques · Wild Things · Wild Things Men's Base Shorts - Orange",
-   "femme/enfant · Carhartt WIP · W Pierce Pant Straight",
-   "hors marques · PALLADIUM-US · 74474-116-M | PAMPA LT+ LO XPLR WP+ | STAR WHITE",
-   "hors marques · lemontsaintmichel.fr · CRAZY – VAREUSE",
-   "femme/enfant · Womens Pants · W's Brooks Pant",
-   "hors marques · PALLADIUM-US · 95982-377-M | PAMPA HI ZIP WL | DUSKY GREEN"
+   "femme/enfant · Uniqlo · Legging en polaire",
+   "femme/enfant · Asics · Asics GEL-NYC - Femme Chaussures",
+   "femme/enfant · Karl Kani · Prime Runner 2 Enfants",
+   "femme/enfant · adidas Originals · Wmns Samba LT \"Black Cow Print\" Sneaker",
+   "hors marques · Kiko Kostadinov · Kiko Kostadinov Inex Cardigan Almond / Purple / Ivory",
+   "hors marques · MSFTSrep · Gilet Uomo/workwear Vest 85",
+   "hors marques · CDG Play · CT70 Hi Big Heart Beige",
+   "femme/enfant · lemontsaintmichel.fr · GIGI – CARDIGAN",
+   "hors marques · Merci · Merci - Housse Canapé Convertible - Bleu Pétrole",
+   "femme/enfant · KEEN · Women's Koven Waterproof Boot  |  Chipmunk/Violet Quartz"
   ]
  }
 }
