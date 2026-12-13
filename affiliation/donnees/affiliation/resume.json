@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-13T20:40:23",
- "n_actifs": 2056,
- "n_total": 3327,
+ "maj": "2026-12-13T21:40:23",
+ "n_actifs": 2054,
+ "n_total": 3325,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -28,7 +28,7 @@
   "nuit_carhartt.com": 103,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 48,
+  "nuit_footlocker.fr": 96,
   "nuit_footpatrol.fr": 242,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
@@ -41,8 +41,8 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5776 → 3327 (1467 hors marques, 982 femme/enfant)",
-  "Liens SMI créés en fin de passage : 0/36",
+  "Filtre marques du cœur + homme/unisexe : 5824 → 3325 (1469 hors marques, 1030 femme/enfant)",
+  "Liens SMI créés en fin de passage : 0/37",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -261,21 +261,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5776,
-  "hors_marques": 1467,
-  "femme_enfant": 982,
-  "apres": 3327,
+  "avant": 5824,
+  "hors_marques": 1469,
+  "femme_enfant": 1030,
+  "apres": 3325,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "hors marques · Kickers · x A-COLD-WALL* Kick Hi",
-   "hors marques · Karl Kani · 89 2K Tongue Tape",
-   "hors marques · UNDERCOVER · Pants Apparel",
-   "femme/enfant · adidas · Camiseta adidas Equipment  Women's T-Shirt para hombre",
-   "femme/enfant · Adidas · Adidas Taekwondo Mei Ballet W",
-   "hors marques · KINRADEN · Unity ring",
-   "hors marques · Wax London · Naples - Light Blue Mini Geometric Knitted Polo",
-   "hors marques · Trunk · Trunk Dufour Suede Chukka Boot: Beige",
-   "femme/enfant · KEEN · Women's Koven Waterproof Boot  |  Chipmunk/Violet Quartz"
+   "femme/enfant · On · On Cloud 6 - Femme Chaussures",
+   "femme/enfant · adidas Originals · Taekwondo Lace",
+   "femme/enfant · adidas Originals · x Caroline Hu Edison Chen Wmns Taekwondo Ballet Sneaker",
+   "hors marques · Brain Dead · Brooks Brothers California Pleated Corduroy Trousers Midnight Blue",
+   "hors marques · DALA · DALA Alley Jean - Salt",
+   "femme/enfant · Adidas · Campus 00s W Crystal White / Core Black / Off White",
+   "femme/enfant · Brixton · Porto Straw Fedora - Natural",
+   "hors marques · 2100 GAZEX · Merci x Caramel - Housse De Couette En Gaze De Coton - Blanc De Meudon",
+   "hors marques · KEEN · Men's PNW Hoodie  |  Black"
   ]
  }
 }
