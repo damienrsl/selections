@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-14T17:40:24",
- "n_actifs": 2055,
- "n_total": 3331,
+ "maj": "2026-12-14T18:40:18",
+ "n_actifs": 2063,
+ "n_total": 3339,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,10 +11,10 @@
  "sources": {
   "uniqlo": 172,
   "nike": 122,
-  "nike_total_site": 1262,
+  "nike_total_site": 1261,
   "footshop": 0,
   "4elementos.com": 200,
-  "4elementos.com_total": 423,
+  "4elementos.com_total": 424,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -28,7 +28,7 @@
   "nuit_carhartt.com": 108,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 192,
+  "nuit_footlocker.fr": 102,
   "nuit_footpatrol.fr": 239,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
@@ -41,7 +41,7 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5919 → 3331 (1464 hors marques, 1124 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5829 → 3339 (1463 hors marques, 1027 femme/enfant)",
   "Liens SMI créés en fin de passage : 0/50",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
@@ -261,21 +261,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5919,
-  "hors_marques": 1464,
-  "femme_enfant": 1124,
-  "apres": 3331,
+  "avant": 5829,
+  "hors_marques": 1463,
+  "femme_enfant": 1027,
+  "apres": 3339,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · adidas · adidas Samba Jane - Femme Chaussures",
-   "hors marques · Alte Systems · Alte Systems Sac à bandoulière Assemble",
-   "femme/enfant · Autry · Wmns Medalist Low Sneaker",
-   "hors marques · Han Kjobenhavn · Garden Shirt",
-   "hors marques · SS24 · Embroidered Initial Overshirt - Black",
-   "hors marques · Deus Ex Machina · Hear & Now Stripe Pant - Gravel Grey",
-   "hors marques · Houston · Houston Mesh Cotton (U.S. Army Air Force) Print T-Shirt Off White",
-   "hors marques · RIER · Rier Denim Trousers Anthracite",
-   "hors marques · NULL · PHILADELPHIA PHILLIES UNDER BAR '47 FOUNDATION TEE"
+   "femme/enfant · Nike · Nike P-6000 - Femme Chaussures",
+   "hors marques · Karl Kani · Cursive Varsity Crochet Boxy T-Shirt",
+   "femme/enfant · adidas Originals · Wmns Paris Sneaker",
+   "hors marques · PUMA · PUMA Mostro Camo Black / Cast Iron",
+   "hors marques · Rhodolirion · RhodolirioN Strings Pants - Olive",
+   "femme/enfant · Jordan · Jordan WMNS Air Jordan 2 Retro - Off Noir / Sky J Mauve / Guava",
+   "hors marques · Wax London · Sam - Bottle Green Textured Waffle Shorts",
+   "hors marques · Doppiaa · Doppiaa Aalghero Moleskin Pleated Trousers: Navy",
+   "hors marques · KEEN · All Gender UNEEK PLT Mary Jane Sneaker  |  Black Smooth Lea"
   ]
  }
 }
