@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-14T15:40:24",
- "n_actifs": 2052,
- "n_total": 3328,
+ "maj": "2026-12-14T16:40:24",
+ "n_actifs": 2053,
+ "n_total": 3329,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,8 +10,8 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 120,
-  "nike_total_site": 1261,
+  "nike": 122,
+  "nike_total_site": 1259,
   "footshop": 0,
   "4elementos.com": 200,
   "4elementos.com_total": 423,
@@ -28,8 +28,8 @@
   "nuit_carhartt.com": 108,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 96,
-  "nuit_footpatrol.fr": 239,
+  "nuit_footlocker.fr": 192,
+  "nuit_footpatrol.fr": 238,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
   "snipes.com_total": 1389,
@@ -41,8 +41,8 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5821 → 3328 (1465 hors marques, 1028 femme/enfant)",
-  "Liens SMI créés en fin de passage : 0/45",
+  "Filtre marques du cœur + homme/unisexe : 5918 → 3329 (1465 hors marques, 1124 femme/enfant)",
+  "Liens SMI créés en fin de passage : 0/48",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -261,21 +261,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5821,
+  "avant": 5918,
   "hors_marques": 1465,
-  "femme_enfant": 1028,
-  "apres": 3328,
+  "femme_enfant": 1124,
+  "apres": 3329,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Nike · Nike P-6000 - Femme Chaussures",
-   "femme/enfant · Karl Kani · Prime Runner 2 Enfants",
-   "femme/enfant · adidas Originals · Wmns Adistar Control 5 Sneaker",
-   "hors marques · PUMA · PUMA Mostro Fey Launch Cool Weather / Puma Black",
-   "femme/enfant · Adidas · Adidas Taekwondo Mei Elite W",
-   "hors marques · CDG Play · CT70 Hi Big Heart Blue",
-   "hors marques · Wax London · Naples - Grey Marl Diamond Stripe Knitted Polo",
-   "hors marques · Trunk · Trunk Duke Cotton 5 Pocket Trousers: Navy",
-   "femme/enfant · KEEN · Women's Koven Waterproof Shoe  |  Magnet/Violet Quartz"
+   "femme/enfant · adidas · adidas Samba Jane - Femme Chaussures",
+   "femme/enfant · ASICS · ASICS GEL-CUMULUS 16 Femme",
+   "hors marques · Daily Paper · Monogram Relaxed Shorts Apparel",
+   "femme/enfant · adidas · Bralette",
+   "hors marques · 247 · 247 Panelled Insulated Jacket - Steel",
+   "hors marques · Pyrenex · Sweat matelassé Frida Crepuscule",
+   "hors marques · Houston · Houston Mesh Cotton (U.S. Army Air Force) Print T-Shirt Navy",
+   "femme/enfant · RIER · Rier Fleece Wrap Skirt Camoscio",
+   "hors marques · NULL · PHILADELPHIA PHILLIES HEATER '47 FOUNDATION TEE"
   ]
  }
 }
