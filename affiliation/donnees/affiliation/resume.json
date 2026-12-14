@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-13T23:11:33",
- "n_actifs": 1491,
- "n_total": 2762,
+ "maj": "2026-12-14T07:40:24",
+ "n_actifs": 2090,
+ "n_total": 3361,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -9,10 +9,12 @@
  },
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
-  "uniqlo": 0,
-  "nike": 0,
+  "uniqlo": 172,
+  "nike": 124,
+  "nike_total_site": 1251,
   "footshop": 0,
-  "4elementos.com": 0,
+  "4elementos.com": 200,
+  "4elementos.com_total": 424,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -26,22 +28,20 @@
   "nuit_carhartt.com": 103,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 96,
-  "nuit_footpatrol.fr": 240,
+  "nuit_footlocker.fr": 138,
+  "nuit_footpatrol.fr": 241,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
   "snipes.com_total": 4259,
-  "solebox.com": 0,
+  "solebox.com": 400,
+  "solebox.com_total": 2814,
   "scrap_revendeurs": 10,
   "tout_scrap": 2500,
   "tout_boutiques": 76
  },
  "notes": [
-  "Uniqlo : Command '['/Users/damienroussel/.local/share/damienprime/cerveau/ssh', 'cat ~/bf-quotidien/uniqlo-boutique.json']' timed out after 240 seconds",
-  "Nike : Connection reset by 5.223.39.238 port 22\nConnection closed by UNKNOWN port 65535",
-  "4 Elementos : Expecting value: line 1 column 1 (char 0)",
-  "solebox (flux Awin) : <urlopen error [Errno 60] Operation timed out>",
-  "Filtre marques du cœur + homme/unisexe : 4925 → 2762 (1300 hors marques, 863 femme/enfant)",
+  "Nike : HTTP Error 400: Bad Request",
+  "Filtre marques du cœur + homme/unisexe : 5864 → 3361 (1469 hors marques, 1034 femme/enfant)",
   "Liens SMI créés en fin de passage : 0/36",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
@@ -236,6 +236,7 @@
   }
  ],
  "revendeurs_actifs": [
+  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -246,6 +247,7 @@
   "Michele Franzese Moda",
   "Mous",
   "New Era Cap FR",
+  "Nike",
   "Padel Market",
   "Reebok",
   "Reebok FR",
@@ -254,24 +256,26 @@
   "Snipes",
   "Stadium Goods FR",
   "The DoubleF",
-  "The Jacket Maker"
+  "The Jacket Maker",
+  "Uniqlo",
+  "solebox"
  ],
  "filtres": {
-  "avant": 4925,
-  "hors_marques": 1300,
-  "femme_enfant": 863,
-  "apres": 2762,
+  "avant": 5864,
+  "hors_marques": 1469,
+  "femme_enfant": 1034,
+  "apres": 3361,
   "exemples_retires": [
-   "femme/enfant · Carhartt · Veste isolée décontractée Carhartt Montana",
-   "femme/enfant · UGG · UGG Micro Boot Femme",
-   "hors marques · Karl Kani · Jeans Distressed Denim Jorts",
-   "femme/enfant · Nike · Women's Mid-Rise Pleated Skirt Chalk",
-   "hors marques · 247 · 247 Panelled Insulated Jacket - Steel",
-   "hors marques · Origin Knitwear · Origin Seamless Crew Jumper",
-   "hors marques · PALLADIUM-US · 98578-260-M | REVOLT SANDAL MONO | SAND",
-   "hors marques · Lems Shoes · Men's Kourt Grip",
-   "hors marques · Sale · Natural Dyed Jam Short",
-   "femme/enfant · Twojeys · Summer Kids Ring"
+   "femme/enfant · Uniqlo · Legging en polaire",
+   "femme/enfant · Asics · Asics GEL-NYC - Femme Chaussures",
+   "femme/enfant · adidas Originals · Taekwondo Lace",
+   "femme/enfant · Autry · Wmns Reelwind Low Sneaker",
+   "hors marques · Brain Dead · Brooks Brothers California Pleated Corduroy Trousers Midnight Blue",
+   "hors marques · Dsquared2 · Trunk Tri-pack 100 White",
+   "hors marques · Soulland · Cara Puffer Jacket",
+   "femme/enfant · KUNDO · K- 56 Eta Raw Uncut Diamond Ring",
+   "hors marques · 2100 GAZEX · Merci x Caramel - Drap-Housse En Gaze De Coton - Vert 77 Rue De Varenne",
+   "femme/enfant · KEEN · Women's Koven Waterproof Boot  |  Chipmunk/Violet Quartz"
   ]
  }
 }
