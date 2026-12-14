@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-14T21:40:24",
- "n_actifs": 2057,
- "n_total": 3331,
+ "maj": "2026-12-14T22:40:33",
+ "n_actifs": 2055,
+ "n_total": 3329,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,8 +10,8 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 122,
-  "nike_total_site": 1255,
+  "nike": 120,
+  "nike_total_site": 1252,
   "footshop": 0,
   "4elementos.com": 200,
   "4elementos.com_total": 425,
@@ -41,7 +41,7 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5869 → 3331 (1466 hors marques, 1072 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5867 → 3329 (1466 hors marques, 1072 femme/enfant)",
   "Liens SMI créés en fin de passage : 0/50",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
@@ -261,10 +261,10 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5869,
+  "avant": 5867,
   "hors_marques": 1466,
   "femme_enfant": 1072,
-  "apres": 3331,
+  "apres": 3329,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
    "femme/enfant · Nike · Nike Pegasus Premium - Femme Chaussures",
