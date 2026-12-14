@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-14T09:40:23",
- "n_actifs": 2049,
- "n_total": 3320,
+ "maj": "2026-12-14T10:40:23",
+ "n_actifs": 2026,
+ "n_total": 3297,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,7 +11,7 @@
  "sources": {
   "uniqlo": 172,
   "nike": 124,
-  "nike_total_site": 1241,
+  "nike_total_site": 1262,
   "footshop": 0,
   "4elementos.com": 200,
   "4elementos.com_total": 424,
@@ -41,8 +41,8 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5823 → 3320 (1471 hors marques, 1032 femme/enfant)",
-  "Liens SMI créés en fin de passage : 0/41",
+  "Filtre marques du cœur + homme/unisexe : 5823 → 3297 (1492 hors marques, 1034 femme/enfant)",
+  "Liens SMI créés en fin de passage : 0/53",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -262,20 +262,20 @@
  ],
  "filtres": {
   "avant": 5823,
-  "hors_marques": 1471,
-  "femme_enfant": 1032,
-  "apres": 3320,
+  "hors_marques": 1492,
+  "femme_enfant": 1034,
+  "apres": 3297,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · On · On Cloud 6 - Femme Chaussures",
-   "femme/enfant · adidas Originals · Taekwondo Lace",
-   "femme/enfant · Autry · Wmns Reelwind Low Sneaker",
-   "hors marques · Brain Dead · Brooks Brothers California Pleated Corduroy Trousers Midnight Blue",
-   "hors marques · Dsquared2 · Trunk Tri-pack 100 White",
-   "hors marques · Soulland · Cara Puffer Jacket",
-   "femme/enfant · KUNDO · K- 56 Eta Raw Uncut Diamond Ring",
-   "hors marques · 2100 GAZEX · Merci x Caramel - Drap-Housse En Gaze De Coton - Vert 77 Rue De Varenne",
-   "femme/enfant · KEEN · Women's Koven Waterproof Boot  |  Chipmunk/Violet Quartz"
+   "femme/enfant · Nike · Nike P-6000 - Femme Chaussures",
+   "femme/enfant · adidas Originals · Megaride O1",
+   "hors marques · Crocs · Trailbreak 2 Tech Boot",
+   "hors marques · Aries · Scarf Print Pijama Pants Multicolor",
+   "hors marques · Aries · Mohair Cable Stripe Sweater Multicolor",
+   "hors marques · Libertine - Libertine · Babylon Blue Stripe",
+   "femme/enfant · Nude Project · Rally Mesh Long-Sleeve Tee Red",
+   "hors marques · Momoni · Momoni - Pantalon Jacques - Beige",
+   "hors marques · KEEN · Men's PNW Hoodie  |  Black"
   ]
  }
 }
