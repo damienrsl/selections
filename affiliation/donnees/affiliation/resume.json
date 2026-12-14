@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-14T14:40:24",
+ "maj": "2026-12-14T15:40:24",
  "n_actifs": 2052,
  "n_total": 3328,
  "n_tout": 2500,
@@ -28,7 +28,7 @@
   "nuit_carhartt.com": 108,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 48,
+  "nuit_footlocker.fr": 96,
   "nuit_footpatrol.fr": 239,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
@@ -41,8 +41,8 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5773 → 3328 (1465 hors marques, 980 femme/enfant)",
-  "Liens SMI créés en fin de passage : 0/43",
+  "Filtre marques du cœur + homme/unisexe : 5821 → 3328 (1465 hors marques, 1028 femme/enfant)",
+  "Liens SMI créés en fin de passage : 0/45",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -261,21 +261,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5773,
+  "avant": 5821,
   "hors_marques": 1465,
-  "femme_enfant": 980,
+  "femme_enfant": 1028,
   "apres": 3328,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · adidas · adidas Originals Samba OG Women's",
-   "hors marques · Urban Classics · Fluffy Fleece Hoodjacket",
-   "hors marques · Sunnei · Quilted Nylon Reversible Jacket Apparel",
-   "hors marques · Soulland · Margaret pants",
-   "femme/enfant · Adidas · Adidas Taekwondo Mei W",
-   "hors marques · 771 ABRAMS & CHRONICLE · Smithstreet - Livre 1000 Deadstock Sneakers",
-   "femme/enfant · tentree · Women's Mini Mystery Box (3 Items)",
-   "hors marques · Trunk · Trunk Trebeck Merino Half Zip Sweater: Charcoal",
-   "hors marques · KEEN · All Gender UNEEK PLT Mary Jane Sneaker  |  Black Smooth Lea"
+   "femme/enfant · Nike · Nike P-6000 - Femme Chaussures",
+   "femme/enfant · Karl Kani · Prime Runner 2 Enfants",
+   "femme/enfant · adidas Originals · Wmns Adistar Control 5 Sneaker",
+   "hors marques · PUMA · PUMA Mostro Fey Launch Cool Weather / Puma Black",
+   "femme/enfant · Adidas · Adidas Taekwondo Mei Elite W",
+   "hors marques · CDG Play · CT70 Hi Big Heart Blue",
+   "hors marques · Wax London · Naples - Grey Marl Diamond Stripe Knitted Polo",
+   "hors marques · Trunk · Trunk Duke Cotton 5 Pocket Trousers: Navy",
+   "femme/enfant · KEEN · Women's Koven Waterproof Shoe  |  Magnet/Violet Quartz"
   ]
  }
 }
