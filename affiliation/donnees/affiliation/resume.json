@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-14T19:40:24",
- "n_actifs": 2107,
- "n_total": 3382,
+ "maj": "2026-12-14T20:53:37",
+ "n_actifs": 2058,
+ "n_total": 3332,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,11 +10,11 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 123,
-  "nike_total_site": 1259,
+  "nike": 122,
+  "nike_total_site": 1255,
   "footshop": 0,
   "4elementos.com": 200,
-  "4elementos.com_total": 424,
+  "4elementos.com_total": 425,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -25,11 +25,11 @@
   "smi_shopify_stadiumgoods.com": 14,
   "smi_shopify_thedoublef.com": 7,
   "smi_shopify_thejacketmaker.com": 6,
-  "nuit_carhartt.com": 107,
+  "nuit_carhartt.com": 106,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 144,
-  "nuit_footpatrol.fr": 239,
+  "nuit_footlocker.fr": 96,
+  "nuit_footpatrol.fr": 240,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
   "snipes.com_total": 1387,
@@ -41,7 +41,7 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5871 → 3382 (1464 hors marques, 1025 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5822 → 3332 (1464 hors marques, 1026 femme/enfant)",
   "Liens SMI créés en fin de passage : 0/50",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
@@ -261,21 +261,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5871,
+  "avant": 5822,
   "hors_marques": 1464,
-  "femme_enfant": 1025,
-  "apres": 3382,
+  "femme_enfant": 1026,
+  "apres": 3332,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · adidas · adidas Handball Spezial Loafer - Femme Chaussures",
-   "hors marques · 2Y STUDIOS · Adrik Basic Baggy Jeans",
-   "femme/enfant · adidas Originals · Wmns Handball Spezial Loafer Suede Sneaker",
-   "hors marques · PUMA · PUMA Mostro Fey Launch Cool Weather / Puma Black",
-   "hors marques · MSFTSrep · Gilet Uomo/workwear Vest 85",
-   "hors marques · Magic Castles · Crochet Knit Shirt Cacao Gradien",
-   "femme/enfant · KUNDO · K- 56 Eta Raw Uncut Diamond Ring",
-   "hors marques · 2100 GAZEX · Merci x Caramel - Housse De Couette En Gaze De Coton - Gris Fusain",
-   "hors marques · KEEN · Men's Hike More Hoodie  |  Blue Spruce"
+   "femme/enfant · On · On Cloudtilt - Femme Chaussures",
+   "femme/enfant · Karl Kani · Retro Jorts",
+   "femme/enfant · adidas Originals · Wmns Paris Sneaker",
+   "hors marques · PUMA · PUMA Mostro Camo Black / Cast Iron",
+   "hors marques · Rhodolirion · RhodolirioN Strings Pants - Olive",
+   "femme/enfant · Jordan · Jordan WMNS Air Jordan 2 Retro - Off Noir / Sky J Mauve / Guava",
+   "hors marques · Wax London · Sam - Bottle Green Textured Waffle Shorts",
+   "hors marques · Doppiaa · Doppiaa Aalghero Moleskin Pleated Trousers: Navy",
+   "hors marques · KEEN · All Gender UNEEK PLT Mary Jane Sneaker  |  Black Smooth Lea"
   ]
  }
 }
