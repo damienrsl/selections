@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-14T07:40:24",
- "n_actifs": 2090,
- "n_total": 3361,
+ "maj": "2026-12-14T09:40:23",
+ "n_actifs": 2049,
+ "n_total": 3320,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,7 +11,7 @@
  "sources": {
   "uniqlo": 172,
   "nike": 124,
-  "nike_total_site": 1251,
+  "nike_total_site": 1241,
   "footshop": 0,
   "4elementos.com": 200,
   "4elementos.com_total": 424,
@@ -28,8 +28,8 @@
   "nuit_carhartt.com": 103,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 138,
-  "nuit_footpatrol.fr": 241,
+  "nuit_footlocker.fr": 96,
+  "nuit_footpatrol.fr": 242,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
   "snipes.com_total": 4259,
@@ -41,8 +41,8 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5864 → 3361 (1469 hors marques, 1034 femme/enfant)",
-  "Liens SMI créés en fin de passage : 0/36",
+  "Filtre marques du cœur + homme/unisexe : 5823 → 3320 (1471 hors marques, 1032 femme/enfant)",
+  "Liens SMI créés en fin de passage : 0/41",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -261,13 +261,13 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5864,
-  "hors_marques": 1469,
-  "femme_enfant": 1034,
-  "apres": 3361,
+  "avant": 5823,
+  "hors_marques": 1471,
+  "femme_enfant": 1032,
+  "apres": 3320,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Asics · Asics GEL-NYC - Femme Chaussures",
+   "femme/enfant · On · On Cloud 6 - Femme Chaussures",
    "femme/enfant · adidas Originals · Taekwondo Lace",
    "femme/enfant · Autry · Wmns Reelwind Low Sneaker",
    "hors marques · Brain Dead · Brooks Brothers California Pleated Corduroy Trousers Midnight Blue",
