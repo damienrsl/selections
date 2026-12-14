@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-13T21:40:23",
- "n_actifs": 2054,
- "n_total": 3325,
+ "maj": "2026-12-13T23:11:33",
+ "n_actifs": 1491,
+ "n_total": 2762,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -9,12 +9,10 @@
  },
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
-  "uniqlo": 172,
-  "nike": 125,
-  "nike_total_site": 1251,
+  "uniqlo": 0,
+  "nike": 0,
   "footshop": 0,
-  "4elementos.com": 200,
-  "4elementos.com_total": 423,
+  "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -29,20 +27,22 @@
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
   "nuit_footlocker.fr": 96,
-  "nuit_footpatrol.fr": 242,
+  "nuit_footpatrol.fr": 240,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
-  "snipes.com_total": 4313,
-  "solebox.com": 400,
-  "solebox.com_total": 2829,
+  "snipes.com_total": 4259,
+  "solebox.com": 0,
   "scrap_revendeurs": 10,
   "tout_scrap": 2500,
   "tout_boutiques": 76
  },
  "notes": [
-  "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5824 → 3325 (1469 hors marques, 1030 femme/enfant)",
-  "Liens SMI créés en fin de passage : 0/37",
+  "Uniqlo : Command '['/Users/damienroussel/.local/share/damienprime/cerveau/ssh', 'cat ~/bf-quotidien/uniqlo-boutique.json']' timed out after 240 seconds",
+  "Nike : Connection reset by 5.223.39.238 port 22\nConnection closed by UNKNOWN port 65535",
+  "4 Elementos : Expecting value: line 1 column 1 (char 0)",
+  "solebox (flux Awin) : <urlopen error [Errno 60] Operation timed out>",
+  "Filtre marques du cœur + homme/unisexe : 4925 → 2762 (1300 hors marques, 863 femme/enfant)",
+  "Liens SMI créés en fin de passage : 0/36",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -236,7 +236,6 @@
   }
  ],
  "revendeurs_actifs": [
-  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -247,7 +246,6 @@
   "Michele Franzese Moda",
   "Mous",
   "New Era Cap FR",
-  "Nike",
   "Padel Market",
   "Reebok",
   "Reebok FR",
@@ -256,26 +254,24 @@
   "Snipes",
   "Stadium Goods FR",
   "The DoubleF",
-  "The Jacket Maker",
-  "Uniqlo",
-  "solebox"
+  "The Jacket Maker"
  ],
  "filtres": {
-  "avant": 5824,
-  "hors_marques": 1469,
-  "femme_enfant": 1030,
-  "apres": 3325,
+  "avant": 4925,
+  "hors_marques": 1300,
+  "femme_enfant": 863,
+  "apres": 2762,
   "exemples_retires": [
-   "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · On · On Cloud 6 - Femme Chaussures",
-   "femme/enfant · adidas Originals · Taekwondo Lace",
-   "femme/enfant · adidas Originals · x Caroline Hu Edison Chen Wmns Taekwondo Ballet Sneaker",
-   "hors marques · Brain Dead · Brooks Brothers California Pleated Corduroy Trousers Midnight Blue",
-   "hors marques · DALA · DALA Alley Jean - Salt",
-   "femme/enfant · Adidas · Campus 00s W Crystal White / Core Black / Off White",
-   "femme/enfant · Brixton · Porto Straw Fedora - Natural",
-   "hors marques · 2100 GAZEX · Merci x Caramel - Housse De Couette En Gaze De Coton - Blanc De Meudon",
-   "hors marques · KEEN · Men's PNW Hoodie  |  Black"
+   "femme/enfant · Carhartt · Veste isolée décontractée Carhartt Montana",
+   "femme/enfant · UGG · UGG Micro Boot Femme",
+   "hors marques · Karl Kani · Jeans Distressed Denim Jorts",
+   "femme/enfant · Nike · Women's Mid-Rise Pleated Skirt Chalk",
+   "hors marques · 247 · 247 Panelled Insulated Jacket - Steel",
+   "hors marques · Origin Knitwear · Origin Seamless Crew Jumper",
+   "hors marques · PALLADIUM-US · 98578-260-M | REVOLT SANDAL MONO | SAND",
+   "hors marques · Lems Shoes · Men's Kourt Grip",
+   "hors marques · Sale · Natural Dyed Jam Short",
+   "femme/enfant · Twojeys · Summer Kids Ring"
   ]
  }
 }
