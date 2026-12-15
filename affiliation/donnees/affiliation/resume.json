@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-15T21:40:21",
- "n_actifs": 2039,
- "n_total": 3312,
+ "maj": "2026-12-16T00:40:22",
+ "n_actifs": 2030,
+ "n_total": 3303,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,8 +10,8 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 124,
-  "nike_total_site": 1260,
+  "nike": 116,
+  "nike_total_site": 1247,
   "footshop": 0,
   "4elementos.com": 172,
   "4elementos.com_total": 172,
@@ -28,21 +28,21 @@
   "nuit_carhartt.com": 105,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 96,
-  "nuit_footpatrol.fr": 238,
+  "nuit_footlocker.fr": 101,
+  "nuit_footpatrol.fr": 237,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
-  "snipes.com_total": 1362,
+  "snipes.com_total": 1353,
   "solebox.com": 400,
-  "solebox.com_total": 2952,
+  "solebox.com_total": 2933,
   "scrap_revendeurs": 10,
   "tout_scrap": 2500,
   "tout_boutiques": 76
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5793 → 3312 (1458 hors marques, 1023 femme/enfant)",
-  "Liens SMI créés en fin de passage : 0/52",
+  "Filtre marques du cœur + homme/unisexe : 5789 → 3303 (1460 hors marques, 1026 femme/enfant)",
+  "Liens SMI créés en fin de passage : 0/56",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -261,21 +261,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5793,
-  "hors_marques": 1458,
-  "femme_enfant": 1023,
-  "apres": 3312,
+  "avant": 5789,
+  "hors_marques": 1460,
+  "femme_enfant": 1026,
+  "apres": 3303,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Asics · Asics GEL-KAYANO 14 - Femme Chaussures",
-   "femme/enfant · New Balance · 204L",
-   "hors marques · Ambush · A Patch Varsity Jacket Apparel",
-   "hors marques · Très Bien · TRÈS BIEN everywear Shopper XL Technical Nylon Print",
-   "hors marques · Aries · Aries Punk Muscle Vest  - White",
-   "hors marques · Coperni · Coperni Zip Ankle Boot - Black",
-   "hors marques · Wax London · Luca - Washed Beige Organic Cotton Denim Shorts",
-   "hors marques · Trunk · Trunk Dufour Suede Chukka Boot: Beige",
-   "hors marques · KEEN · All Gender UNEEK PLT Mary Jane Sneaker  |  Black Smooth Lea"
+   "femme/enfant · New Balance · New Balance 740 - Femme Chaussures",
+   "femme/enfant · Jordan · Air Jordan 3 \"Spring is in the Air\"",
+   "femme/enfant · adidas Originals · Wmns Handball Spezial Loafer Suede Sneaker",
+   "hors marques · PUMA · PUMA Mostro Camo Black / Cast Iron",
+   "hors marques · SC24 · Luggage Tag T-Shirt - Antique White",
+   "hors marques · CDG Play · CT70 Hi Big Heart Grey",
+   "hors marques · Wax London · Naples - Grey Marl Diamond Stripe Knitted Polo",
+   "hors marques · Merci · Merci - Housse Canapé Convertible - Bleu Pétrole",
+   "hors marques · KEEN · Men's Koven Waterproof Hiking Shoe  |  Dark Olive/Symphonic Sunset"
   ]
  }
 }
