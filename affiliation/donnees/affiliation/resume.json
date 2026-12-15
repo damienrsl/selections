@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-15T15:40:24",
- "n_actifs": 2040,
- "n_total": 3313,
+ "maj": "2026-12-15T18:40:19",
+ "n_actifs": 1894,
+ "n_total": 3167,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,11 +10,10 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 122,
-  "nike_total_site": 1255,
+  "nike": 123,
+  "nike_total_site": 1263,
   "footshop": 0,
-  "4elementos.com": 200,
-  "4elementos.com_total": 366,
+  "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -29,7 +28,7 @@
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
   "nuit_footlocker.fr": 96,
-  "nuit_footpatrol.fr": 237,
+  "nuit_footpatrol.fr": 238,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
   "snipes.com_total": 1362,
@@ -41,8 +40,9 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5818 → 3313 (1481 hors marques, 1024 femme/enfant)",
-  "Liens SMI créés en fin de passage : 0/56",
+  "4 Elementos : Expecting value: line 1 column 1 (char 0)",
+  "Filtre marques du cœur + homme/unisexe : 5620 → 3167 (1438 hors marques, 1015 femme/enfant)",
+  "Liens SMI créés en fin de passage : 0/52",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -236,7 +236,6 @@
   }
  ],
  "revendeurs_actifs": [
-  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -261,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5818,
-  "hors_marques": 1481,
-  "femme_enfant": 1024,
-  "apres": 3313,
+  "avant": 5620,
+  "hors_marques": 1438,
+  "femme_enfant": 1015,
+  "apres": 3167,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Nike · Nike Air Max 90 - Femme Chaussures",
-   "femme/enfant · Converse · Chuck Taylor All Star Lift",
-   "hors marques · Billionaire Boys Club · Diamonds & Dollars Oversized SS Denim Shirt Apparel",
-   "hors marques · OAMC Peacemaker · Men's Long Liner Forest Night",
-   "hors marques · Brain Dead · Brain Dead Skull Climber Short - Natural",
-   "femme/enfant · Adidas · Campus 00s W Crystal White / Core Black / Off White",
-   "hors marques · YEHUAFAN · Brushed Wool Coat",
-   "hors marques · 2100 GAZEX · Merci x Caramel - Housse De Couette En Gaze De Coton - Gris Fusain",
-   "hors marques · KEEN · Men's Koven Waterproof Hiking Boot  |  Bison/Mars Red"
+   "femme/enfant · ASICS · ASICS Hypersync Femme",
+   "femme/enfant · True Religion · Crystal Short Sleeve Baby Tee",
+   "hors marques · GR10K · Knit Sweater Apparel",
+   "femme/enfant · adidas · Camiseta adidas Equipment  Women's T-Shirt para hombre",
+   "femme/enfant · Adidas · Adidas Taekwondo W",
+   "femme/enfant · M05 · Merci - Sweat Enfant Gothique Non Merci - Gris",
+   "femme/enfant · Nike · Nike WMNS Air Superfly LX",
+   "hors marques · Trunk · Trunk Trebeck Merino Half Zip Sweater: Charcoal",
+   "hors marques · KEEN · All Gender UNEEK PLT Mary Jane Sneaker  |  Birch Smooth Lea"
   ]
  }
 }
