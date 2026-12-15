@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-15T04:40:29",
- "n_actifs": 1890,
- "n_total": 3163,
+ "maj": "2026-12-15T07:36:30",
+ "n_actifs": 2055,
+ "n_total": 3328,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,10 +10,11 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 121,
-  "nike_total_site": 1250,
+  "nike": 124,
+  "nike_total_site": 1261,
   "footshop": 0,
-  "4elementos.com": 0,
+  "4elementos.com": 200,
+  "4elementos.com_total": 425,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -40,8 +41,7 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "4 Elementos : ",
-  "Filtre marques du cœur + homme/unisexe : 5571 → 3163 (1439 hors marques, 969 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5774 → 3328 (1473 hors marques, 973 femme/enfant)",
   "Liens SMI créés en fin de passage : 0/50",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
@@ -236,6 +236,7 @@
   }
  ],
  "revendeurs_actifs": [
+  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -260,21 +261,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5571,
-  "hors_marques": 1439,
-  "femme_enfant": 969,
-  "apres": 3163,
+  "avant": 5774,
+  "hors_marques": 1473,
+  "femme_enfant": 973,
+  "apres": 3328,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · adidas · adidas Originals Hamburg - size? exclusive Femme",
-   "hors marques · Prohibited · Vortex Knit Sweater",
-   "hors marques · Bott · Plate Denim Jacket Apparel",
-   "femme/enfant · CLOT · Women's Stand Collar Jacket (Black)",
-   "hors marques · East Pacific Trade · Court Off White",
-   "hors marques · S.W.C · PRO-CUP 01 S-STRIKE LEATHER WHITE-GREEN",
-   "hors marques · DAVRILSUPPLY · SHEARLING JACKET",
-   "hors marques · La Paz · La Paz Penuco Ripstop Padded Vest: Ecru",
-   "hors marques · KEEN · All Gender UNEEK PLT Mary Jane Sneaker  |  Birch Smooth Lea"
+   "femme/enfant · adidas · adidas Originals Samba OG Women's",
+   "hors marques · Karl Kani · Heritage Emblem Shadow Pinstripe Soccer Jersey",
+   "hors marques · Sunnei · Fine Japnese Rib Knit Longsleeve Apparel",
+   "hors marques · SS25 · Knitted Panel Short - Antique White",
+   "femme/enfant · Reebok · Women's Micro Pique Polo Shirt",
+   "femme/enfant · M05 · Merci - Sweat Enfant College Non Merci - Bleu",
+   "femme/enfant · Nike · Nike WMNS Air Superfly LX",
+   "hors marques · Trunk · Trunk Welbeck Flat Front Cotton Trousers: Bone",
+   "hors marques · KEEN · All Gender UNEEK Leather Sneaker  |  Oak Buff/Plaza Taupe"
   ]
  }
 }
