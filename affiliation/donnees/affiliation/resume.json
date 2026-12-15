@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-15T02:40:40",
- "n_actifs": 2052,
- "n_total": 3325,
+ "maj": "2026-12-15T03:40:45",
+ "n_actifs": 1851,
+ "n_total": 3124,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -31,8 +31,7 @@
   "nuit_footlocker.fr": 48,
   "nuit_footpatrol.fr": 239,
   "nuit_sizeofficial.fr": 400,
-  "snipes.com": 400,
-  "snipes.com_total": 1369,
+  "snipes.com": 0,
   "solebox.com": 400,
   "solebox.com_total": 2797,
   "scrap_revendeurs": 10,
@@ -41,7 +40,8 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5771 → 3325 (1473 hors marques, 973 femme/enfant)",
+  "Snipes (flux Awin) : The read operation timed out",
+  "Filtre marques du cœur + homme/unisexe : 5371 → 3124 (1395 hors marques, 852 femme/enfant)",
   "Liens SMI créés en fin de passage : 0/50",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
@@ -253,7 +253,6 @@
   "Reebok FR",
   "Size Official",
   "Sneakersnstuff",
-  "Snipes",
   "Stadium Goods FR",
   "The DoubleF",
   "The Jacket Maker",
@@ -261,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5771,
-  "hors_marques": 1473,
-  "femme_enfant": 973,
-  "apres": 3325,
+  "avant": 5371,
+  "hors_marques": 1395,
+  "femme_enfant": 852,
+  "apres": 3124,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · adidas · adidas Originals Samba OG Women's",
-   "hors marques · Karl Kani · Heritage Emblem Shadow Pinstripe Soccer Jersey",
-   "hors marques · Sunnei · Fine Japnese Rib Knit Longsleeve Apparel",
-   "hors marques · SS25 · Knitted Panel Short - Antique White",
-   "femme/enfant · Reebok · Women's Micro Pique Polo Shirt",
-   "femme/enfant · M05 · Merci - Sweat Enfant College Non Merci - Bleu",
-   "femme/enfant · Nike · Nike WMNS Air Superfly LX",
-   "hors marques · Trunk · Trunk Welbeck Flat Front Cotton Trousers: Bone",
-   "hors marques · KEEN · All Gender UNEEK Leather Sneaker  |  Oak Buff/Plaza Taupe"
+   "femme/enfant · Salomon · Salomon RX Marie-Jeanne Women's",
+   "femme/enfant · Autry · Wmns Shorts Apparel",
+   "hors marques · Puma · Puma V-S1 Metallic",
+   "hors marques · OAMC Peacemaker · Men's Leaf Loose Fit Longsleeve T-Shirt Ice Flow",
+   "hors marques · Cali · Bogo Zip Hoodie Black",
+   "hors marques · Deus Ex Machina · Smile Tee - Citrus Yellow",
+   "femme/enfant · Nude Project · Kairo Long-Sleeve Tee Off-White",
+   "femme/enfant · Carhartt WIP · Carhartt WIP Women's Jet Cargo Skirt - Turtle",
+   "hors marques · KEEN · Men's Versacore Speed Shoe  |  Martini Olive/Abbey Stone"
   ]
  }
 }
