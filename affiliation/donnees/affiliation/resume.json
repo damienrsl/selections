@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-16T00:40:22",
- "n_actifs": 2030,
- "n_total": 3303,
+ "maj": "2026-12-16T06:34:11",
+ "n_actifs": 1881,
+ "n_total": 3154,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,11 +10,10 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 116,
-  "nike_total_site": 1247,
+  "nike": 112,
+  "nike_total_site": 1260,
   "footshop": 0,
-  "4elementos.com": 172,
-  "4elementos.com_total": 172,
+  "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -32,7 +31,7 @@
   "nuit_footpatrol.fr": 237,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
-  "snipes.com_total": 1353,
+  "snipes.com_total": 1349,
   "solebox.com": 400,
   "solebox.com_total": 2933,
   "scrap_revendeurs": 10,
@@ -41,7 +40,8 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5789 → 3303 (1460 hors marques, 1026 femme/enfant)",
+  "4 Elementos : Connection closed by UNKNOWN port 65535",
+  "Filtre marques du cœur + homme/unisexe : 5613 → 3154 (1440 hors marques, 1019 femme/enfant)",
   "Liens SMI créés en fin de passage : 0/56",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
@@ -236,7 +236,6 @@
   }
  ],
  "revendeurs_actifs": [
-  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -261,20 +260,20 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5789,
-  "hors_marques": 1460,
-  "femme_enfant": 1026,
-  "apres": 3303,
+  "avant": 5613,
+  "hors_marques": 1440,
+  "femme_enfant": 1019,
+  "apres": 3154,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · New Balance · New Balance 740 - Femme Chaussures",
-   "femme/enfant · Jordan · Air Jordan 3 \"Spring is in the Air\"",
-   "femme/enfant · adidas Originals · Wmns Handball Spezial Loafer Suede Sneaker",
-   "hors marques · PUMA · PUMA Mostro Camo Black / Cast Iron",
-   "hors marques · SC24 · Luggage Tag T-Shirt - Antique White",
-   "hors marques · CDG Play · CT70 Hi Big Heart Grey",
-   "hors marques · Wax London · Naples - Grey Marl Diamond Stripe Knitted Polo",
-   "hors marques · Merci · Merci - Housse Canapé Convertible - Bleu Pétrole",
+   "femme/enfant · Nike · Nike Shox Z Calistra Women's",
+   "femme/enfant · Vans · JN Knu Skool (GS)",
+   "hors marques · 1017 ALYX 9SM · Wide Leg Jeans With Buckle Apparel",
+   "hors marques · Soulland · Robert Longlseeve polo Shirt",
+   "femme/enfant · Girls Of Dust · Girls Of Dust Sultan Pants - Wheat",
+   "hors marques · The Attico · The Attico Rem Mule 105mm - Black",
+   "hors marques · Wax London · Aldred - Natural Linen-Cotton Revere Overshirt",
+   "hors marques · Trunk · Trunk Welbeck Flat Front Cotton Trousers: Navy",
    "hors marques · KEEN · Men's Koven Waterproof Hiking Shoe  |  Dark Olive/Symphonic Sunset"
   ]
  }
