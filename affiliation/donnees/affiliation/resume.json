@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-16T12:45:24",
+ "maj": "2026-12-16T16:21:16",
  "n_actifs": 1659,
  "n_total": 2930,
  "n_tout": 2500,
@@ -39,8 +39,8 @@
  },
  "notes": [
   "Uniqlo : Connection timed out during banner exchange\nConnection to UNKNOWN port 65535 timed out",
-  "Nike : Connection timed out during banner exchange\nConnection to UNKNOWN port 65535 timed out",
-  "4 Elementos : Connection timed out during banner exchange\nConnection to UNKNOWN port 65535 timed out",
+  "Nike : Read from remote host 5.223.39.238: Connection reset by peer\nclient_loop: send disconnect: Broken pipe\nConnection closed by UNKNOWN port 65535",
+  "4 Elementos : Command '['/Users/damienroussel/.local/share/damienprime/cerveau/ssh', \"curl -s -A 'Mozilla/5.0' -m 40 'https://4element",
   "Filtre marques du cœur + homme/unisexe : 5327 → 2930 (1444 hors marques, 953 femme/enfant)",
   "Liens SMI créés en fin de passage : 0/59",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
