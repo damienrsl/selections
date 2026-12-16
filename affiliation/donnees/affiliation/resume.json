@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-16T16:21:16",
- "n_actifs": 1659,
- "n_total": 2930,
+ "maj": "2026-12-16T21:40:22",
+ "n_actifs": 2040,
+ "n_total": 3311,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -9,10 +9,12 @@
  },
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
-  "uniqlo": 0,
-  "nike": 0,
+  "uniqlo": 172,
+  "nike": 117,
+  "nike_total_site": 1236,
   "footshop": 0,
-  "4elementos.com": 0,
+  "4elementos.com": 172,
+  "4elementos.com_total": 172,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -30,18 +32,16 @@
   "nuit_footpatrol.fr": 242,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
-  "snipes.com_total": 1343,
+  "snipes.com_total": 1319,
   "solebox.com": 400,
-  "solebox.com_total": 2986,
+  "solebox.com_total": 2955,
   "scrap_revendeurs": 10,
   "tout_scrap": 2500,
   "tout_boutiques": 76
  },
  "notes": [
-  "Uniqlo : Connection timed out during banner exchange\nConnection to UNKNOWN port 65535 timed out",
-  "Nike : Read from remote host 5.223.39.238: Connection reset by peer\nclient_loop: send disconnect: Broken pipe\nConnection closed by UNKNOWN port 65535",
-  "4 Elementos : Command '['/Users/damienroussel/.local/share/damienprime/cerveau/ssh', \"curl -s -A 'Mozilla/5.0' -m 40 'https://4element",
-  "Filtre marques du cœur + homme/unisexe : 5327 → 2930 (1444 hors marques, 953 femme/enfant)",
+  "Nike : HTTP Error 400: Bad Request",
+  "Filtre marques du cœur + homme/unisexe : 5788 → 3311 (1467 hors marques, 1010 femme/enfant)",
   "Liens SMI créés en fin de passage : 0/59",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
@@ -236,6 +236,7 @@
   }
  ],
  "revendeurs_actifs": [
+  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -246,6 +247,7 @@
   "Michele Franzese Moda",
   "Mous",
   "New Era Cap FR",
+  "Nike",
   "Padel Market",
   "Reebok",
   "Reebok FR",
@@ -255,24 +257,25 @@
   "Stadium Goods FR",
   "The DoubleF",
   "The Jacket Maker",
+  "Uniqlo",
   "solebox"
  ],
  "filtres": {
-  "avant": 5327,
-  "hors_marques": 1444,
-  "femme_enfant": 953,
-  "apres": 2930,
+  "avant": 5788,
+  "hors_marques": 1467,
+  "femme_enfant": 1010,
+  "apres": 3311,
   "exemples_retires": [
-   "femme/enfant · Carhartt · Veste isolée décontractée Carhartt Montana",
-   "femme/enfant · Nike · Nike LD-1000 - size? exclusive Femme",
-   "hors marques · Field Grade · Not Impressed Floral Twill Trucker",
-   "hors marques · Aspesi · Flow Pants Apparel",
-   "hors marques · CLMSHSNDEIAL0448S27-319 · Orange by ECOALF",
-   "hors marques · 247 · 247 Arc-2 Trainer - Cream",
-   "hors marques · S.W.C · PRO-CUP 01 SUEDE BLACK",
-   "hors marques · Puma · Puma Speedcat Full Leather",
-   "hors marques · Fedeli · Fedeli Light Striped Cashmere Sweater: Green",
-   "hors marques · KEEN · All Gender UNEEK PLT Sneaker  |  Black Smooth Lea"
+   "femme/enfant · Uniqlo · Legging en polaire",
+   "femme/enfant · On · On Cloudtilt - Femme Chaussures",
+   "hors marques · Karl Kani · Jeans Distressed Denim Jorts",
+   "hors marques · GR10K · Hooded Jacket Apparel",
+   "hors marques · Très Bien · TRÈS BIEN everywear Shopper XL Technical Nylon Print",
+   "hors marques · Soulland · Soulland Eden Polo T-Shirt - Grey",
+   "hors marques · The Attico · The Attico Devon Mule 115mm - Raso Pink",
+   "hors marques · Wax London · Kurt - Black Washed Linen Shorts",
+   "hors marques · Trunk · Trunk Duke Cotton 5 Pocket Trousers: Navy",
+   "hors marques · KEEN · Men's Koven Waterproof Hiking Shoe  |  Dark Olive/Symphonic Sunset"
   ]
  }
 }
