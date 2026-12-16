@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-16T06:34:11",
- "n_actifs": 1881,
- "n_total": 3154,
+ "maj": "2026-12-16T10:08:51",
+ "n_actifs": 1532,
+ "n_total": 2805,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -9,8 +9,8 @@
  },
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
-  "uniqlo": 172,
-  "nike": 112,
+  "uniqlo": 0,
+  "nike": 117,
   "nike_total_site": 1260,
   "footshop": 0,
   "4elementos.com": 0,
@@ -30,8 +30,7 @@
   "nuit_footlocker.fr": 101,
   "nuit_footpatrol.fr": 237,
   "nuit_sizeofficial.fr": 400,
-  "snipes.com": 400,
-  "snipes.com_total": 1349,
+  "snipes.com": 0,
   "solebox.com": 400,
   "solebox.com_total": 2933,
   "scrap_revendeurs": 10,
@@ -39,9 +38,11 @@
   "tout_boutiques": 76
  },
  "notes": [
+  "Uniqlo : Connection timed out during banner exchange\nConnection to UNKNOWN port 65535 timed out",
   "Nike : HTTP Error 400: Bad Request",
-  "4 Elementos : Connection closed by UNKNOWN port 65535",
-  "Filtre marques du cœur + homme/unisexe : 5613 → 3154 (1440 hors marques, 1019 femme/enfant)",
+  "4 Elementos : Connection timed out during banner exchange\nConnection to UNKNOWN port 65535 timed out",
+  "Snipes (flux Awin) : [Errno 54] Connection reset by peer",
+  "Filtre marques du cœur + homme/unisexe : 5046 → 2805 (1360 hors marques, 881 femme/enfant)",
   "Liens SMI créés en fin de passage : 0/56",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
@@ -252,29 +253,27 @@
   "Reebok FR",
   "Size Official",
   "Sneakersnstuff",
-  "Snipes",
   "Stadium Goods FR",
   "The DoubleF",
   "The Jacket Maker",
-  "Uniqlo",
   "solebox"
  ],
  "filtres": {
-  "avant": 5613,
-  "hors_marques": 1440,
-  "femme_enfant": 1019,
-  "apres": 3154,
+  "avant": 5046,
+  "hors_marques": 1360,
+  "femme_enfant": 881,
+  "apres": 2805,
   "exemples_retires": [
-   "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Nike · Nike Shox Z Calistra Women's",
-   "femme/enfant · Vans · JN Knu Skool (GS)",
-   "hors marques · 1017 ALYX 9SM · Wide Leg Jeans With Buckle Apparel",
-   "hors marques · Soulland · Robert Longlseeve polo Shirt",
-   "femme/enfant · Girls Of Dust · Girls Of Dust Sultan Pants - Wheat",
-   "hors marques · The Attico · The Attico Rem Mule 105mm - Black",
-   "hors marques · Wax London · Aldred - Natural Linen-Cotton Revere Overshirt",
-   "hors marques · Trunk · Trunk Welbeck Flat Front Cotton Trousers: Navy",
-   "hors marques · KEEN · Men's Koven Waterproof Hiking Shoe  |  Dark Olive/Symphonic Sunset"
+   "femme/enfant · Nike · Nike Cosmic Runner SE 2 · Chaussure pour enfant",
+   "femme/enfant · adidas · adidas x Wales Bonner Karintha Women's",
+   "femme/enfant · adidas Originals · Wmns EQT Half Tights Apparel",
+   "hors marques · Sunflower · Sunflower Wide Twist Chino",
+   "femme/enfant · Guess USA · Women's Piqué Mesh T-Shirt Minty Green",
+   "femme/enfant · LA AIRLINES · KEEP PRAYING BITCHES BODYSUIT",
+   "hors marques · Deus Ex Machina · Shield Garment Dyed Hoodie - Safari",
+   "hors marques · lemontsaintmichel.fr · SHANON – TOP EN MAILLE FINE",
+   "femme/enfant · Carhartt WIP · Carhartt WIP Women's Jet Cargo Skirt - Park",
+   "hors marques · KEEN · Men's KNX Leather Sneaker  |  Black/Star White"
   ]
  }
 }
