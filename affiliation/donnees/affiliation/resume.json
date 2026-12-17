@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-17T09:40:24",
- "n_actifs": 2030,
- "n_total": 3301,
+ "maj": "2026-12-17T12:46:00",
+ "n_actifs": 1873,
+ "n_total": 3144,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -9,12 +9,12 @@
  },
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
-  "uniqlo": 172,
-  "nike": 120,
-  "nike_total_site": 1237,
+  "uniqlo": 0,
+  "nike": 119,
+  "nike_total_site": 1236,
   "footshop": 0,
-  "4elementos.com": 172,
-  "4elementos.com_total": 172,
+  "4elementos.com": 171,
+  "4elementos.com_total": 171,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -32,16 +32,17 @@
   "nuit_footpatrol.fr": 236,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
-  "snipes.com_total": 1311,
+  "snipes.com_total": 1312,
   "solebox.com": 400,
-  "solebox.com_total": 2989,
+  "solebox.com_total": 2977,
   "scrap_revendeurs": 10,
   "tout_scrap": 2500,
   "tout_boutiques": 76
  },
  "notes": [
+  "Uniqlo : Command '['/Users/damienroussel/.local/share/damienprime/cerveau/ssh', 'cat ~/bf-quotidien/uniqlo-boutique.json']' timed out after 240 seconds",
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5785 → 3301 (1473 hors marques, 1011 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5611 → 3144 (1471 hors marques, 996 femme/enfant)",
   "Liens SMI créés en fin de passage : 0/60",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
@@ -257,25 +258,24 @@
   "Stadium Goods FR",
   "The DoubleF",
   "The Jacket Maker",
-  "Uniqlo",
   "solebox"
  ],
  "filtres": {
-  "avant": 5785,
-  "hors_marques": 1473,
-  "femme_enfant": 1011,
-  "apres": 3301,
+  "avant": 5611,
+  "hors_marques": 1471,
+  "femme_enfant": 996,
+  "apres": 3144,
   "exemples_retires": [
-   "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · New Balance · New Balance 740 - Femme Chaussures",
-   "femme/enfant · Nike · Air Max Moto 2K",
-   "femme/enfant · adidas Originals · Wmns Paris Sneaker",
-   "hors marques · PUMA · PUMA King Indoor Puma Black / Warm White",
-   "hors marques · Aries · Aries Who Knows SS Ringer Tee  - Pink",
-   "femme/enfant · Jordan · Jordan WMNS Air Jordan 2 Retro - Off Noir / Sky J Mauve / Guava",
-   "hors marques · Wax London · Kurt - Black Washed Linen Shorts",
-   "hors marques · Trunk · Trunk Wigmore Wool Flannel Suit Jacket: Charcoal",
-   "femme/enfant · KEEN · Women's Koven Waterproof Shoe  |  Magnet/Violet Quartz"
+   "femme/enfant · Nike · Nike Cosmic Runner SE 2 · Chaussure pour enfant",
+   "femme/enfant · ASICS · ASICS Hypersync Femme",
+   "femme/enfant · Nike · Tennis Classics CS",
+   "hors marques · Ambush · Felted Knit Zip Cardigan Apparel",
+   "hors marques · Nadia Wire ApS · Secret stripes jumper",
+   "hors marques · 247 · 247 DNA Seamless Shorts - Titanium",
+   "hors marques · By Far · By Far Clara Gloss - Olive",
+   "hors marques · Wax London · Luca - Washed Beige Organic Cotton Denim Shorts",
+   "hors marques · Trunk · Trunk Welbeck Flat Front Cotton Trousers: Navy",
+   "femme/enfant · KEEN · Women's Koven Waterproof Boot  |  Chipmunk/Violet Quartz"
   ]
  }
 }
