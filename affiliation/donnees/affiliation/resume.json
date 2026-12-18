@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-18T21:40:24",
- "n_actifs": 2040,
- "n_total": 3312,
+ "maj": "2026-12-19T00:41:17",
+ "n_actifs": 1884,
+ "n_total": 3156,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -9,8 +9,8 @@
  },
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
-  "uniqlo": 172,
-  "nike": 122,
+  "uniqlo": 0,
+  "nike": 120,
   "nike_total_site": 1209,
   "footshop": 0,
   "4elementos.com": 170,
@@ -29,19 +29,20 @@
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
   "nuit_footlocker.fr": 96,
-  "nuit_footpatrol.fr": 235,
+  "nuit_footpatrol.fr": 232,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
-  "snipes.com_total": 1790,
+  "snipes.com_total": 1610,
   "solebox.com": 400,
-  "solebox.com_total": 2987,
+  "solebox.com_total": 2969,
   "scrap_revendeurs": 10,
   "tout_scrap": 2500,
   "tout_boutiques": 76
  },
  "notes": [
+  "Uniqlo : Connection reset by 5.223.39.238 port 22\nConnection closed by UNKNOWN port 65535",
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5785 → 3312 (1444 hors marques, 1029 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5608 → 3156 (1444 hors marques, 1008 femme/enfant)",
   "Liens SMI créés en fin de passage : 0/55",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
@@ -257,25 +258,24 @@
   "Stadium Goods FR",
   "The DoubleF",
   "The Jacket Maker",
-  "Uniqlo",
   "solebox"
  ],
  "filtres": {
-  "avant": 5785,
+  "avant": 5608,
   "hors_marques": 1444,
-  "femme_enfant": 1029,
-  "apres": 3312,
+  "femme_enfant": 1008,
+  "apres": 3156,
   "exemples_retires": [
-   "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · On · On Cloudtilt - Femme Chaussures",
-   "hors marques · Halo · Division Pants",
-   "hors marques · Ambush · Felted Knit Zip Cardigan Apparel",
-   "hors marques · Canada Goose · Canada Goose Broadview T-Shirt",
-   "hors marques · ERL · ERL Pleated Chino Shorts",
-   "hors marques · By Far · By Far Clara Gloss - Olive",
-   "hors marques · Wax London · Aldred - Natural Linen-Cotton Revere Overshirt",
-   "hors marques · Trunk · Trunk Dufour Suede Chukka Boot: Beige",
-   "hors marques · KEEN · All Gender UNEEK Leather Sneaker  |  Oak Buff/Plaza Taupe"
+   "femme/enfant · Nike · Nike Cosmic Runner SE 2 · Chaussure pour enfant",
+   "hors marques · Medicom · Medicom BE@RBRICK Gayer-Anderson Cat 1000%",
+   "femme/enfant · New Balance · 5030",
+   "hors marques · Wales Bonner · MONTEGO COLOUR BLOCK SHIRT Apparel",
+   "hors marques · Jil Sander · Jil Sander Crewneck Tee - City Lights",
+   "hors marques · Unknown · Reversible Mountain Puffer",
+   "femme/enfant · M05 · Merci - Sweat Enfant College Non Merci - Bleu",
+   "femme/enfant · tentree · Women's Mini Mystery Box (3 Items)",
+   "hors marques · Trunk · Trunk Harley Merino Crew Neck Sweater: Dark Olive",
+   "hors marques · KEEN · All Gender UNEEK PLT Sneaker  |  Birch Smooth Lea"
   ]
  }
 }
