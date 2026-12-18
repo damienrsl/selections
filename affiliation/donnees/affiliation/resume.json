@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-18T06:40:25",
- "n_actifs": 2055,
- "n_total": 3330,
+ "maj": "2026-12-18T09:40:24",
+ "n_actifs": 2058,
+ "n_total": 3333,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,8 +10,8 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 119,
-  "nike_total_site": 1229,
+  "nike": 122,
+  "nike_total_site": 1228,
   "footshop": 0,
   "4elementos.com": 170,
   "4elementos.com_total": 170,
@@ -41,7 +41,7 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5792 → 3330 (1460 hors marques, 1002 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5795 → 3333 (1460 hors marques, 1002 femme/enfant)",
   "Liens SMI créés en fin de passage : 0/48",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
@@ -261,10 +261,10 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5792,
+  "avant": 5795,
   "hors_marques": 1460,
   "femme_enfant": 1002,
-  "apres": 3330,
+  "apres": 3333,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
    "femme/enfant · On · On Cloudtilt - Femme Chaussures",
