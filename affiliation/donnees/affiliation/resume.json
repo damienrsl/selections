@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-19T00:41:17",
- "n_actifs": 1884,
- "n_total": 3156,
+ "maj": "2026-12-19T03:40:24",
+ "n_actifs": 2041,
+ "n_total": 3313,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -9,9 +9,9 @@
  },
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
-  "uniqlo": 0,
-  "nike": 120,
-  "nike_total_site": 1209,
+  "uniqlo": 172,
+  "nike": 121,
+  "nike_total_site": 1207,
   "footshop": 0,
   "4elementos.com": 170,
   "4elementos.com_total": 170,
@@ -40,9 +40,8 @@
   "tout_boutiques": 76
  },
  "notes": [
-  "Uniqlo : Connection reset by 5.223.39.238 port 22\nConnection closed by UNKNOWN port 65535",
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5608 → 3156 (1444 hors marques, 1008 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5781 → 3313 (1444 hors marques, 1024 femme/enfant)",
   "Liens SMI créés en fin de passage : 0/55",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
@@ -258,24 +257,25 @@
   "Stadium Goods FR",
   "The DoubleF",
   "The Jacket Maker",
+  "Uniqlo",
   "solebox"
  ],
  "filtres": {
-  "avant": 5608,
+  "avant": 5781,
   "hors_marques": 1444,
-  "femme_enfant": 1008,
-  "apres": 3156,
+  "femme_enfant": 1024,
+  "apres": 3313,
   "exemples_retires": [
-   "femme/enfant · Nike · Nike Cosmic Runner SE 2 · Chaussure pour enfant",
-   "hors marques · Medicom · Medicom BE@RBRICK Gayer-Anderson Cat 1000%",
-   "femme/enfant · New Balance · 5030",
-   "hors marques · Wales Bonner · MONTEGO COLOUR BLOCK SHIRT Apparel",
-   "hors marques · Jil Sander · Jil Sander Crewneck Tee - City Lights",
-   "hors marques · Unknown · Reversible Mountain Puffer",
-   "femme/enfant · M05 · Merci - Sweat Enfant College Non Merci - Bleu",
-   "femme/enfant · tentree · Women's Mini Mystery Box (3 Items)",
-   "hors marques · Trunk · Trunk Harley Merino Crew Neck Sweater: Dark Olive",
-   "hors marques · KEEN · All Gender UNEEK PLT Sneaker  |  Birch Smooth Lea"
+   "femme/enfant · Uniqlo · Legging en polaire",
+   "femme/enfant · Nike · Nike V5 Rnr - Femme Chaussures",
+   "femme/enfant · New Balance · 530 Enfants",
+   "hors marques · 1017 ALYX 9SM · Longsleeve Curpo Shirt with Eyelets Apparel",
+   "hors marques · CLOT · Corduroy Hooded Shirt (Beige)",
+   "hors marques · ERL · ERL Pleated Chino Shorts",
+   "hors marques · The Attico · The Attico Rem Sandal - Lycra Tricot Grey",
+   "hors marques · Wax London · Kimpton - Beige Washed Linen Jacket",
+   "hors marques · Trunk · Trunk Wigmore Wool Flannel Suit Jacket: Charcoal",
+   "hors marques · KEEN · Men's Koven Waterproof Hiking Shoe  |  Dark Olive/Symphonic Sunset"
   ]
  }
 }
