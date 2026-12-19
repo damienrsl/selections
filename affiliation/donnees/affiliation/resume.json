@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-19T21:40:23",
- "n_actifs": 2048,
- "n_total": 3319,
+ "maj": "2026-12-20T00:40:19",
+ "n_actifs": 2051,
+ "n_total": 3321,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,8 +10,8 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 118,
-  "nike_total_site": 1185,
+  "nike": 115,
+  "nike_total_site": 1182,
   "footshop": 0,
   "4elementos.com": 168,
   "4elementos.com_total": 168,
@@ -25,24 +25,24 @@
   "smi_shopify_stadiumgoods.com": 14,
   "smi_shopify_thedoublef.com": 7,
   "smi_shopify_thejacketmaker.com": 6,
-  "nuit_carhartt.com": 103,
+  "nuit_carhartt.com": 102,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 96,
-  "nuit_footpatrol.fr": 229,
+  "nuit_footlocker.fr": 102,
+  "nuit_footpatrol.fr": 225,
   "nuit_sizeofficial.fr": 400,
   "snipes.com": 400,
   "snipes.com_total": 1483,
   "solebox.com": 400,
-  "solebox.com_total": 3004,
+  "solebox.com_total": 2985,
   "scrap_revendeurs": 10,
   "tout_scrap": 2500,
   "tout_boutiques": 76
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5772 → 3319 (1434 hors marques, 1019 femme/enfant)",
-  "Liens SMI créés en fin de passage : 0/57",
+  "Filtre marques du cœur + homme/unisexe : 5770 → 3321 (1432 hors marques, 1017 femme/enfant)",
+  "Liens SMI créés en fin de passage : 0/58",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -261,21 +261,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5772,
-  "hors_marques": 1434,
-  "femme_enfant": 1019,
-  "apres": 3319,
+  "avant": 5770,
+  "hors_marques": 1432,
+  "femme_enfant": 1017,
+  "apres": 3321,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Nike · Nike Air Force 1 '07 Essential - Femme Chaussures",
-   "hors marques · Karl Kani · Kani Jeans Cropped Rinsed Denim Jacket",
-   "hors marques · UNDERCOVER · Pants Apparel",
+   "femme/enfant · New Balance · New Balance 740 - Femme Chaussures",
+   "femme/enfant · Nike · Tennis Classics CS",
+   "hors marques · Wales Bonner · MONTEGO COLOUR BLOCK SHIRT Apparel",
    "femme/enfant · adidas · Camiseta adidas Equipment  Women's T-Shirt para hombre",
-   "femme/enfant · Adidas · Adidas Taekwondo W",
-   "femme/enfant · M05 · Merci - Sweat Enfant Gothique Non Merci - Gris",
-   "femme/enfant · Nike · Nike WMNS Air Superfly LX",
-   "hors marques · Trunk · Trunk Trebeck Merino Half Zip Sweater: Charcoal",
-   "hors marques · KEEN · All Gender UNEEK PLT Mary Jane Sneaker  |  Birch Smooth Lea"
+   "femme/enfant · Adidas · Adidas Taekwondo Mei Ballet W",
+   "hors marques · KINRADEN · Unity ring",
+   "hors marques · Wax London · Naples - Light Blue Mini Geometric Knitted Polo",
+   "hors marques · Trunk · Trunk Dufour Suede Chukka Boot: Beige",
+   "femme/enfant · KEEN · Women's Koven Waterproof Boot  |  Chipmunk/Violet Quartz"
   ]
  }
 }
