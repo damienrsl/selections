@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-19T07:31:17",
- "n_actifs": 1477,
- "n_total": 2749,
+ "maj": "2026-12-19T12:40:23",
+ "n_actifs": 2043,
+ "n_total": 3315,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -9,10 +9,12 @@
  },
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
-  "uniqlo": 0,
-  "nike": 0,
+  "uniqlo": 172,
+  "nike": 119,
+  "nike_total_site": 1192,
   "footshop": 0,
-  "4elementos.com": 0,
+  "4elementos.com": 169,
+  "4elementos.com_total": 169,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -27,9 +29,10 @@
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
   "nuit_footlocker.fr": 96,
-  "nuit_footpatrol.fr": 232,
+  "nuit_footpatrol.fr": 228,
   "nuit_sizeofficial.fr": 400,
-  "snipes.com": 0,
+  "snipes.com": 400,
+  "snipes.com_total": 1590,
   "solebox.com": 400,
   "solebox.com_total": 3027,
   "scrap_revendeurs": 10,
@@ -37,12 +40,9 @@
   "tout_boutiques": 76
  },
  "notes": [
-  "Uniqlo : Read from remote host 5.223.39.238: Connection reset by peer\nclient_loop: send disconnect: Broken pipe\nConnection to 100.125.157.100 closed by remote host.\nclient_loop: send disconnect: Broken pipe",
-  "Nike : Read from remote host 5.223.39.238: Connection reset by peer\nclient_loop: send disconnect: Broken pipe\nConnection closed by UNKNOWN port 65535",
-  "4 Elementos : Read from remote host 5.223.39.238: Connection reset by peer\nclient_loop: send disconnect: Broken pipe\nConnection closed",
-  "Snipes (flux Awin) : [Errno 54] Connection reset by peer",
-  "Filtre marques du cœur + homme/unisexe : 4918 → 2749 (1356 hors marques, 813 femme/enfant)",
-  "Liens SMI créés en fin de passage : 0/55",
+  "Nike : HTTP Error 400: Bad Request",
+  "Filtre marques du cœur + homme/unisexe : 5774 → 3315 (1437 hors marques, 1022 femme/enfant)",
+  "Liens SMI créés en fin de passage : 0/58",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -236,6 +236,7 @@
   }
  ],
  "revendeurs_actifs": [
+  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -246,32 +247,35 @@
   "Michele Franzese Moda",
   "Mous",
   "New Era Cap FR",
+  "Nike",
   "Padel Market",
   "Reebok",
   "Reebok FR",
   "Size Official",
   "Sneakersnstuff",
+  "Snipes",
   "Stadium Goods FR",
   "The DoubleF",
   "The Jacket Maker",
+  "Uniqlo",
   "solebox"
  ],
  "filtres": {
-  "avant": 4918,
-  "hors_marques": 1356,
-  "femme_enfant": 813,
-  "apres": 2749,
+  "avant": 5774,
+  "hors_marques": 1437,
+  "femme_enfant": 1022,
+  "apres": 3315,
   "exemples_retires": [
-   "femme/enfant · Carhartt · Veste isolée décontractée Carhartt Montana",
-   "femme/enfant · adidas · adidas Originals Japan Lux Women's",
-   "hors marques · Marni · Trousers Apparel",
-   "femme/enfant · Carhartt WIP · Women's Short Sleeve Pocket T-Shirt",
-   "hors marques · SC24 · Permanent Vacation Pocket T-Shirt - Royal Blue",
-   "hors marques · Kavu · Kavu Brudenell Jacket",
-   "hors marques · PALLADIUM-US · 74482-008-M | OFFBOUND WP+ | BLACK",
-   "femme/enfant · Lems Shoes · Women's Laguna",
-   "hors marques · Womens Shorts · Grid Swim Short",
-   "hors marques · KEEN · Men's KNX Leather Sneaker  |  Black/Star White"
+   "femme/enfant · Uniqlo · Legging en polaire",
+   "femme/enfant · Nike · Nike Air Force 1 '07 Florette - Femme Chaussures",
+   "femme/enfant · adidas Originals · Taekwondo MJ (GS)",
+   "hors marques · Ambush · Ballchain Hoodie Apparel",
+   "hors marques · Soulland · Robert Longlseeve polo Shirt",
+   "femme/enfant · Girls Of Dust · Girls Of Dust Sultan Pants - Wheat",
+   "hors marques · The Attico · The Attico Rem Mule 105mm - Black",
+   "hors marques · Wax London · Aldred - Natural Linen-Cotton Revere Overshirt",
+   "hors marques · Trunk · Trunk Welbeck Flat Front Cotton Trousers: Navy",
+   "hors marques · KEEN · Men's Koven Waterproof Hiking Shoe  |  Dark Olive/Symphonic Sunset"
   ]
  }
 }
