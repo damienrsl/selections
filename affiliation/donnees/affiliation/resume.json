@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-19T12:40:23",
- "n_actifs": 2043,
- "n_total": 3315,
+ "maj": "2026-12-19T15:40:24",
+ "n_actifs": 2042,
+ "n_total": 3314,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -34,14 +34,14 @@
   "snipes.com": 400,
   "snipes.com_total": 1590,
   "solebox.com": 400,
-  "solebox.com_total": 3027,
+  "solebox.com_total": 3004,
   "scrap_revendeurs": 10,
   "tout_scrap": 2500,
   "tout_boutiques": 76
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5774 → 3315 (1437 hors marques, 1022 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5774 → 3314 (1438 hors marques, 1022 femme/enfant)",
   "Liens SMI créés en fin de passage : 0/58",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
@@ -262,20 +262,20 @@
  ],
  "filtres": {
   "avant": 5774,
-  "hors_marques": 1437,
+  "hors_marques": 1438,
   "femme_enfant": 1022,
-  "apres": 3315,
+  "apres": 3314,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Nike · Nike Air Force 1 '07 Florette - Femme Chaussures",
-   "femme/enfant · adidas Originals · Taekwondo MJ (GS)",
-   "hors marques · Ambush · Ballchain Hoodie Apparel",
-   "hors marques · Soulland · Robert Longlseeve polo Shirt",
-   "femme/enfant · Girls Of Dust · Girls Of Dust Sultan Pants - Wheat",
-   "hors marques · The Attico · The Attico Rem Mule 105mm - Black",
-   "hors marques · Wax London · Aldred - Natural Linen-Cotton Revere Overshirt",
-   "hors marques · Trunk · Trunk Welbeck Flat Front Cotton Trousers: Navy",
-   "hors marques · KEEN · Men's Koven Waterproof Hiking Shoe  |  Dark Olive/Symphonic Sunset"
+   "femme/enfant · Asics · Asics GEL-1130 - Femme Chaussures",
+   "femme/enfant · Nike · Sportswear Oversized Jersey",
+   "hors marques · GR10K · Knit Sweater Apparel",
+   "femme/enfant · division ApS · Knit Long Dress",
+   "femme/enfant · Adidas · Adidas Japan W",
+   "hors marques · AMEN CANDLES · Luminous Beings Hikari Sculpture",
+   "femme/enfant · Nike · Nike WMNS Air Superfly LX",
+   "hors marques · Trunk · Trunk Harley Merino Crew Neck Sweater: Dark Olive",
+   "hors marques · KEEN · All Gender UNEEK PLT Sneaker  |  Black Smooth Lea"
   ]
  }
 }
