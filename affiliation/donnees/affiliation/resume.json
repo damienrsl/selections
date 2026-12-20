@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-20T09:40:25",
- "n_actifs": 2054,
- "n_total": 3324,
+ "maj": "2026-12-20T12:40:23",
+ "n_actifs": 2045,
+ "n_total": 3315,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,8 +10,8 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 114,
-  "nike_total_site": 1199,
+  "nike": 113,
+  "nike_total_site": 1196,
   "footshop": 0,
   "4elementos.com": 168,
   "4elementos.com_total": 168,
@@ -28,9 +28,9 @@
   "nuit_carhartt.com": 102,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 102,
-  "nuit_footpatrol.fr": 225,
-  "nuit_sizeofficial.fr": 400,
+  "nuit_footlocker.fr": 96,
+  "nuit_footpatrol.fr": 226,
+  "nuit_sizeofficial.fr": 399,
   "snipes.com": 400,
   "snipes.com_total": 1454,
   "solebox.com": 400,
@@ -41,8 +41,8 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5769 → 3324 (1435 hors marques, 1010 femme/enfant)",
-  "Liens SMI créés en fin de passage : 0/58",
+  "Filtre marques du cœur + homme/unisexe : 5762 → 3315 (1437 hors marques, 1010 femme/enfant)",
+  "Liens SMI créés en fin de passage : 0/59",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -261,21 +261,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5769,
-  "hors_marques": 1435,
+  "avant": 5762,
+  "hors_marques": 1437,
   "femme_enfant": 1010,
-  "apres": 3324,
+  "apres": 3315,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · On · On Cloudtilt - Femme Chaussures",
-   "hors marques · Pegador · Jovren Structured Shorts",
-   "hors marques · Opening Ceremony · Combo Warped Logo Sweater Apparel",
-   "hors marques · Soulland · Margaret pants",
-   "femme/enfant · Adidas · Adidas Taekwondo Mei W",
-   "hors marques · 771 ABRAMS & CHRONICLE · Smithstreet - Livre 1000 Deadstock Sneakers",
-   "femme/enfant · tentree · Women's Mini Mystery Box (3 Items)",
-   "hors marques · Trunk · Trunk Trebeck Merino Half Zip Sweater: Charcoal",
-   "hors marques · KEEN · All Gender UNEEK PLT Mary Jane Sneaker  |  Black Smooth Lea"
+   "femme/enfant · On · On Cloudtilt Remix - Femme Chaussures",
+   "femme/enfant · Nike · Shox Woven Short",
+   "hors marques · Sunnei · Fine Japnese Rib Knit Longsleeve Apparel",
+   "hors marques · SS25 · Funnel Neck Jacket - Black",
+   "hors marques · Unknown · Reversible Mountain Puffer",
+   "femme/enfant · M05 · Merci - Sweat Enfant Gothique Non Merci - Gris",
+   "hors marques · Wax London · Tellaro - Light Blue Flower Jacquard Shirt",
+   "hors marques · Mühlbauer · Mühlbauer Fur Felt Trilby Hat: Navy",
+   "femme/enfant · KEEN · Women's UNEEK 360 Sneaker  |  Vapor/Star White"
   ]
  }
 }
