@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-20T15:40:23",
- "n_actifs": 2044,
- "n_total": 3314,
+ "maj": "2026-12-20T18:40:24",
+ "n_actifs": 2047,
+ "n_total": 3316,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,8 +10,8 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 112,
-  "nike_total_site": 1194,
+  "nike": 113,
+  "nike_total_site": 1200,
   "footshop": 0,
   "4elementos.com": 168,
   "4elementos.com_total": 168,
@@ -25,12 +25,12 @@
   "smi_shopify_stadiumgoods.com": 14,
   "smi_shopify_thedoublef.com": 7,
   "smi_shopify_thejacketmaker.com": 6,
-  "nuit_carhartt.com": 102,
+  "nuit_carhartt.com": 101,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 96,
-  "nuit_footpatrol.fr": 226,
-  "nuit_sizeofficial.fr": 399,
+  "nuit_footlocker.fr": 102,
+  "nuit_footpatrol.fr": 225,
+  "nuit_sizeofficial.fr": 394,
   "snipes.com": 400,
   "snipes.com_total": 1439,
   "solebox.com": 400,
@@ -41,8 +41,8 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5761 → 3314 (1437 hors marques, 1010 femme/enfant)",
-  "Liens SMI créés en fin de passage : 0/59",
+  "Filtre marques du cœur + homme/unisexe : 5761 → 3316 (1435 hors marques, 1010 femme/enfant)",
+  "Liens SMI créés en fin de passage : 0/57",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -262,20 +262,20 @@
  ],
  "filtres": {
   "avant": 5761,
-  "hors_marques": 1437,
+  "hors_marques": 1435,
   "femme_enfant": 1010,
-  "apres": 3314,
+  "apres": 3316,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
    "femme/enfant · Nike · Nike V5 Rnr - Femme Chaussures",
-   "hors marques · Urban Classics · Fluffy Fleece Hoodjacket",
-   "hors marques · Sunnei · Fine Japnese Rib Knit Longsleeve Apparel",
-   "hors marques · SS25 · Funnel Neck Jacket - Black",
-   "hors marques · Unknown · Reversible Mountain Puffer",
-   "femme/enfant · M05 · Merci - Sweat Enfant Gothique Non Merci - Gris",
-   "hors marques · Wax London · Tellaro - Light Blue Flower Jacquard Shirt",
-   "hors marques · Mühlbauer · Mühlbauer Fur Felt Trilby Hat: Navy",
-   "femme/enfant · KEEN · Women's UNEEK 360 Sneaker  |  Vapor/Star White"
+   "femme/enfant · True Religion · Crystal Short Sleeve Baby Tee",
+   "hors marques · Opening Ceremony · Combo Warped Logo Sweater Apparel",
+   "hors marques · Soulland · Margaret pants",
+   "femme/enfant · Adidas · Adidas Taekwondo Mei W",
+   "hors marques · 771 ABRAMS & CHRONICLE · Smithstreet - Livre 1000 Deadstock Sneakers",
+   "femme/enfant · tentree · Women's Mini Mystery Box (3 Items)",
+   "hors marques · Trunk · Trunk Trebeck Merino Half Zip Sweater: Charcoal",
+   "hors marques · KEEN · All Gender UNEEK PLT Mary Jane Sneaker  |  Black Smooth Lea"
   ]
  }
 }
