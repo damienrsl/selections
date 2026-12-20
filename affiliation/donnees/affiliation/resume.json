@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-20T22:02:27",
- "n_actifs": 1894,
- "n_total": 3163,
+ "maj": "2026-12-21T00:40:23",
+ "n_actifs": 2039,
+ "n_total": 3313,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -9,9 +9,9 @@
  },
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
-  "uniqlo": 0,
+  "uniqlo": 172,
   "nike": 113,
-  "nike_total_site": 1197,
+  "nike_total_site": 1186,
   "footshop": 0,
   "4elementos.com": 168,
   "4elementos.com_total": 168,
@@ -25,11 +25,11 @@
   "smi_shopify_stadiumgoods.com": 14,
   "smi_shopify_thedoublef.com": 7,
   "smi_shopify_thejacketmaker.com": 6,
-  "nuit_carhartt.com": 101,
+  "nuit_carhartt.com": 106,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 102,
-  "nuit_footpatrol.fr": 225,
+  "nuit_footlocker.fr": 96,
+  "nuit_footpatrol.fr": 223,
   "nuit_sizeofficial.fr": 394,
   "snipes.com": 400,
   "snipes.com_total": 1377,
@@ -40,10 +40,9 @@
   "tout_boutiques": 76
  },
  "notes": [
-  "Uniqlo : Read from remote host 5.223.39.238: Connection reset by peer\nclient_loop: send disconnect: Broken pipe\nConnection to 100.125.157.100 closed by remote host.\nclient_loop: send disconnect: Broken pipe",
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5589 → 3163 (1445 hors marques, 981 femme/enfant)",
-  "Liens SMI créés en fin de passage : 0/57",
+  "Filtre marques du cœur + homme/unisexe : 5758 → 3313 (1447 hors marques, 998 femme/enfant)",
+  "Liens SMI créés en fin de passage : 0/58",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -258,24 +257,25 @@
   "Stadium Goods FR",
   "The DoubleF",
   "The Jacket Maker",
+  "Uniqlo",
   "solebox"
  ],
  "filtres": {
-  "avant": 5589,
-  "hors_marques": 1445,
-  "femme_enfant": 981,
-  "apres": 3163,
+  "avant": 5758,
+  "hors_marques": 1447,
+  "femme_enfant": 998,
+  "apres": 3313,
   "exemples_retires": [
-   "femme/enfant · Nike · Nike Cosmic Runner SE 2 · Chaussure pour enfant",
-   "hors marques · Medicom · Medicom BE@RBRICK Gayer-Anderson Cat 1000%",
-   "femme/enfant · adidas Originals · Adistar XLG 2.0 (GS)",
-   "hors marques · Opening Ceremony · Str. Alloverroses Cutout Jeans Apparel",
-   "hors marques · CLOT · Straight Leg Jeans (Black)",
-   "hors marques · Puma · Puma H-Street OG",
-   "hors marques · S.W.C · CASSON S-STRIKE LEATHER SUEDE BLACK",
-   "femme/enfant · lemontsaintmichel.fr · TAMIETTE – T-SHIRT BICOLORE",
-   "hors marques · Trunk · Trunk Welbeck Flat Front Cotton Trousers: Olive",
-   "hors marques · KEEN · All Gender UNEEK PLT Mary Jane Sneaker  |  Birch Smooth Lea"
+   "femme/enfant · Uniqlo · Legging en polaire",
+   "femme/enfant · On · On Cloudtilt Remix - Femme Chaussures",
+   "femme/enfant · Nike · Sportswear Loose Mid-Rise 3\" Fleece Shorts",
+   "hors marques · Opening Ceremony · Combo Warped Logo Sweater Apparel",
+   "hors marques · Soulland · Margaret pants",
+   "femme/enfant · Adidas · Adidas Taekwondo Mei W",
+   "hors marques · 771 ABRAMS & CHRONICLE · Smithstreet - Livre 1000 Deadstock Sneakers",
+   "femme/enfant · tentree · Women's Mini Mystery Box (3 Items)",
+   "hors marques · Trunk · Trunk Trebeck Merino Half Zip Sweater: Charcoal",
+   "hors marques · KEEN · All Gender UNEEK PLT Mary Jane Sneaker  |  Black Smooth Lea"
   ]
  }
 }
