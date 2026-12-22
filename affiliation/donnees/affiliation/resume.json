@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-22T03:40:27",
- "n_actifs": 2028,
- "n_total": 3301,
+ "maj": "2026-12-22T06:40:28",
+ "n_actifs": 2020,
+ "n_total": 3291,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,7 +11,7 @@
  "sources": {
   "uniqlo": 172,
   "nike": 114,
-  "nike_total_site": 1210,
+  "nike_total_site": 1213,
   "footshop": 0,
   "4elementos.com": 167,
   "4elementos.com_total": 167,
@@ -25,14 +25,14 @@
   "smi_shopify_stadiumgoods.com": 14,
   "smi_shopify_thedoublef.com": 7,
   "smi_shopify_thejacketmaker.com": 6,
-  "nuit_carhartt.com": 105,
+  "nuit_carhartt.com": 103,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
   "nuit_footlocker.fr": 96,
-  "nuit_footpatrol.fr": 223,
-  "nuit_sizeofficial.fr": 392,
+  "nuit_footpatrol.fr": 221,
+  "nuit_sizeofficial.fr": 379,
   "snipes.com": 400,
-  "snipes.com_total": 1334,
+  "snipes.com_total": 1327,
   "solebox.com": 400,
   "solebox.com_total": 2808,
   "scrap_revendeurs": 10,
@@ -41,8 +41,9 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5755 → 3301 (1457 hors marques, 997 femme/enfant)",
-  "Liens SMI créés en fin de passage : 0/58",
+  "Footshop/Diggeur : <urlopen error _ssl.c:1112: The handshake operation timed out>",
+  "Filtre marques du cœur + homme/unisexe : 5738 → 3291 (1453 hors marques, 994 femme/enfant)",
+  "Liens SMI créés en fin de passage : 0/53",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -261,21 +262,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5755,
-  "hors_marques": 1457,
-  "femme_enfant": 997,
-  "apres": 3301,
+  "avant": 5738,
+  "hors_marques": 1453,
+  "femme_enfant": 994,
+  "apres": 3291,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · On · On Cloudtilt Remix - Femme Chaussures",
-   "femme/enfant · ASICS SportStyle · GEL Kinetic Fluent",
-   "hors marques · J. W. Anderson · Checkboard Applique Shirt Apparel",
-   "hors marques · Soulland · Becca shorts",
-   "femme/enfant · Adidas · Adidas Taekwondo Mei Ballet W",
-   "hors marques · AMEN CANDLES · Luminous Beings Hikari Sculpture",
+   "femme/enfant · New Balance · New Balance 740 - Femme Chaussures",
+   "hors marques · Karl Kani · 89 LXRY PRM`26",
+   "hors marques · Wales Bonner · WAILERS PLASTRON SHIRT Apparel",
+   "hors marques · SS25 · Funnel Neck Jacket - Black",
+   "hors marques · Unknown · Reversible Mountain Puffer",
+   "femme/enfant · M05 · Merci - Sweat Enfant Gothique Non Merci - Gris",
    "hors marques · Wax London · Tellaro - Light Blue Flower Jacquard Shirt",
-   "hors marques · Trunk · Trunk Welbeck Flat Front Cotton Trousers: Bone",
-   "hors marques · KEEN · All Gender UNEEK PLT Mary Jane Sneaker  |  Black Smooth Lea"
+   "hors marques · Mühlbauer · Mühlbauer Fur Felt Trilby Hat: Navy",
+   "femme/enfant · KEEN · Women's UNEEK 360 Sneaker  |  Vapor/Star White"
   ]
  }
 }
