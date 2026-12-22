@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-22T12:40:27",
- "n_actifs": 1875,
- "n_total": 3146,
+ "maj": "2026-12-22T18:40:23",
+ "n_actifs": 2011,
+ "n_total": 3282,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,10 +10,11 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 112,
-  "nike_total_site": 1217,
+  "nike": 114,
+  "nike_total_site": 1205,
   "footshop": 0,
-  "4elementos.com": 0,
+  "4elementos.com": 166,
+  "4elementos.com_total": 166,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -31,17 +32,16 @@
   "nuit_footpatrol.fr": 221,
   "nuit_sizeofficial.fr": 379,
   "snipes.com": 400,
-  "snipes.com_total": 1327,
+  "snipes.com_total": 1377,
   "solebox.com": 400,
-  "solebox.com_total": 2808,
+  "solebox.com_total": 2859,
   "scrap_revendeurs": 10,
   "tout_scrap": 2500,
   "tout_boutiques": 76
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "4 Elementos : Expecting value: line 1 column 1 (char 0)",
-  "Filtre marques du cœur + homme/unisexe : 5569 → 3146 (1433 hors marques, 990 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5737 → 3282 (1470 hors marques, 985 femme/enfant)",
   "Liens SMI créés en fin de passage : 0/53",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
@@ -236,6 +236,7 @@
   }
  ],
  "revendeurs_actifs": [
+  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -260,21 +261,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5569,
-  "hors_marques": 1433,
-  "femme_enfant": 990,
-  "apres": 3146,
+  "avant": 5737,
+  "hors_marques": 1470,
+  "femme_enfant": 985,
+  "apres": 3282,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "hors marques · UGG · UGG Classic Ultra Mini",
-   "femme/enfant · adidas Originals · Firebrid Tracktop",
-   "hors marques · Wacko Maria · Jean- Michael Basquiat / S/S Hawaiian Shirt ( Type-3 ) Apparel",
-   "hors marques · CLOT x Mitchell & Ness · 76ers 96-97 Knit Jacquard Shorts",
-   "hors marques · Puma · Puma Mostro Camo II",
-   "hors marques · S.W.C · CASSON S-STRIKE LEATHER SUEDE WHITE",
-   "femme/enfant · Nike · Nike WMNS ASTRA ULTRA",
-   "hors marques · Trunk · Trunk Welbeck Flat Front Cotton Trousers: Light Beige",
-   "hors marques · KEEN · All Gender UNEEK Leather Sneaker  |  Pale Lilac/Plaza Taupe"
+   "femme/enfant · New Balance · New Balance 740 - Femme Chaussures",
+   "femme/enfant · Urban Classics · Ladies Balloon Fit Jeans",
+   "femme/enfant · adidas Originals · x Bad Bunny Mercedes Wmns Adiracer GT Sneaker",
+   "hors marques · Soulland · Finn Pants",
+   "femme/enfant · Adidas · Adidas Japan W",
+   "hors marques · KINRADEN · Unity ring",
+   "hors marques · Wax London · Naples - Natural Mini Geometric Knitted Polo",
+   "hors marques · Mühlbauer · Mühlbauer Fur Felt Trilby Hat: Navy",
+   "hors marques · KEEN · All Gender UNEEK Leather Sneaker  |  Oak Buff/Plaza Taupe"
   ]
  }
 }
