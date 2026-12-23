@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-23T09:40:26",
- "n_actifs": 1993,
- "n_total": 3264,
+ "maj": "2026-12-23T18:40:26",
+ "n_actifs": 2002,
+ "n_total": 3273,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,7 +11,7 @@
  "sources": {
   "uniqlo": 172,
   "nike": 111,
-  "nike_total_site": 1191,
+  "nike_total_site": 1177,
   "footshop": 0,
   "4elementos.com": 163,
   "4elementos.com_total": 163,
@@ -32,16 +32,16 @@
   "nuit_footpatrol.fr": 221,
   "nuit_sizeofficial.fr": 379,
   "snipes.com": 400,
-  "snipes.com_total": 1334,
+  "snipes.com_total": 1376,
   "solebox.com": 400,
-  "solebox.com_total": 2875,
+  "solebox.com_total": 2847,
   "scrap_revendeurs": 10,
   "tout_scrap": 2500,
   "tout_boutiques": 76
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5731 → 3264 (1484 hors marques, 983 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5731 → 3273 (1467 hors marques, 991 femme/enfant)",
   "Liens SMI créés en fin de passage : 0/53",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
@@ -262,19 +262,19 @@
  ],
  "filtres": {
   "avant": 5731,
-  "hors_marques": 1484,
-  "femme_enfant": 983,
-  "apres": 3264,
+  "hors_marques": 1467,
+  "femme_enfant": 991,
+  "apres": 3273,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
    "femme/enfant · On · On Cloudtilt - Femme Chaussures",
-   "femme/enfant · adidas Originals · Campus 00s",
-   "hors marques · Aspesi · Bruce Shirt Apparel",
-   "hors marques · Nadia Wire ApS · Secret stripes jumper",
-   "hors marques · 247 · 247 DNA Seamless Shorts - Titanium",
-   "hors marques · By Far · By Far Clara Gloss - Olive",
-   "hors marques · Wax London · Luca - Washed Beige Organic Cotton Denim Shorts",
-   "hors marques · Trunk · Trunk Welbeck Flat Front Cotton Trousers: Navy",
+   "femme/enfant · Dr. Martens · Adrian YS",
+   "femme/enfant · Autry · Wmns Sweatshirt Apparel",
+   "femme/enfant · Soulland · Jules Dress",
+   "femme/enfant · Clarks · Clarks Meridor Lo W",
+   "hors marques · Yume Yume · Yume Yume Tyre Slide Shiny - Black / Lilac",
+   "hors marques · Wax London · Didcot - Blue Double-Weave Seersucker Short-Sleeve Shirt",
+   "hors marques · Doppiaa · Doppiaa Aalghero Moleskin Pleated Trousers: Navy",
    "femme/enfant · KEEN · Women's Koven Waterproof Boot  |  Chipmunk/Violet Quartz"
   ]
  }
