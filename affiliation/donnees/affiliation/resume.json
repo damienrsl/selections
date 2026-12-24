@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-23T18:40:26",
- "n_actifs": 2002,
- "n_total": 3273,
+ "maj": "2026-12-24T09:40:26",
+ "n_actifs": 1997,
+ "n_total": 3268,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,8 +10,8 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 111,
-  "nike_total_site": 1177,
+  "nike": 109,
+  "nike_total_site": 1181,
   "footshop": 0,
   "4elementos.com": 163,
   "4elementos.com_total": 163,
@@ -32,16 +32,16 @@
   "nuit_footpatrol.fr": 221,
   "nuit_sizeofficial.fr": 379,
   "snipes.com": 400,
-  "snipes.com_total": 1376,
+  "snipes.com_total": 1343,
   "solebox.com": 400,
-  "solebox.com_total": 2847,
+  "solebox.com_total": 2844,
   "scrap_revendeurs": 10,
   "tout_scrap": 2500,
   "tout_boutiques": 76
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5731 → 3273 (1467 hors marques, 991 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5729 → 3268 (1476 hors marques, 985 femme/enfant)",
   "Liens SMI créés en fin de passage : 0/53",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
@@ -261,21 +261,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5731,
-  "hors_marques": 1467,
-  "femme_enfant": 991,
-  "apres": 3273,
+  "avant": 5729,
+  "hors_marques": 1476,
+  "femme_enfant": 985,
+  "apres": 3268,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · On · On Cloudtilt - Femme Chaussures",
-   "femme/enfant · Dr. Martens · Adrian YS",
+   "femme/enfant · adidas · adidas x Pharrell Williams Yoga Women's",
+   "hors marques · Karl Kani · 89 LXRY PRM`26",
    "femme/enfant · Autry · Wmns Sweatshirt Apparel",
-   "femme/enfant · Soulland · Jules Dress",
-   "femme/enfant · Clarks · Clarks Meridor Lo W",
-   "hors marques · Yume Yume · Yume Yume Tyre Slide Shiny - Black / Lilac",
-   "hors marques · Wax London · Didcot - Blue Double-Weave Seersucker Short-Sleeve Shirt",
-   "hors marques · Doppiaa · Doppiaa Aalghero Moleskin Pleated Trousers: Navy",
-   "femme/enfant · KEEN · Women's Koven Waterproof Boot  |  Chipmunk/Violet Quartz"
+   "hors marques · Soulland · Haven Pants",
+   "hors marques · Polo Ralph Lauren · Signature Pony Camo Slide Surplus Camo",
+   "hors marques · KINRADEN · Unity ring",
+   "hors marques · Wax London · Tellaro - Light Blue Flower Jacquard Shirt",
+   "hors marques · Trunk · Trunk Trebeck Merino Half Zip Sweater: Charcoal",
+   "hors marques · KEEN · All Gender UNEEK PLT Sneaker  |  Birch Smooth Lea"
   ]
  }
 }
