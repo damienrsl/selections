@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-25T00:40:27",
- "n_actifs": 1988,
- "n_total": 3259,
+ "maj": "2026-12-25T03:40:42",
+ "n_actifs": 1987,
+ "n_total": 3258,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,7 +10,7 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 106,
+  "nike": 105,
   "nike_total_site": 1180,
   "footshop": 0,
   "4elementos.com": 163,
@@ -41,7 +41,7 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5726 → 3259 (1477 hors marques, 990 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5725 → 3258 (1477 hors marques, 990 femme/enfant)",
   "Liens SMI créés en fin de passage : 0/53",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
@@ -261,10 +261,10 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5726,
+  "avant": 5725,
   "hors_marques": 1477,
   "femme_enfant": 990,
-  "apres": 3259,
+  "apres": 3258,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
    "femme/enfant · adidas · adidas x Pharrell Williams Yoga Women's",
