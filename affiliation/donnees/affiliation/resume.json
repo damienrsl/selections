@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-26T21:40:25",
+ "maj": "2026-12-27T00:40:22",
  "n_actifs": 1987,
  "n_total": 3259,
  "n_tout": 2500,
@@ -10,8 +10,8 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 113,
-  "nike_total_site": 1156,
+  "nike": 116,
+  "nike_total_site": 1157,
   "footshop": 0,
   "4elementos.com": 163,
   "4elementos.com_total": 163,
@@ -41,7 +41,7 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5771 → 3259 (1510 hors marques, 1002 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5774 → 3259 (1510 hors marques, 1005 femme/enfant)",
   "Liens SMI créés en fin de passage : 0/95",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
@@ -261,21 +261,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5771,
+  "avant": 5774,
   "hors_marques": 1510,
-  "femme_enfant": 1002,
+  "femme_enfant": 1005,
   "apres": 3259,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Hoka · Hoka Clifton 11 - Femme Chaussures",
-   "hors marques · Pegador · Jovren Structured Shorts",
-   "hors marques · Aspesi · Flow Pants Apparel",
-   "hors marques · Phipps · Treescape Blanket Multicolor",
-   "hors marques · 247 · 247 Technical Cargo Pant - Terrain",
-   "hors marques · MP5 · Calot Grey / White",
-   "hors marques · YEHUAFAN · Brushed Wool Coat",
-   "hors marques · 2100 GAZEX · Merci - Drap-Housse En Gaze De Coton - Brun Haussmann",
-   "femme/enfant · KEEN · Women's Koven Waterproof Boot  |  Chipmunk/Violet Quartz"
+   "femme/enfant · adidas · adidas Samba OG - Femme Chaussures",
+   "femme/enfant · Nike · Sportswear Woven Shorts",
+   "hors marques · GR10K · Replicated Pants Apparel",
+   "hors marques · Guess USA · Two Tone Hooded Sweatshirt Brown",
+   "hors marques · SC24 · Luggage Tag Hoodie - Jet Black",
+   "hors marques · MP5 · Calot Black / Silver",
+   "hors marques · CLAE · DEANE",
+   "hors marques · 2100 GAZEX · Merci x Caramel - Housse De Couette En Gaze De Coton - Blanc De Meudon",
+   "femme/enfant · KEEN · Women's Vista Energy (Carbon Toe)  |  Magnet/Rhubarb"
   ]
  }
 }
