@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-26T12:40:24",
- "n_actifs": 1988,
- "n_total": 3260,
+ "maj": "2026-12-26T15:40:25",
+ "n_actifs": 1850,
+ "n_total": 3122,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,10 +11,9 @@
  "sources": {
   "uniqlo": 172,
   "nike": 113,
-  "nike_total_site": 1161,
+  "nike_total_site": 1162,
   "footshop": 0,
-  "4elementos.com": 163,
-  "4elementos.com_total": 163,
+  "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -41,7 +40,8 @@
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5771 → 3260 (1507 hors marques, 1004 femme/enfant)",
+  "4 Elementos : Expecting value: line 1 column 1 (char 0)",
+  "Filtre marques du cœur + homme/unisexe : 5608 → 3122 (1487 hors marques, 999 femme/enfant)",
   "Liens SMI créés en fin de passage : 0/95",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
@@ -236,7 +236,6 @@
   }
  ],
  "revendeurs_actifs": [
-  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -261,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5771,
-  "hors_marques": 1507,
-  "femme_enfant": 1004,
-  "apres": 3260,
+  "avant": 5608,
+  "hors_marques": 1487,
+  "femme_enfant": 999,
+  "apres": 3122,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · adidas · adidas Handball Spezial - Femme Chaussures",
-   "femme/enfant · Nike · Sportswear Woven Shorts",
-   "hors marques · Aspesi · Flow Pants Apparel",
-   "hors marques · Guess USA · Two Tone Hooded Sweatshirt Red",
-   "hors marques · Coming Of Age · Coming Of Age Short Sleeve Hoodie - White",
-   "femme/enfant · Adidas · Campus 00s W Crystal White / Core Black / Off White",
-   "femme/enfant · KUNDO · K- 39 Alzir Diamond Band Ring",
-   "hors marques · 2100 GAZEX · Merci x Caramel - Drap-Housse En Gaze De Coton - Vert 77 Rue De Varenne",
-   "femme/enfant · KEEN · Women's Koven Waterproof Shoe  |  Magnet/Violet Quartz"
+   "hors marques · PUMA · PUMA VS-1",
+   "femme/enfant · Dr. Martens · Adrian YS",
+   "hors marques · Aspesi · Mod. M249 Crewneck Pullover Apparel",
+   "hors marques · PUMA · PUMA Mostro Camo Black / Cast Iron",
+   "hors marques · SC24 · Luggage Tag T-Shirt - Antique White",
+   "hors marques · CDG Play · CT70 Hi Big Heart Grey",
+   "hors marques · Wax London · Naples - Grey Marl Diamond Stripe Knitted Polo",
+   "hors marques · Merci · Merci - Housse Canapé Convertible - Bleu Pétrole",
+   "hors marques · KEEN · Men's Koven Waterproof Hiking Shoe  |  Dark Olive/Symphonic Sunset"
   ]
  }
 }
