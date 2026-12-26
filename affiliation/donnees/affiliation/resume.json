@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-25T21:40:25",
- "n_actifs": 1989,
- "n_total": 3260,
+ "maj": "2026-12-26T01:01:58",
+ "n_actifs": 1620,
+ "n_total": 2891,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -9,12 +9,10 @@
  },
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
-  "uniqlo": 172,
-  "nike": 108,
-  "nike_total_site": 1167,
+  "uniqlo": 0,
+  "nike": 0,
   "footshop": 0,
-  "4elementos.com": 163,
-  "4elementos.com_total": 163,
+  "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -32,16 +30,18 @@
   "nuit_footpatrol.fr": 221,
   "nuit_sizeofficial.fr": 379,
   "snipes.com": 400,
-  "snipes.com_total": 1302,
+  "snipes.com_total": 1293,
   "solebox.com": 400,
-  "solebox.com_total": 2778,
+  "solebox.com_total": 2772,
   "scrap_revendeurs": 10,
   "tout_scrap": 2500,
   "tout_boutiques": 76
  },
  "notes": [
-  "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5728 → 3260 (1480 hors marques, 988 femme/enfant)",
+  "Uniqlo : Read from remote host 5.223.39.238: Connection reset by peer\nclient_loop: send disconnect: Broken pipe\nConnection to 100.125.157.100 closed by remote host.\nclient_loop: send disconnect: Broken pipe",
+  "Nike : Command '['/Users/damienroussel/.local/share/damienprime/cerveau/ssh', 'python3 ~/tokn/outils/nike-wall.py 8']' timed out after 300 seconds",
+  "4 Elementos : Expecting value: line 1 column 1 (char 0)",
+  "Filtre marques du cœur + homme/unisexe : 5285 → 2891 (1461 hors marques, 933 femme/enfant)",
   "Liens SMI créés en fin de passage : 0/53",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
@@ -236,7 +236,6 @@
   }
  ],
  "revendeurs_actifs": [
-  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -247,7 +246,6 @@
   "Michele Franzese Moda",
   "Mous",
   "New Era Cap FR",
-  "Nike",
   "Padel Market",
   "Reebok",
   "Reebok FR",
@@ -257,25 +255,24 @@
   "Stadium Goods FR",
   "The DoubleF",
   "The Jacket Maker",
-  "Uniqlo",
   "solebox"
  ],
  "filtres": {
-  "avant": 5728,
-  "hors_marques": 1480,
-  "femme_enfant": 988,
-  "apres": 3260,
+  "avant": 5285,
+  "hors_marques": 1461,
+  "femme_enfant": 933,
+  "apres": 2891,
   "exemples_retires": [
-   "femme/enfant · Uniqlo · Legging en polaire",
-   "hors marques · UGG · UGG Classic Ultra Mini Embossed Boot",
-   "femme/enfant · Karl Kani · 89 UP 23",
-   "femme/enfant · Autry · Wmns Reelwind Low Sneaker Female Pink",
-   "hors marques · CLOT · Corduroy Hooded Shirt (Beige)",
-   "hors marques · ERL · ERL Pleated Chino Shorts",
-   "hors marques · The Attico · The Attico Rem Sandal - Lycra Tricot Grey",
-   "hors marques · Wax London · Kimpton - Beige Washed Linen Jacket",
-   "hors marques · Trunk · Trunk Wigmore Wool Flannel Suit Jacket: Charcoal",
-   "hors marques · KEEN · Men's Koven Waterproof Hiking Shoe  |  Dark Olive/Symphonic Sunset"
+   "femme/enfant · Carhartt · Veste isolée décontractée Carhartt Montana",
+   "hors marques · Crocs · Crocs Classic Boat Clog",
+   "femme/enfant · Nike · Sportswear Shrunken Track Jacket",
+   "hors marques · Polo Ralph Lauren · Longsleeve Hoodie Apparel",
+   "femme/enfant · CLOT x Timberland · Women's Noreen 3-Eye Lug Handsewn Boat Shoes (Wheat)",
+   "hors marques · SC25 · Border Shirt - Whisper White",
+   "hors marques · S.W.C · PEARL LEATHER SPRING WHITE",
+   "femme/enfant · LE MONT ST MICHEL · Vinis – Veste matelassée sans manches",
+   "hors marques · CQP · CQP Astra Suede Chukka Boot: Taupe",
+   "femme/enfant · KEEN · Women's UNEEK WK Sneaker  |  Cameo Rose/Pink Flambe"
   ]
  }
 }
