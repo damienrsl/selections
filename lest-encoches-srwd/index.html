@@ -1,0 +1,316 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>LEST · Déclinaisons</title>
+<meta name="theme-color" content="#0A0A0B">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* Mio OS — jetons et composants pour les pages montrées à côté des consoles (board.sh show) et les artefacts.
+   Même DA que Mio OS (public/os/tokens.css) : noir doux, cartes arrondies, Geist, petites capitales mono, un seul accent.
+   Less is more : peu de couleurs, peu de bordures, de l'air, pas de fond à points, pas d'ombre, pas de dégradé décoratif.
+   Copier ce bloc en haut du <style> de la page, avec :
+   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+   L'accent d'Emilio est dans ~/.config/mio-os/accent : si le fichier existe, mets sa valeur dans --accent. */
+:root{
+  color-scheme:dark;
+  --bg:#0A0A0B; --panel:#131315; --panel-2:#1A1A1D;
+  --line:#242428; --line-2:#2E2E33;
+  --fg:#F4F4F5; --fg-2:#A1A1A8; --fg-3:#8B8B93;
+  --accent:#F4F4F5;
+  /* Les états, pas un de plus : à toi / attention, fini / bon, en panne / mauvais */
+  --warn:#F5C451; --ok:#4FE0B0; --bad:#F7A8D0;
+  --ui:"Geist","Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; --mono:"Geist Mono","SF Mono",ui-monospace,Menlo,monospace;
+  --r:28px; --r-2:14px; --doux:cubic-bezier(.3,0,.2,1);
+  /* anciens noms (pages faites avec le look Agent Board) : ils pointent sur la DA de Mio OS */
+  --panel-solid:var(--panel); --tile:var(--panel); --tile-head:var(--panel-2); --line-3:#3A3A40; --dot:transparent;
+  --accent-2:var(--accent); --accent-soft:color-mix(in srgb,var(--accent) 14%,transparent);
+  --ok-soft:color-mix(in srgb,var(--ok) 14%,transparent); --bad-soft:color-mix(in srgb,var(--bad) 14%,transparent); --paused:var(--fg-3); --shadow:none;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg)}
+body{color:var(--fg);font:400 16px/1.5 var(--ui);-webkit-font-smoothing:antialiased}
+h1{margin:0;font-size:40px;line-height:1.05;font-weight:500;letter-spacing:-.03em}
+h2{margin:0;font-size:22px;line-height:1.2;font-weight:500;letter-spacing:-.02em}
+h3{margin:0;font-size:17px;line-height:1.3;font-weight:500;letter-spacing:-.01em}
+p{margin:0;color:var(--fg-2)}
+a{color:inherit;text-underline-offset:3px;text-decoration-color:var(--fg-3)}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;padding:0}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* Mise en page : une colonne centrée, de l'air entre les blocs */
+.page{max-width:1080px;margin:0 auto;padding:40px 24px 96px;display:flex;flex-direction:column;gap:36px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+.eyebrow{font:500 12px/1.2 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--fg-3)}
+.big{font-size:88px;line-height:.9;font-weight:500;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+
+/* Cartes et lignes */
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:22px;display:flex;flex-direction:column;gap:14px;min-width:0}
+.rows{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:6px 22px}
+.row{display:flex;align-items:center;gap:14px;min-height:56px}
+.rows .row + .row{border-top:1px solid var(--line)}
+
+/* Boutons : pilules ; le principal est clair sur fond sombre */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:44px;padding:0 20px;border-radius:999px;border:1px solid var(--line-2);font-size:15px;font-weight:500;text-decoration:none;color:var(--fg);white-space:nowrap;transition:transform .15s,background .2s,border-color .2s}
+.btn:hover{background:var(--panel-2);border-color:var(--fg-3)}
+.btn:active{transform:scale(.96)}
+.btn.primary{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.btn.primary:hover{background:color-mix(in srgb,var(--fg) 86%,var(--bg))}
+.btn.ghost{border-color:transparent;color:var(--fg-2)}
+
+/* Pastilles d'état */
+.chip{display:inline-flex;align-items:center;align-self:flex-start;gap:8px;height:28px;padding:0 12px;border-radius:14px;border:1px solid var(--line-2);font-size:13px;font-weight:500;color:var(--fg-2);white-space:nowrap}
+.chip .ld{width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.chip.accent{border-color:color-mix(in srgb,var(--accent) 45%,transparent);color:var(--accent)}
+.chip.ok{color:var(--ok)} .chip.warn{color:var(--warn)} .chip.bad{color:var(--bad)}
+
+/* Tableaux et code */
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;font:500 12px/1.2 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--fg-3);padding:10px 12px 10px 0}
+td{padding:14px 12px 14px 0;border-top:1px solid var(--line)}
+code,.mono{font-family:var(--mono);font-size:13px}
+pre{margin:0;background:var(--bg);border:1px solid var(--line);border-radius:var(--r-2);padding:14px;overflow-x:auto}
+@media (max-width:760px){h1{font-size:32px}.big{font-size:64px}.page{padding:24px 16px 80px;gap:28px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.tete{display:flex;flex-direction:column;gap:12px}
+.tete p{max-width:760px}
+.reglages{display:flex;flex-direction:column;gap:10px;position:sticky;top:0;z-index:6;background:var(--bg);
+  padding:12px 0;margin:-12px 0}
+.barre{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center}
+.seg{display:inline-flex;flex-wrap:wrap;border:1px solid var(--line-2);border-radius:22px;padding:3px;gap:2px}
+.seg button{height:34px;padding:0 13px;border-radius:999px;font-size:14px;font-weight:500;color:var(--fg-2);
+  display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.seg button[aria-pressed=true]{background:var(--fg);color:var(--bg)}
+.seg button small{font:500 11px/1 var(--mono);opacity:.7}
+.compte{color:var(--fg-3)}
+.barre .lp-moi{margin-left:auto}
+.coul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px 14px}
+.c{margin:0;display:flex;flex-direction:column;gap:8px;min-width:0}
+.c a{display:block;border-radius:var(--r-2);overflow:hidden;background:#fff;outline:2px solid transparent;
+  outline-offset:2px;transition:outline-color .2s var(--doux);aspect-ratio:4/5;position:relative}
+.c img{display:block;width:100%;height:100%;object-fit:cover}
+.c .attente{position:absolute;inset:0;display:flex;align-items:flex-end;justify-content:center;padding:14px;
+  font:500 11px/1.2 var(--mono);letter-spacing:.08em;text-transform:uppercase}
+.c .attente i{position:absolute;left:22%;right:22%;top:14%;bottom:20%;border-radius:12px}
+.c.gardee a{outline-color:var(--fg)}
+.c figcaption{display:grid;grid-template-columns:auto 1fr auto;align-items:center;column-gap:9px;row-gap:1px}
+.ech{grid-row:1/3;width:46px;height:30px;border-radius:7px;background-size:cover;background-position:center;
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.14)}
+.c h3{font:500 14px/1.2 var(--mono);letter-spacing:.02em;min-width:0}
+.info{color:var(--fg-3);font-size:12px;line-height:1.3;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+.garder{grid-row:1/3;grid-column:3;width:36px;height:36px;border-radius:18px;border:1px solid var(--line-2);
+  color:var(--fg-3);font-size:17px;line-height:1;display:flex;align-items:center;justify-content:center}
+.garder[aria-pressed=true]{background:var(--fg);border-color:var(--fg);color:var(--bg)}
+.fam{grid-column:1/-1;margin-top:18px}
+.fam:first-child{margin-top:0}
+.choix{position:sticky;bottom:14px;z-index:5;flex-direction:row;flex-wrap:wrap;align-items:center;gap:10px 14px;
+  padding:12px 14px 12px 22px;border-radius:999px;background:var(--panel-2);border-color:var(--line-2)}
+.choix[hidden]{display:none}
+.choix p{flex:1;min-width:200px;color:var(--fg);font-size:14px}
+.choix .btn{height:40px;padding:0 16px;font-size:14px}
+.choix .btn[aria-pressed=true]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.vide{color:var(--fg-3);padding:40px 0}
+.vis{position:fixed;inset:0;z-index:50;background:var(--bg);display:none;flex-direction:column}
+.vis.ouverte{display:flex}
+.vis-scene{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;gap:14px;padding:56px 64px 8px}
+.vis-scene figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:8px;flex:none;
+  width:min(calc((100vw - 156px) / 3),calc((100vh - 190px) * .8));width:min(calc((100vw - 156px) / 3),calc((100dvh - 190px) * .8))}
+.vis-scene img,.vis-scene .cadre{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:contain;
+  border-radius:var(--r-2);background:#fff}
+.vis-scene .cadre{position:relative}
+.vis-scene .cadre i{position:absolute;left:22%;right:22%;top:14%;bottom:20%;border-radius:12px}
+.vis-scene figcaption{font:500 11px/1.2 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--fg-3)}
+.vis-bas{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px 16px;padding:8px 16px 18px}
+.vis-bas .ech{width:120px;height:60px;border-radius:10px}
+.vis-bas h3{font:500 15px/1.2 var(--mono)}
+.vis-bas p{font-size:13px}
+.vis-bas .garder{width:40px;height:40px;border-radius:20px;font-size:18px}
+.vis-bouton{position:absolute;width:44px;height:44px;border-radius:22px;border:1px solid var(--line-2);
+  background:var(--panel);color:var(--fg);font-size:22px;line-height:1;display:flex;align-items:center;justify-content:center}
+.vis-fermer{top:12px;right:12px}
+.vis-prec{left:12px;top:50%;transform:translateY(-50%)}
+.vis-suiv{right:12px;top:50%;transform:translateY(-50%)}
+@media (max-width:900px){.coul{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (min-width:641px){.vis-bas .seg-m{display:none}}
+@media (max-width:640px){.reglages{position:static;z-index:auto}.coul{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 10px}
+ .seg button{padding:0 9px;font-size:13px}.choix{border-radius:var(--r-2);padding:12px}.choix p{min-width:100%}
+ .vis-scene{padding:56px 8px 4px}.vis-scene figure:not(.actif){display:none}
+ .vis-scene figure{width:min(calc(100vw - 16px),calc((100vh - 270px) * .8));width:min(calc(100vw - 16px),calc((100dvh - 270px) * .8))}
+ .vis-prec,.vis-suiv{display:none}.c figcaption{grid-template-columns:auto 1fr auto;column-gap:7px}
+ .ech{width:34px;height:24px}}
+/* grand écran (34 pouces, 3440 px) : toute la largeur, vignettes d'environ 13 % de l'écran (7 par rangée en 3440) */
+@media (min-width:2200px){
+ .page{max-width:none;padding-left:48px;padding-right:48px}
+ .coul{grid-template-columns:repeat(auto-fill,minmax(max(240px,13.5vw),1fr))}
+ .choix{width:min(100%,1200px);align-self:center}
+}
+
+[hidden]{display:none!important}
+.lp-qui{position:absolute;left:8px;bottom:8px;display:flex;gap:3px;pointer-events:none;z-index:1}
+.lp-qui b{width:22px;height:22px;border-radius:11px;background:#0A0A0B;color:#F4F4F5;font:600 11px/22px var(--ui);text-align:center}
+.lp-qui b.moi{background:var(--accent);color:#0A0A0B}
+.lp-moi{height:34px;padding:0 13px;border-radius:999px;border:1px solid var(--line-2);font-size:14px;font-weight:500;
+  color:var(--fg-2);display:inline-flex;align-items:center;gap:5px;white-space:nowrap}
+.lp-moi b{color:var(--fg);font-weight:500}
+.lp-par button small{font:500 11px/1 var(--mono);opacity:.7}
+.lp-vis{color:var(--fg-2)}
+.lp-fond{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.62);display:flex;align-items:center;justify-content:center;padding:16px}
+.lp-carte{width:min(100%,440px);background:var(--panel);border:1px solid var(--line-2);border-radius:var(--r);padding:24px;
+  display:flex;flex-direction:column;gap:14px}
+.lp-carte:focus{outline:none}
+.lp-carte p:not(.eyebrow){font-size:15px}
+.lp-noms{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.lp-noms .btn{padding:0 10px}
+.lp-noms .btn[aria-pressed=true]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.lp-carte .ghost{align-self:center}
+.lp-msg{position:fixed;left:50%;bottom:96px;transform:translateX(-50%);z-index:70;background:var(--fg);color:var(--bg);
+  padding:10px 18px;border-radius:999px;font-size:14px;width:max-content;max-width:calc(100vw - 32px)}
+@media (max-width:640px){.lp-fond{align-items:flex-end;padding:0}.lp-carte{border-radius:var(--r) var(--r) 0 0;padding:22px 18px 30px}}
+
+/* ajouts « Déclinaisons » : uniquement avec les jetons et composants d'Emilio */
+.qui{display:flex;gap:6px;align-items:center}
+.qui span{width:28px;height:28px;border-radius:50%;border:1px solid var(--line-2);color:var(--fg-3);font:500 12px/1 var(--mono);display:flex;align-items:center;justify-content:center}
+.qui span.on{background:var(--fg);border-color:var(--fg);color:var(--bg)}
+.qui b{margin-left:auto;font:500 12px/1 var(--mono);color:var(--fg-3)}
+.c .vf{font:500 11px/1.2 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--warn)}
+.liste{margin:0;padding-left:18px;color:var(--fg-2);font-size:15px;line-height:1.55}.liste b{color:var(--fg);font-weight:500}
+pre#res{white-space:pre-wrap;font-size:13px;line-height:1.55;color:var(--fg)}
+.bloc2{display:flex;flex-wrap:wrap;gap:10px}
+.encs{display:flex;flex-direction:column;gap:44px}
+.enc-tete{display:flex;flex-direction:column;gap:6px;margin-bottom:18px}
+.enc-tete h2 small{font:500 13px/1 var(--mono);color:var(--fg-3);letter-spacing:.02em;margin-left:10px;white-space:nowrap}
+.coul .c figcaption{grid-template-columns:auto 1fr}
+.encs .info{white-space:normal}
+@media (min-width:901px){.encs .coul{grid-template-columns:repeat(var(--n,4),minmax(0,1fr))}}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+td.n{font-family:var(--mono);font-size:14px}
+#voir{position:fixed;inset:0;z-index:60;background:var(--bg);display:none;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:16px}
+#voir img{max-width:100%;max-height:80vh;object-fit:contain;border-radius:var(--r-2);background:#fff}
+#toast{position:fixed;left:16px;right:16px;bottom:20px;max-width:420px;margin:0 auto;background:var(--fg);color:var(--bg);border-radius:999px;padding:12px 18px;font-size:15px;font-weight:500;z-index:70;display:none;text-align:center}
+</style></head><body>
+<main class="page">
+<header class="tete">
+<p class="eyebrow">LEST · Déclinaisons · 3 encoches</p>
+<h1>Déclinaisons</h1>
+<p id="intro" style="color:var(--fg)"></p>
+<div class="barre" id="chips"></div>
+<div class="barre"><button class="btn primary" id="rt" type="button">Retirer au hasard</button><button class="btn" id="cl" type="button">Copier le lien de ce tirage</button><button class="btn ghost" id="t0" type="button" hidden>Revenir au premier tirage</button></div>
+</header>
+<div class="reglages">
+<div class="barre"><div class="seg" id="sN"></div><div class="seg" id="sF"></div><div class="seg" id="sV"></div></div>
+</div>
+<div class="encs" id="encs"></div>
+<section class="card" id="verif"></section>
+<section class="card" id="regles"></section>
+<section class="tete"><p class="eyebrow">Résumé à partager</p><h2>Prêt à coller dans le groupe côté création</h2></section>
+<section class="card">
+<pre id="res"></pre>
+<div class="bloc2"><button class="btn primary" id="pt" type="button">Partager le résumé</button><button class="btn" id="c0" type="button">Copier tout</button><button class="btn" id="ac" type="button">Actualiser les likes</button><a class="btn" id="cp" target="_blank" rel="noopener">Voir le Compromis</a></div>
+<p style="font-size:13px;color:var(--fg-3)">Les likes sont lus sur la page d'Emilio, jamais écrits : rien n'est modifié chez lui.</p>
+</section>
+</main>
+<div id="toast"></div><div id="voir"></div>
+<script>
+const DATA={"img":"https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/jpg/","co":[{"id":"noir","nom":"Noir","hex":"#1E1E20","listes":"listes 1 et 3","etat":"retenue","en":"Black"},{"id":"bordeaux","nom":"Bordeaux","hex":"#761926","listes":"listes 1 et 2","etat":"retenue","en":"Burgundy"},{"id":"vert","nom":"Vert","hex":"#526049","listes":"listes 1 et 2","etat":"retenue","en":"Green"},{"id":"marine","nom":"Marine","hex":"#262D58","listes":"listes 1 et 2","etat":"retenue","en":"Navy"},{"id":"lilas","nom":"Lilas","hex":"#A99CC0","listes":"listes 1 et 3","etat":"retenue","en":"Lilac"},{"id":"sable","nom":"Sable","hex":"#CDB698","listes":"liste 1","etat":"clair","en":"Sand"},{"id":"creme","nom":"Crème","hex":"#E6DDCB","listes":"liste 3","etat":"clair","en":"Cream"},{"id":"marron","nom":"Marron","hex":"#402D1D","listes":"liste 1","etat":"brun","en":"Dark brown"},{"id":"taupe","nom":"Taupe","hex":"#3D3832","listes":"liste 2","etat":"brun","en":"Taupe"},{"id":"tartan","nom":"Tartan rouille","hex":"#A6522F","listes":"à l'essai","etat":"essai","en":"Rust tartan"}],"cuirs":{"zd6001":{"c":"ZD6001","t":"napa","fr":"noir","cn":"黑色","hex":"#344049","ok":true},"zd6002":{"c":"ZD6002","t":"napa","fr":"brun sépia","cn":"棕褐色","hex":"#8A594B","ok":true},"zd6003":{"c":"ZD6003","t":"napa","fr":"vert anglais","cn":"英国绿","hex":"#3B494F","ok":false},"zd6004":{"c":"ZD6004","t":"napa","fr":"gris","cn":"灰色","hex":"#606464","ok":true},"zd6005":{"c":"ZD6005","t":"napa","fr":"rose poudré","cn":"藕粉色","hex":"#A27C78","ok":true},"zd6006":{"c":"ZD6006","t":"napa","fr":"bleu céleste","cn":"天青蓝","hex":"#687777","ok":true},"zd6007":{"c":"ZD6007","t":"napa","fr":"bleu foncé","cn":"深蓝色","hex":"#37424C","ok":true},"zd6008":{"c":"ZD6008","t":"napa","fr":"rouge Hermès","cn":"爱马仕红","hex":"#604249","ok":true},"zd6009":{"c":"ZD6009","t":"napa","fr":"avocat","cn":"牛油果色","hex":"#76875C","ok":true},"zd6010":{"c":"ZD6010","t":"napa","fr":"brun","cn":"棕色","hex":"#735044","ok":true},"zd6011":{"c":"ZD6011","t":"napa","fr":"rose brume","cn":"雾粉色","hex":"#CBA88F","ok":true},"zd6012":{"c":"ZD6012","t":"napa","fr":"rouge carmin","cn":"胭脂红","hex":"#8E3D48","ok":true},"zd6013":{"c":"ZD6013","t":"napa","fr":"bleu","cn":"蓝色","hex":"#3C4C65","ok":true},"zd6014":{"c":"ZD6014","t":"napa","fr":"vert forêt","cn":"森林绿色","hex":"#3F4F4B","ok":true},"zd6015":{"c":"ZD6015","t":"napa","fr":"café foncé","cn":"深咖色","hex":"#414248","ok":true},"zd6016":{"c":"ZD6016","t":"napa","fr":"gris mouette","cn":"海鸥灰","hex":"#90908A","ok":true},"zd6017":{"c":"ZD6017","t":"napa","fr":"rose macaron","cn":"马卡龙粉","hex":"#EB9D94","ok":true},"zd6018":{"c":"ZD6018","t":"napa","fr":"blanc pur","cn":"纯白色","hex":"#EDF0E9","ok":true},"zd6019":{"c":"ZD6019","t":"napa","fr":"jaune","cn":"黄色","hex":"#C69F01","ok":true},"zd6020":{"c":"ZD6020","t":"napa","fr":"rose rouge à lèvres","cn":"唇膏粉","hex":"#D46277","ok":true},"zd6021":{"c":"ZD6021","t":"napa","fr":"violet","cn":"紫色","hex":"#5A587E","ok":false},"zd6022":{"c":"ZD6022","t":"napa","fr":"bleu lac","cn":"湖蓝色","hex":"#323C43","ok":true},"zd6023":{"c":"ZD6023","t":"napa","fr":"blanc champignon","cn":"蘑菇白","hex":"#E8E3C4","ok":true},"zd6024":{"c":"ZD6024","t":"napa","fr":"vert nuit","cn":"暗夜绿色","hex":"#3B4449","ok":false},"zd6025":{"c":"ZD6025","t":"napa","fr":"rouge Ferrari","cn":"法拉利红","hex":"#BC2A34","ok":true},"zd6026":{"c":"ZD6026","t":"napa","fr":"bleu violet","cn":"紫兰色","hex":"#5D627E","ok":true},"zd6027":{"c":"ZD6027","t":"napa","fr":"violet sombre","cn":"暗紫色","hex":"#3F3F45","ok":true},"zd6028":{"c":"ZD6028","t":"napa","fr":"jaune soutenu","cn":"大黄色","hex":"#CE8422","ok":true},"zd6029":{"c":"ZD6029","t":"napa","fr":"brun clair","cn":"浅棕色","hex":"#B66543","ok":true},"zd6030":{"c":"ZD6030","t":"napa","fr":"vert encre","cn":"墨绿色","hex":"#3D464A","ok":true},"zd6031":{"c":"ZD6031","t":"napa","fr":"blanc perle","cn":"珍珠白","hex":"#CCCCAA","ok":true},"zd6032":{"c":"ZD6032","t":"napa","fr":"caramel doré","cn":"太妃金","hex":"#76503A","ok":true},"zd6033":{"c":"ZD6033","t":"napa","fr":"orange jaune","cn":"黄橙色","hex":"#BB773D","ok":true},"zd6034":{"c":"ZD6034","t":"napa","fr":"sésame","cn":"芝麻色","hex":"#966A42","ok":true},"zd6035":{"c":"ZD6035","t":"napa","fr":"brun doré","cn":"金棕色","hex":"#784A32","ok":true},"zd6036":{"c":"ZD6036","t":"napa","fr":"gris tourterelle","cn":"斑鸠灰","hex":"#756754","ok":true},"zd6037":{"c":"ZD6037","t":"napa","fr":"gris bitume","cn":"沥青灰","hex":"#6E6A5C","ok":true},"zd6038":{"c":"ZD6038","t":"napa","fr":"jaune de Naples","cn":"那不勒斯黄","hex":"#F3CF05","ok":true},"zd6039":{"c":"ZD6039","t":"napa","fr":"jaune pâle","cn":"浅黄色","hex":"#E2C761","ok":true},"zd6040":{"c":"ZD6040","t":"napa","fr":"vert clair","cn":"浅绿色","hex":"#5D8F57","ok":true},"zd6041":{"c":"ZD6041","t":"napa","fr":"bleu gris","cn":"灰蓝色","hex":"#7F989F","ok":true},"zd6042":{"c":"ZD6042","t":"napa","fr":"vert macaron","cn":"马卡龙绿","hex":"#8EB498","ok":true},"zd6043":{"c":"ZD6043","t":"napa","fr":"vert jaune","cn":"黄绿色","hex":"#62922F","ok":true},"zd6044":{"c":"ZD6044","t":"napa","fr":"jaune pavot","cn":"花菱草黄","hex":"#D78A1A","ok":true},"zd6045":{"c":"ZD6045","t":"napa","fr":"vert bambou","cn":"竹子绿","hex":"#217148","ok":true},"zd6046":{"c":"ZD6046","t":"napa","fr":"jaune poussin","cn":"小鸡黄","hex":"#E4D061","ok":true},"zd6047":{"c":"ZD6047","t":"napa","fr":"violet","cn":"罗兰紫色","hex":"#3E233D","ok":true},"zd6048":{"c":"ZD6048","t":"napa","fr":"vert pin maritime","cn":"海松绿色","hex":"#3D4840","ok":true},"zd6049":{"c":"ZD6049","t":"napa","fr":"vert pâle","cn":"白绿色","hex":"#6C7E67","ok":true},"zd6050":{"c":"ZD6050","t":"napa","fr":"jaune ambre","cn":"琥珀黄","hex":"#C99002","ok":true},"zd6051":{"c":"ZD6051","t":"napa","fr":"vert mousse","cn":"青苔绿色","hex":"#4E5745","ok":true},"zd6052":{"c":"ZD6052","t":"napa","fr":"vert bourgeon","cn":"深芽绿色","hex":"#697A2C","ok":true},"zd6053":{"c":"ZD6053","t":"napa","fr":"bleu encre","cn":"墨蓝色","hex":"#1A2929","ok":true},"zd6054":{"c":"ZD6054","t":"napa","fr":"gris beige","cn":"米杏灰色","hex":"#A19F98","ok":true},"zd6055":{"c":"ZD6055","t":"napa","fr":"gris trafic","cn":"交通灰色","hex":"#696A66","ok":true},"zd6056":{"c":"ZD6056","t":"napa","fr":"or rose","cn":"玫瑰金色","hex":"#A68E6C","ok":true},"zd6057":{"c":"ZD6057","t":"napa","fr":"bronze (métallisé)","cn":"古铜色","hex":"#897C68","ok":true},"zd6058":{"c":"ZD6058","t":"napa","fr":"argent (métallisé)","cn":"银色","hex":"#84867D","ok":true},"zd6059":{"c":"ZD6059","t":"napa","fr":"orange vif","cn":"鲜橙色","hex":"#C03D20","ok":true},"zd6060":{"c":"ZD6060","t":"napa","fr":"rose mauve","cn":"梦幻粉紫","hex":"#D4B8B6","ok":true},"zd6061":{"c":"ZD6061","t":"napa","fr":"violet taro","cn":"香芋紫色","hex":"#8F7F82","ok":true},"zd6062":{"c":"ZD6062","t":"napa","fr":"rose nude","cn":"肉粉色","hex":"#CCAB8A","ok":true},"zd6063":{"c":"ZD6063","t":"napa","fr":"vert herbe clair","cn":"浅草绿色","hex":"#A6B179","ok":true},"zd6064":{"c":"ZD6064","t":"napa","fr":"vert tige de lotus","cn":"荷径绿色","hex":"#89A869","ok":true},"zd6065":{"c":"ZD6065","t":"napa","fr":"bleu Tiffany","cn":"蒂芙尼蓝色","hex":"#A5CBBD","ok":false},"zd6066":{"c":"ZD6066","t":"napa","fr":"rose 3Q","cn":"3Q粉","hex":"#EDB4BA","ok":true},"zd6067":{"c":"ZD6067","t":"napa","fr":"gris argent","cn":"银灰色","hex":"#A7A498","ok":true},"zd6068":{"c":"ZD6068","t":"napa","fr":"brun camel","cn":"驼棕色","hex":"#7F5E44","ok":true},"zd6069":{"c":"ZD6069","t":"napa","fr":"bleu orchidée","cn":"春兰色","hex":"#809196","ok":true},"zd6070":{"c":"ZD6070","t":"napa","fr":"bleu électrique","cn":"电光蓝","hex":"#243E76","ok":true},"zd6071":{"c":"ZD6071","t":"napa","fr":"rouge vin foncé","cn":"深酒红色","hex":"#2E2A32","ok":true},"zd6072":{"c":"ZD6072","t":"napa","fr":"bleu gris","cn":"柏坊灰蓝色","hex":"#405263","ok":true},"zd6073":{"c":"ZD6073","t":"napa","fr":"bleu agate","cn":"玛瑙兰","hex":"#2B3C58","ok":true},"zd6074":{"c":"ZD6074","t":"napa","fr":"bleu marine foncé","cn":"深毛蓝色","hex":"#1C2E43","ok":true},"zd6075":{"c":"ZD6075","t":"napa","fr":"bleu noir","cn":"蓝黑色","hex":"#2D3A46","ok":true},"zd6076":{"c":"ZD6076","t":"napa","fr":"café clair","cn":"浅咖色","hex":"#1E2226","ok":false},"zd6077":{"c":"ZD6077","t":"napa","fr":"gris","cn":"相思灰色","hex":"#686B62","ok":true},"zd6078":{"c":"ZD6078","t":"napa","fr":"bleu brume","cn":"雾霾蓝","hex":"#445761","ok":true},"zd6079":{"c":"ZD6079","t":"napa","fr":"vert montagne","cn":"青山黛色","hex":"#022527","ok":true},"zd6080":{"c":"ZD6080","t":"napa","fr":"bleu marine","cn":"藏青色","hex":"#0C2247","ok":true},"zd6081":{"c":"ZD6081","t":"napa","fr":"bleu roi","cn":"解放蓝色","hex":"#18346E","ok":true},"zd6082":{"c":"ZD6082","t":"napa","fr":"bleu canard","cn":"鸭子蓝","hex":"#024861","ok":true},"zd6083":{"c":"ZD6083","t":"napa","fr":"violet psyché","cn":"迷幻紫","hex":"#915074","ok":true},"zd6084":{"c":"ZD6084","t":"napa","fr":"fuchsia","cn":"艳桃红","hex":"#BA436D","ok":true},"zd6085":{"c":"ZD6085","t":"napa","fr":"violet anémone","cn":"海葵紫","hex":"#4C1F48","ok":true},"zd6086":{"c":"ZD6086","t":"napa","fr":"rose","cn":"玫瑰粉色","hex":"#BF676E","ok":true},"zd6087":{"c":"ZD6087","t":"napa","fr":"gris perle","cn":"珍珠灰","hex":"#A39F89","ok":true},"zd6088":{"c":"ZD6088","t":"napa","fr":"blanc laine","cn":"羊毛白","hex":"#D8C59A","ok":true},"zd6089":{"c":"ZD6089","t":"napa","fr":"orange flamme","cn":"火焰橙","hex":"#C65E2A","ok":true},"zd6090":{"c":"ZD6090","t":"napa","fr":"brun tropical","cn":"热带棕色","hex":"#74503D","ok":true},"zd6091":{"c":"ZD6091","t":"napa","fr":"brun girofle","cn":"丁子茶色","hex":"#6E5D59","ok":true},"zd6092":{"c":"ZD6092","t":"napa","fr":"brun doré","cn":"黄金棕色","hex":"#7B5438","ok":true},"zd6093":{"c":"ZD6093","t":"napa","fr":"graphite","cn":"石墨色","hex":"#38444A","ok":true},"zd6094":{"c":"ZD6094","t":"napa","fr":"bleu graal","cn":"圣杯蓝","hex":"#ABADAA","ok":true},"zd6095":{"c":"ZD6095","t":"napa","fr":"lin","cn":"亚麻色","hex":"#898262","ok":true},"zd6096":{"c":"ZD6096","t":"napa","fr":"blé","cn":"大杏麦色","hex":"#CAB48B","ok":true},"zd6097":{"c":"ZD6097","t":"napa","fr":"brun feuille rousse","cn":"赤叶棕色","hex":"#84563E","ok":true},"zd6098":{"c":"ZD6098","t":"napa","fr":"blanc milkshake","cn":"奶昔白","hex":"#EDDEC0","ok":true},"zd6099":{"c":"ZD6099","t":"napa","fr":"bleu glacier","cn":"冰川蓝","hex":"#95A79E","ok":true},"zd6100":{"c":"ZD6100","t":"napa","fr":"vert cyprès","cn":"松柏绿","hex":"#253435","ok":true},"zd6101":{"c":"ZD6101","t":"napa","fr":"fauve","cn":"黄褐色","hex":"#7E5036","ok":true},"zd6102":{"c":"ZD6102","t":"napa","fr":"bleu Tiffany vif","cn":"新蒂芙尼蓝","hex":"#429FB0","ok":true},"zd6103":{"c":"ZD6103","t":"napa","fr":"vert impérial","cn":"帝王绿","hex":"#01503A","ok":true},"zd6104":{"c":"ZD6104","t":"napa","fr":"vert argile","cn":"粘土绿","hex":"#817A53","ok":false},"zd6105":{"c":"ZD6105","t":"napa","fr":"sable chaud","cn":"暖沙黄","hex":"#A67952","ok":true},"zd6106":{"c":"ZD6106","t":"napa","fr":"blanc glacier","cn":"冰川白","hex":"#998D6D","ok":false},"zd6107":{"c":"ZD6107","t":"napa","fr":"jaune vanille","cn":"香草黄","hex":"#F0D578","ok":true},"zd6108":{"c":"ZD6108","t":"napa","fr":"vert olive","cn":"橄榄绿","hex":"#5F5E3D","ok":true},"zd6109":{"c":"ZD6109","t":"napa","fr":"chocolat","cn":"巧克力色","hex":"#242526","ok":false},"zd6110":{"c":"ZD6110","t":"napa","fr":"kaki foncé","cn":"深卡其色","hex":"#33342A","ok":true},"zd6111":{"c":"ZD6111","t":"napa","fr":"chêne","cn":"橡木色","hex":"#6B5539","ok":true},"zd6112":{"c":"ZD6112","t":"napa","fr":"brun brique","cn":"砖褐色","hex":"#5F4830","ok":true},"zd6113":{"c":"ZD6113","t":"napa","fr":"vert bouteille","cn":"宝瓶绿","hex":"#22302B","ok":true},"zd6114":{"c":"ZD6114","t":"napa","fr":"bourgogne foncé","cn":"深勃艮第红","hex":"#3C353C","ok":true},"zd6115":{"c":"ZD6115","t":"napa","fr":"orange vif","cn":"活力橙","hex":"#D8391C","ok":true},"zd6116":{"c":"ZD6116","t":"napa","fr":"bleu lin","cn":"亚麻蓝","hex":"#64717A","ok":true},"zd6117":{"c":"ZD6117","t":"napa","fr":"gris éléphant","cn":"大象灰","hex":"#584E43","ok":true},"zd6118":{"c":"ZD6118","t":"napa","fr":"bleu ondine","cn":"水妖蓝","hex":"#034670","ok":true},"zd6119":{"c":"ZD6119","t":"napa","fr":"brun moineau","cn":"雀茶色","hex":"#573D36","ok":true},"zd6120":{"c":"ZD6120","t":"napa","fr":"gris trench","cn":"风衣灰","hex":"#9E896C","ok":true},"zd6121":{"c":"ZD6121","t":"napa","fr":"gris étain","cn":"锡器灰","hex":"#484A4A","ok":true},"zd6122":{"c":"ZD6122","t":"napa","fr":"gris braque","cn":"威马犬","hex":"#615348","ok":true},"zd6123":{"c":"ZD6123","t":"napa","fr":"gris orage","cn":"积雨云灰","hex":"#5C5E5B","ok":true},"zd6124":{"c":"ZD6124","t":"napa","fr":"biscuit","cn":"饼干色","hex":"#8A683F","ok":true},"zd6125":{"c":"ZD6125","t":"napa","fr":"rose sakura","cn":"樱花粉","hex":"#DA8797","ok":true},"zd6126":{"c":"ZD6126","t":"napa","fr":"jaune Milton","cn":"米尔顿黄","hex":"#F5E19D","ok":true},"zd6127":{"c":"ZD6127","t":"napa","fr":"jaune ocre","cn":"昏黄色","hex":"#CCA454","ok":true},"zd6128":{"c":"ZD6128","t":"napa","fr":"rose nude","cn":"新桥粉","hex":"#CCAB8D","ok":true},"zd6129":{"c":"ZD6129","t":"napa","fr":"bleu nuit","cn":"午夜兰","hex":"#2F3B3C","ok":true},"zd6130":{"c":"ZD6130","t":"napa","fr":"bleu de Prusse","cn":"普鲁士蓝","hex":"#1F3343","ok":true},"zd6131":{"c":"ZD6131","t":"napa","fr":"bleu marine","cn":"海军蓝","hex":"#212D40","ok":true},"zd6132":{"c":"ZD6132","t":"napa","fr":"jaune malt","cn":"麦芽糖黄","hex":"#FFDC7A","ok":true},"zd6133":{"c":"ZD6133","t":"napa","fr":"vert amande","cn":"杏仁绿","hex":"#4A5154","ok":true},"zd6134":{"c":"ZD6134","t":"napa","fr":"vert sauge","cn":"鼠尾草绿","hex":"#6A6C52","ok":true},"zd6135":{"c":"ZD6135","t":"napa","fr":"bleu de France","cn":"法国蓝","hex":"#37548F","ok":true},"zd6136":{"c":"ZD6136","t":"napa","fr":"vert citron vert","cn":"青柠绿","hex":"#384934","ok":true},"zd6137":{"c":"ZD6137","t":"napa","fr":"blanc crème","cn":"奶油白","hex":"#F7E9C0","ok":true},"zd6138":{"c":"ZD6138","t":"napa","fr":"café au lait","cn":"奶咖色","hex":"#B69881","ok":false},"zd6139":{"c":"ZD6139","t":"napa","fr":"blanc jade","cn":"玉白色","hex":"#F2F2DB","ok":true},"zd6140":{"c":"ZD6140","t":"napa","fr":"jaune oison","cn":"鹅黄色","hex":"#A86A22","ok":true},"zd6141":{"c":"ZD6141","t":"napa","fr":"vert pin","cn":"松花绿","hex":"#2D3A3F","ok":false},"zd6142":{"c":"ZD6142","t":"napa","fr":"bleu brun","cn":"褐蓝色","hex":"#192C3A","ok":true},"zd6143":{"c":"ZD6143","t":"napa","fr":"brun jaune","cn":"棕黄色","hex":"#6D3E1F","ok":true},"zd6144":{"c":"ZD6144","t":"napa","fr":"blanc grisé","cn":"茯苓白","hex":"#D3C7A6","ok":true},"zd6145":{"c":"ZD6145","t":"napa","fr":"rouge bordeaux","cn":"波尔多酒红","hex":"#342026","ok":true},"zd6146":{"c":"ZD6146","t":"napa","fr":"brun rouge","cn":"红棕色","hex":"#4C2B2B","ok":true},"zd6147":{"c":"ZD6147","t":"napa","fr":"brun châtaigne","cn":"栗棕色","hex":"#4E4240","ok":true},"zd6148":{"c":"ZD6148","t":"napa","fr":"abricot clair","cn":"奶杏色","hex":"#C3AA8F","ok":true},"zd6149":{"c":"ZD6149","t":"napa","fr":"gris clair","cn":"浅灰色","hex":"#787A76","ok":true},"zd6150":{"c":"ZD6150","t":"napa","fr":"jaune amande","cn":"杏仁黄","hex":"#E0C374","ok":true},"to1":{"c":"TO.1","t":"pebble","fr":"noir","cn":"黑色","hex":"#383838","ok":true},"to2":{"c":"TO.2","t":"pebble","fr":"blanc milkshake","cn":"奶昔白","hex":"#DBDAC6","ok":true},"to3":{"c":"TO.3","t":"pebble","fr":"brun doré","cn":"金棕","hex":"#845636","ok":true},"to4":{"c":"TO.4","t":"pebble","fr":"gris","cn":"伊特灰","hex":"#655850","ok":true},"to5":{"c":"TO.5","t":"pebble","fr":"gris éléphant","cn":"大象灰","hex":"#5F5845","ok":true},"to7":{"c":"TO.7","t":"pebble","fr":"orange flamme","cn":"火焰橙","hex":"#D6653A","ok":true},"to8":{"c":"TO.8","t":"pebble","fr":"vert amande","cn":"杏仁绿","hex":"#56605E","ok":true},"to15":{"c":"TO.15","t":"pebble","fr":"caramel doré","cn":"太妃金","hex":"#8A5D44","ok":true},"to17":{"c":"TO.17","t":"pebble","fr":"blanc laine","cn":"羊毛白","hex":"#D6D2B8","ok":true},"to18":{"c":"TO.18","t":"pebble","fr":"gris trench","cn":"风衣灰","hex":"#7E6958","ok":true},"to21":{"c":"TO.21","t":"pebble","fr":"vert velours","cn":"丝绒绿","hex":"#224E45","ok":true},"to22":{"c":"TO.22","t":"pebble","fr":"rouge bordeaux","cn":"波尔多酒红","hex":"#723635","ok":true},"to23":{"c":"TO.23","t":"pebble","fr":"rouge de Chine","cn":"中国红","hex":"#A3353D","ok":true},"to25":{"c":"TO.25","t":"pebble","fr":"violet anémone","cn":"海葵紫","hex":"#543F5A","ok":true},"to26":{"c":"TO.26","t":"pebble","fr":"orange amère","cn":"酸橙黄","hex":"#BF5A34","ok":true},"to27":{"c":"TO.27","t":"pebble","fr":"jaune de Naples","cn":"那不勒斯黄","hex":"#CEA72C","ok":true},"to29":{"c":"TO.29","t":"pebble","fr":"vert avocat","cn":"牛油果绿","hex":"#769462","ok":true},"to30":{"c":"TO.30","t":"pebble","fr":"gris ficelle","cn":"麻绳灰","hex":"#8D826A","ok":true},"to31":{"c":"TO.31","t":"pebble","fr":"bleu ciel","cn":"天空蓝","hex":"#5F7379","ok":true},"to32":{"c":"TO.32","t":"pebble","fr":"jaune poussin","cn":"小鸡黄","hex":"#C3A84D","ok":true},"to33":{"c":"TO.33","t":"pebble","fr":"bleu Malte","cn":"马耳他兰","hex":"#135968","ok":true},"to38":{"c":"TO.38","t":"pebble","fr":"macaron","cn":"马卡龙","hex":"#5E9890","ok":true},"to41":{"c":"TO.41","t":"pebble","fr":"vert Rovina","cn":"罗维纳绿","hex":"#1E8478","ok":true},"to43":{"c":"TO.43","t":"pebble","fr":"sésame","cn":"芝麻色","hex":"#9D6E44","ok":true},"to45":{"c":"TO.45","t":"pebble","fr":"gris moderne","cn":"摩登灰","hex":"#8C8067","ok":true},"to47":{"c":"TO.47","t":"pebble","fr":"bleu grec","cn":"希腊蓝","hex":"#759093","ok":true},"to48":{"c":"TO.48","t":"pebble","fr":"gris tourterelle","cn":"斑鸠灰","hex":"#B0AD90","ok":true},"to49":{"c":"TO.49","t":"pebble","fr":"violet iris","cn":"鸢尾紫","hex":"#98869C","ok":true},"to56":{"c":"TO.56","t":"pebble","fr":"biscuit","cn":"饼干色","hex":"#B17E4D","ok":true},"to75":{"c":"TO.75","t":"pebble","fr":"vert jungle","cn":"丛林绿","hex":"#898E79","ok":true},"to81":{"c":"TO.81","t":"pebble","fr":"jaune tournesol","cn":"向日葵黄","hex":"#D0B052","ok":true},"to86":{"c":"TO.86","t":"pebble","fr":"gris glacier","cn":"冰川灰","hex":"#A6A9AC","ok":true},"to88":{"c":"TO.88","t":"pebble","fr":"orange bonbon","cn":"糖果橙","hex":"#DC5F2A","ok":true},"to90":{"c":"TO.90","t":"pebble","fr":"jaune crème","cn":"奶油黄","hex":"#E0CB7C","ok":true},"to98":{"c":"TO.98","t":"pebble","fr":"mauve","cn":"锦葵紫","hex":"#BE808F","ok":false},"to102":{"c":"TO.102","t":"pebble","fr":"rose renoncule","cn":"洋牡丹粉","hex":"#BF9E99","ok":true},"to120":{"c":"TO.120","t":"pebble","fr":"violet volubilis","cn":"牵牛花紫","hex":"#6E3E5C","ok":true},"to180":{"c":"TO.180","t":"pebble","fr":"rouge bourgogne","cn":"勃艮第红","hex":"#4A282E","ok":true},"to661":{"c":"TO.661","t":"pebble","fr":"ocre","cn":"土黄色","hex":"#8A5D3C","ok":false},"to662":{"c":"TO.662","t":"pebble","fr":"gris galaxie","cn":"银河灰","hex":"#89775F","ok":true},"to663":{"c":"TO.663","t":"pebble","fr":"gris trench","cn":"风衣灰","hex":"#9A8A70","ok":true},"to665":{"c":"TO.665","t":"pebble","fr":"thé au lait","cn":"奶茶色","hex":"#B7A381","ok":true},"to666":{"c":"TO.666","t":"pebble","fr":"vert Vérone","cn":"维罗纳绿","hex":"#B2B88E","ok":true},"to667":{"c":"TO.667","t":"pebble","fr":"blanc cassé","cn":"米白色","hex":"#E1DCC5","ok":true},"to668":{"c":"TO.668","t":"pebble","fr":"beige","cn":"米黄色","hex":"#CAB993","ok":true},"to669":{"c":"TO.669","t":"pebble","fr":"rose","cn":"新粉色","hex":"#D0AFA3","ok":true},"to671":{"c":"TO.671","t":"pebble","fr":"bleu Niagara","cn":"尼加拉蓝","hex":"#708389","ok":true},"to672":{"c":"TO.672","t":"pebble","fr":"bleu lin","cn":"亚麻兰","hex":"#7B8788","ok":true},"to673":{"c":"TO.673","t":"pebble","fr":"vert bambou","cn":"竹子绿","hex":"#186E48","ok":true},"to674":{"c":"TO.674","t":"pebble","fr":"bleu Victoria","cn":"维多利亚蓝","hex":"#3072A7","ok":true},"to675":{"c":"TO.675","t":"pebble","fr":"gris fer","cn":"铁灰","hex":"#635847","ok":true},"to676":{"c":"TO.676","t":"pebble","fr":"jaune souci","cn":"金盏花黄","hex":"#DECB99","ok":true},"to677":{"c":"TO.677","t":"pebble","fr":"gris riz","cn":"稻香灰","hex":"#AEAD97","ok":true},"to678":{"c":"TO.678","t":"pebble","fr":"rose intense","cn":"极致粉","hex":"#E2615E","ok":true},"to679":{"c":"TO.679","t":"pebble","fr":"bleu nuit","cn":"午夜蓝","hex":"#3E4650","ok":true},"to680":{"c":"TO.680","t":"pebble","fr":"vert titan","cn":"泰坦绿","hex":"#70705B","ok":true},"to681":{"c":"TO.681","t":"pebble","fr":"châtaigne","cn":"板栗色","hex":"#997852","ok":true},"to682":{"c":"TO.682","t":"pebble","fr":"rose 3Q","cn":"3Q粉","hex":"#D8AA9C","ok":true},"to683":{"c":"TO.683","t":"pebble","fr":"jaune citron","cn":"柠檬黄","hex":"#CDBC6C","ok":true},"to684":{"c":"TO.684","t":"pebble","fr":"blanc pur","cn":"纯白","hex":"#E1E1E1","ok":true},"to685":{"c":"TO.685","t":"pebble","fr":"kaki","cn":"卡其","hex":"#917E68","ok":false},"to686":{"c":"TO.686","t":"pebble","fr":"bleu profond","cn":"深邃兰","hex":"#404C54","ok":true},"to687":{"c":"TO.687","t":"pebble","fr":"gris Manhattan","cn":"曼哈顿灰","hex":"#A09476","ok":true},"to689":{"c":"TO.689","t":"pebble","fr":"blanc sable","cn":"桑迪白","hex":"#DCD3B0","ok":true},"to690":{"c":"TO.690","t":"pebble","fr":"riz","cn":"稻米色","hex":"#AB9770","ok":true},"to691":{"c":"TO.691","t":"pebble","fr":"curcuma","cn":"姜黄","hex":"#9A7C50","ok":true},"to692":{"c":"TO.692","t":"pebble","fr":"cappuccino","cn":"卡布奇诺","hex":"#63574B","ok":true},"to693":{"c":"TO.693","t":"pebble","fr":"paille","cn":"稻草色","hex":"#A09079","ok":true},"to694":{"c":"TO.694","t":"pebble","fr":"noix de pécan","cn":"山核桃色","hex":"#A98965","ok":true},"to697":{"c":"TO.697","t":"pebble","fr":"terre","cn":"大地色","hex":"#A47A52","ok":true},"to698":{"c":"TO.698","t":"pebble","fr":"havane","cn":"哈瓦那色","hex":"#6E6151","ok":true},"to699":{"c":"TO.699","t":"pebble","fr":"turquoise","cn":"绿松石色","hex":"#4D4F4A","ok":true},"to700":{"c":"TO.700","t":"pebble","fr":"rouge cassis","cn":"加仑红","hex":"#544146","ok":true},"to701":{"c":"TO.701","t":"pebble","fr":"bleu Klein","cn":"卡莱茵蓝","hex":"#4270AD","ok":true},"to702":{"c":"TO.702","t":"pebble","fr":"gris roche","cn":"岩石灰","hex":"#505050","ok":true},"to703":{"c":"TO.703","t":"pebble","fr":"jaune pomelo","cn":"柚子黄","hex":"#926B4D","ok":false},"to704":{"c":"TO.704","t":"pebble","fr":"blanc perle","cn":"珍珠白","hex":"#C7C5AE","ok":true},"to705":{"c":"TO.705","t":"pebble","fr":"vert bulle","cn":"气泡绿","hex":"#C7D7BF","ok":true},"to706":{"c":"TO.706","t":"pebble","fr":"blanc nuage","cn":"云朵白","hex":"#D9CDB8","ok":true},"to707":{"c":"TO.707","t":"pebble","fr":"violet raisin","cn":"葡萄紫","hex":"#734B68","ok":true},"to708":{"c":"TO.708","t":"pebble","fr":"violet rêve","cn":"梦幻紫","hex":"#D6C4BA","ok":false},"to709":{"c":"TO.709","t":"pebble","fr":"bleu foncé","cn":"深蓝色","hex":"#374262","ok":true},"to710":{"c":"TO.710","t":"pebble","fr":"rose lotus","cn":"荷花粉","hex":"#A3857A","ok":true},"to711":{"c":"TO.711","t":"pebble","fr":"fuchsia","cn":"艳玫红","hex":"#C83561","ok":true},"to712":{"c":"TO.712","t":"pebble","fr":"bleu électrique","cn":"电光蓝","hex":"#32515C","ok":true},"to713":{"c":"TO.713","t":"pebble","fr":"rose intense","cn":"极致粉","hex":"#F49A9D","ok":true},"to714":{"c":"TO.714","t":"pebble","fr":"amande","cn":"杏仁色","hex":"#896E51","ok":true},"to715":{"c":"TO.715","t":"pebble","fr":"blanc berger","cn":"牧羊白","hex":"#E0D7BA","ok":true},"to716":{"c":"TO.716","t":"pebble","fr":"prune","cn":"梅紫","hex":"#D0646D","ok":false},"to718":{"c":"TO.718","t":"pebble","fr":"bleu profond","cn":"深邃蓝","hex":"#343D4C","ok":true},"to719":{"c":"TO.719","t":"pebble","fr":"bleu ciel","cn":"天空蓝","hex":"#C7D7D6","ok":true},"to720":{"c":"TO.720","t":"pebble","fr":"blanc berger","cn":"牧羊白","hex":"#D2CAB6","ok":true},"to721":{"c":"TO.721","t":"pebble","fr":"bleu lune","cn":"品月蓝","hex":"#365A68","ok":true},"to722":{"c":"TO.722","t":"pebble","fr":"gris graphite","cn":"石墨灰","hex":"#706E63","ok":true},"to723":{"c":"TO.723","t":"pebble","fr":"vert émeraude","cn":"祖母绿","hex":"#2A483D","ok":true},"to724":{"c":"TO.724","t":"pebble","fr":"abricot","cn":"洋杏色","hex":"#B7905C","ok":true},"to725":{"c":"TO.725","t":"pebble","fr":"bois naturel","cn":"原木色","hex":"#725C49","ok":true},"to726":{"c":"TO.726","t":"pebble","fr":"jaune abricot","cn":"杏黄色","hex":"#B68451","ok":true},"to727":{"c":"TO.727","t":"pebble","fr":"curcuma","cn":"姜黄色","hex":"#98774A","ok":true},"to729":{"c":"TO.729","t":"pebble","fr":"blanc coquillage","cn":"海贝白","hex":"#BEB39E","ok":true},"to730":{"c":"TO.730","t":"pebble","fr":"gris château","cn":"城堡灰","hex":"#AA947C","ok":true},"to731":{"c":"TO.731","t":"pebble","fr":"jaune paille","cn":"稻草黄","hex":"#9F7441","ok":true},"to732":{"c":"TO.732","t":"pebble","fr":"ébène","cn":"乌木色","hex":"#4A4846","ok":true},"to733":{"c":"TO.733","t":"pebble","fr":"cappuccino","cn":"卡布奇诺","hex":"#67544F","ok":true},"to734":{"c":"TO.734","t":"pebble","fr":"blanc glace","cn":"冰激凌白","hex":"#D1BCA2","ok":true},"to735":{"c":"TO.735","t":"pebble","fr":"brun rouge","cn":"红棕色","hex":"#885948","ok":true},"to736":{"c":"TO.736","t":"pebble","fr":"gris chic","cn":"高级灰","hex":"#9D8D7F","ok":true},"to737":{"c":"TO.737","t":"pebble","fr":"gris éléphant d'Afrique","cn":"非洲象灰","hex":"#817671","ok":true},"to739":{"c":"TO.739","t":"pebble","fr":"bleu mer","cn":"海蓝色","hex":"#5D6773","ok":true},"to740":{"c":"TO.740","t":"pebble","fr":"kaki","cn":"卡其色","hex":"#97876E","ok":false},"to741":{"c":"TO.741","t":"pebble","fr":"orange bonbon","cn":"糖果橙","hex":"#E17440","ok":true},"to742":{"c":"TO.742","t":"pebble","fr":"bleu lac clair","cn":"浅湖蓝","hex":"#526B78","ok":true},"to743":{"c":"TO.743","t":"pebble","fr":"vert pin","cn":"松枝绿","hex":"#31504C","ok":true},"to744":{"c":"TO.744","t":"pebble","fr":"rose nude","cn":"裸粉色","hex":"#C6A08B","ok":true},"to745":{"c":"TO.745","t":"pebble","fr":"rose bonbon","cn":"泡泡糖粉","hex":"#F8C09C","ok":true},"to746":{"c":"TO.746","t":"pebble","fr":"gris crayon","cn":"铅笔灰","hex":"#544636","ok":true},"to747":{"c":"TO.747","t":"pebble","fr":"argile","cn":"黏土色","hex":"#AE8F5F","ok":true},"to748":{"c":"TO.748","t":"pebble","fr":"gris nuage","cn":"云灰色","hex":"#726352","ok":true},"to751":{"c":"TO.751","t":"pebble","fr":"gris Paris","cn":"巴黎灰","hex":"#716559","ok":true},"to752":{"c":"TO.752","t":"pebble","fr":"bleu Shangri-La","cn":"香格里拉蓝","hex":"#697380","ok":true},"to753":{"c":"TO.753","t":"pebble","fr":"citrouille","cn":"南瓜色","hex":"#A65E35","ok":true},"to754":{"c":"TO.754","t":"pebble","fr":"gris mouette","cn":"海鸥灰","hex":"#8A8685","ok":true},"to755":{"c":"TO.755","t":"pebble","fr":"bleu marine","cn":"海军蓝","hex":"#3A3A4C","ok":true},"to756":{"c":"TO.756","t":"pebble","fr":"vert BD","cn":"漫画绿","hex":"#71883F","ok":true},"to757":{"c":"TO.757","t":"pebble","fr":"glycine","cn":"紫藤花","hex":"#B291D2","ok":true},"to758":{"c":"TO.758","t":"pebble","fr":"bleu eau claire","cn":"清水蓝","hex":"#838A9A","ok":true},"to759":{"c":"TO.759","t":"pebble","fr":"blanc crème glacée","cn":"冰淇淋白","hex":"#E8DFCE","ok":true},"to800":{"c":"TO.800","t":"pebble","fr":"chocolat","cn":"巧克力色","hex":"#6F564C","ok":true},"to8001":{"c":"TO.8001","t":"pebble","fr":"bleu menthe","cn":"薄荷蓝","hex":"#5CA9B9","ok":true},"to8003":{"c":"TO.8003","t":"pebble","fr":"rouge selle","cn":"马鞍红","hex":"#472E34","ok":true},"to8004":{"c":"TO.8004","t":"pebble","fr":"brun Bombay","cn":"孟买褐","hex":"#834B31","ok":true},"to8005":{"c":"TO.8005","t":"pebble","fr":"orange couchant","cn":"落日橘","hex":"#C44D2B","ok":true},"to8006":{"c":"TO.8006","t":"pebble","fr":"rose orchidée","cn":"兰花粉","hex":"#DA9EA1","ok":true},"to8007":{"c":"TO.8007","t":"pebble","fr":"gris brume","cn":"云烟灰","hex":"#988B8A","ok":true},"to8008":{"c":"TO.8008","t":"pebble","fr":"gris avoine","cn":"燕麦灰","hex":"#8C7562","ok":true},"to8009":{"c":"TO.8009","t":"pebble","fr":"taupe chaud","cn":"暖灰褐色","hex":"#746453","ok":true},"to8010":{"c":"TO.8010","t":"pebble","fr":"brun amande","cn":"杏仁棕","hex":"#995F3F","ok":true},"to8011":{"c":"TO.8011","t":"pebble","fr":"bleu air","cn":"空气蓝","hex":"#989BA7","ok":true},"to8012":{"c":"TO.8012","t":"pebble","fr":"kaki clair","cn":"淡卡其","hex":"#998879","ok":false},"to8013":{"c":"TO.8013","t":"pebble","fr":"bleu brume","cn":"雾霾蓝","hex":"#C0C4C7","ok":true},"to8016":{"c":"TO.8016","t":"pebble","fr":"bleu nordique","cn":"北方蓝","hex":"#6A9CC2","ok":true},"to8017":{"c":"TO.8017","t":"pebble","fr":"vert militaire","cn":"军绿","hex":"#575947","ok":true},"to8019":{"c":"TO.8019","t":"pebble","fr":"rose merlot","cn":"梅洛粉","hex":"#E59BB8","ok":true},"to8020":{"c":"TO.8020","t":"pebble","fr":"jaune brume","cn":"柔雾黄","hex":"#C2AD7E","ok":true},"to8021":{"c":"TO.8021","t":"pebble","fr":"bleu délavé","cn":"水洗蓝","hex":"#279BB8","ok":true},"to8022":{"c":"TO.8022","t":"pebble","fr":"rouge brique","cn":"砖红色","hex":"#883932","ok":true},"to8023":{"c":"TO.8023","t":"pebble","fr":"vert bicolore","cn":"双色绿","hex":"#535941","ok":true},"to8024":{"c":"TO.8024","t":"pebble","fr":"vert herbe clair","cn":"浅草绿","hex":"#A2A27E","ok":true}},"enc":[{"id":"E","nom":"E · tech pack"},{"id":"E2","nom":"E arrondie"},{"id":"E3","nom":"Encoche 3"}],"nuanciers":"https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/","likes":{"Emilio":["to180","to21","to679","to692","to723","to800","to8017","zd6013","zd6014","zd6027","zd6074","zd6078","zd6082","zd6114","zd6130","zd6134"],"Damien":["to180","to22","to29","to667","to723","to732","to8004","to8022","zd6047","zd6079","zd6081","zd6109","zd6114","zd6136","zd6142","zd6143","zd6146"],"Alexi":["to26","to29","to5","to663","to678","to679","to680","to697","to709","to732","to733","to741","to8005","to8017","to8023","zd6051","zd6068","zd6106","zd6115","zd6117","zd6122","zd6131","zd6135","zd6146"]},"stamp":"27/12/2026 23:27","compromis":"https://damienrsl.github.io/selections/lest-compromis-q4n8/","tirage":3141};
+const LE=DATA.cuirs,CO=Object.fromEntries(DATA.co.map(c=>[c.id,c])),IMG=DATA.img,BASE=IMG.split("/nuanciers/")[0],ECH=IMG.replace("/jpg/","/ech/"),API=BASE+"/api/likes?page=nuanciers";
+const QUI=["Damien","Emilio","Alexi"],INI={Damien:"D",Emilio:"E",Alexi:"A"},MT={napa:"lisse",pebble:"grainé"},MATS=["napa","pebble"];
+const ENC=DATA.enc,NOM=Object.fromEntries(ENC.map(e=>[e.id,e.nom]));
+const RET=["noir","bordeaux","vert","marine","lilas"];
+let LK=DATA.likes||{},STAMP=DATA.stamp,LIVE=false,N=15,FAV=true,VUE="seul",T=DATA.tirage;
+const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const lab=h=>{h=h.replace("#","");const[r,g,b]=[0,2,4].map(i=>parseInt(h.slice(i,i+2),16)/255).map(c=>c>0.04045?Math.pow((c+0.055)/1.055,2.4):c/12.92);const X=(0.4124*r+0.3576*g+0.1805*b)/0.95047,Y=0.2126*r+0.7152*g+0.0722*b,Z=(0.0193*r+0.1192*g+0.9505*b)/1.08883,f=t=>t>0.008856?Math.cbrt(t):7.787*t+16/116;return[116*f(Y)-16,500*(f(X)-f(Y)),200*(f(Y)-f(Z))]};
+const dE=(a,b)=>{const p=lab(a),q=lab(b);return Math.hypot(p[0]-q[0],p[1]-q[1],p[2]-q[2])};
+const _cc={};const concept=k=>_cc[k]||(_cc[k]=DATA.co.map(c=>[dE(c.hex,LE[k].hex),c.id]).sort((a,b)=>a[0]-b[0])[0][1]);
+const aimes=k=>QUI.filter(p=>(LK[p]||[]).includes(k));
+/* ---------- les cuirs : exactement le calcul de la page Compromis (ne pas le changer ici sans le changer là-bas) ---------- */
+function calcule(){
+ const all=[...new Set(QUI.flatMap(p=>LK[p]||[]))].filter(k=>LE[k]);
+ const tot=Object.fromEntries(QUI.map(p=>[p,(LK[p]||[]).filter(k=>LE[k]).length]));
+ const sel=[],cnt={napa:0,pebble:0},parP=Object.fromEntries(QUI.map(p=>[p,0])),parC={};
+ const quota=Math.floor(N*0.4),maxC=Math.ceil(N/5),cible=Math.ceil(N/QUI.length)*0.6;
+ const base=k=>{const n=aimes(k).length;let s=n>=3?12:n===2?7:2;if(FAV&&RET.includes(concept(k)))s+=0.6;if(!LE[k].ok)s-=n>=2?0.5:1.5;return s};
+ while(sel.length<N){let best=null,bs=-1e9,raison=null;
+  for(const k of all){if(sel.some(x=>x.k===k))continue;const l=LE[k];
+   if(sel.some(x=>LE[x.k].t===l.t&&dE(LE[x.k].hex,l.hex)<12))continue;
+   const c=concept(k);if((parC[c]||0)>=maxC)continue;
+   const reste=N-sel.length,autre=l.t==="napa"?"pebble":"napa",manque=Math.max(0,quota-cnt[l.t]),manqueAutre=Math.max(0,quota-cnt[autre]);
+   if(manqueAutre>=reste&&manqueAutre>0)continue;
+   let s=base(k),r={eq:false,ret:[]};
+   if(manque>0){s+=2.5;r.eq=true}
+   const retard=aimes(k).filter(p=>parP[p]<cible&&tot[p]>0);s+=retard.length*0.9;r.ret=retard;
+   if(parC[c])s-=0.7*parC[c];
+   if(s>bs+1e-9||(Math.abs(s-bs)<1e-9&&best&&LE[k].c<LE[best].c)){bs=s;best=k;raison=r}}
+  if(!best)break;const l=LE[best],qs=aimes(best);
+  sel.push({k:best,who:qs,r:raison});cnt[l.t]++;parC[concept(best)]=(parC[concept(best)]||0)+1;qs.forEach(p=>parP[p]++)}
+ return {sel,cnt,tot,all}}
+/* ---------- le tirage des encoches ----------
+   Au hasard, avec un numéro de tirage : même numéro + mêmes cuirs = même résultat chez tout le monde.
+   Autant de cuirs par encoche (à un près). Seul critère : chaque encoche a au moins un lisse et un grainé ;
+   un tirage qui ne le respecte pas est jeté et refait. */
+function hasard(a){return function(){a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+function melange(a,r){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function critere(ks,m){return ENC.every(e=>MATS.every(t=>ks.some(k=>m[k]===e.id&&LE[k].t===t)))}
+function tire(sel,graine){
+ const ks=sel.map(x=>x.k).sort(),r=hasard(graine>>>0),ids=ENC.map(e=>e.id);
+ const possible=MATS.every(t=>ks.filter(k=>LE[k].t===t).length>=ids.length);
+ let m={},jetes=0;
+ for(let e=0;e<5000;e++){const ordre=melange(ids,r),perm=melange(ks,r);m={};perm.forEach((k,i)=>m[k]=ordre[i%ids.length]);
+  if(!possible||critere(ks,m))break;jetes++}
+ return {m,possible,ok:critere(ks,m),jetes}}
+function compose(){const R=calcule(),Tg=tire(R.sel,T);
+ const groupes=ENC.map(e=>{const g=R.sel.filter(x=>Tg.m[x.k]===e.id).sort((a,b)=>LE[a.k].t.localeCompare(LE[b.k].t)||LE[a.k].c.localeCompare(LE[b.k].c,"fr",{numeric:true}));
+  return {e,g,napa:g.filter(x=>LE[x.k].t==="napa").length,pebble:g.filter(x=>LE[x.k].t==="pebble").length}});
+ let no=0;groupes.forEach(G=>G.g.forEach(x=>{x.no=++no;x.enc=G.e.id}));
+ return {R,Tg,groupes}}
+/*DOM*/
+function toast(t){const x=$("#toast");x.textContent=t;x.style.display="block";clearTimeout(window._t);window._t=setTimeout(()=>x.style.display="none",2600)}
+try{const s=JSON.parse(localStorage.getItem("lest-encoches-v1")||"{}");if(["seul","iphone"].includes(s.VUE))VUE=s.VUE}catch(e){}
+const sauve=()=>{try{localStorage.setItem("lest-encoches-v1",JSON.stringify({VUE}))}catch(e){}};
+function lisAdresse(){const h=new URLSearchParams(location.hash.slice(1)),t=parseInt(h.get("tirage"),10),n=parseInt(h.get("n"),10);
+ if(t>0&&t<1e9)T=t;if([10,12,15].includes(n))N=n;if(h.get("f")==="0")FAV=false;if(h.get("f")==="1")FAV=true}
+const parDefaut=()=>T===DATA.tirage&&N===15&&FAV;
+const lien=()=>location.href.split("#")[0]+(parDefaut()?"":"#tirage="+T+"&n="+N+"&f="+(FAV?1:0));
+function ecrisAdresse(){try{history.replaceState(null,"",lien())}catch(e){}}
+const src=(k,enc,grand)=>IMG+enc+"_"+k+(VUE==="iphone"?"_iphone":"")+(grand?"_grand":"")+".jpg";
+const pl=(n,mot)=>n+" "+mot+(n>1?"s":"");
+const detail=G=>`${G.napa} lisse + ${G.pebble} grainé`;
+function carte(x){const l=LE[x.k],leg=l.c+" "+l.fr+" · "+MT[l.t]+" · "+NOM[x.enc];
+ return `<figure class="c"><a href="${src(x.k,x.enc,true)}" data-big="${src(x.k,x.enc,true)}" data-leg="${esc(leg)}"><img loading="lazy" src="${src(x.k,x.enc)}" alt="${esc(leg)}"></a><figcaption><span class="ech" style="background-image:url(${ECH}${x.k}.jpg)"></span><h3>${esc(l.c)}</h3><span class="info">${esc(l.fr)} · ${MT[l.t]}</span></figcaption><div class="qui">${QUI.map(p=>`<span class="${x.who.includes(p)?"on":""}" title="${p}">${INI[p]}</span>`).join("")}<b>${String(x.no).padStart(2,"0")}</b></div>${l.ok?"":`<span class="vf">À vérifier</span>`}</figure>`}
+function resume(C){const {R,groupes}=C,d=new Date(),h=d.toLocaleDateString("fr-FR")+" "+d.toLocaleTimeString("fr-FR",{hour:"2-digit",minute:"2-digit"});
+ const ent=`LEST · déclinaisons (${h}) · tirage n° ${T}\n${R.sel.length} cuirs du compromis (${R.cnt.napa} lisse + ${R.cnt.pebble} grainé), une encoche tirée au hasard pour chacun : ${groupes.map(G=>G.g.length).join(" / ")}.\n${C.Tg.ok?"Chaque encoche a du lisse et du grainé.":"Attention : pas assez de cuirs d'une matière pour en mettre dans chaque encoche."}`;
+ const blocs=groupes.map(G=>`${G.e.nom.toUpperCase()} · ${pl(G.g.length,"cuir")} (${detail(G)})\n`+G.g.map(x=>`- ${LE[x.k].c} ${LE[x.k].fr} · ${MT[LE[x.k].t]}${LE[x.k].ok?"":" (à vérifier)"}`).join("\n")).join("\n\n");
+ return ent+"\n\n"+blocs+`\n\nLe vrai cuir fait foi : à vérifier sur le nuancier avant de lancer les samples.\nLa page : ${lien()}`}
+async function copie(t,msg){let ok=false;try{if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(t);ok=true}}catch(e){}
+ if(!ok){const ta=document.createElement("textarea");ta.value=t;ta.style.position="fixed";ta.style.opacity="0";document.body.appendChild(ta);ta.focus();ta.select();ta.setSelectionRange(0,1e6);try{ok=document.execCommand("copy")}catch(e){}ta.remove()}
+ toast(ok?msg:"Copie impossible ici : sélectionne le texte et copie à la main.")}
+function partage(t){if(navigator.share){navigator.share({text:t}).catch(()=>{})}else copie(t,"Copié : colle-le dans le groupe.")}
+function seg(id,items,cur,attr){$(id).innerHTML=items.map(([v,t])=>`<button type="button" ${attr}="${v}" aria-pressed="${String(cur)===String(v)}">${t}</button>`).join("")}
+function rendu(){const C=compose(),{R,Tg,groupes}=C,S=resume(C),n=R.sel.length;
+ ecrisAdresse();
+ $("#intro").textContent=`Les ${n} cuirs du Compromis, avec une encoche tirée au hasard pour chacun : ${groupes.map(G=>G.g.length).join(" / ")}. ${Tg.ok?"Chaque encoche a du lisse et du grainé.":""}`;
+ $("#chips").innerHTML=`<span class="chip">Tirage n° ${T}</span>`+groupes.map(G=>`<span class="chip">${esc(G.e.nom)} · ${detail(G)}</span>`).join("")+(Tg.ok?`<span class="chip ok">Critère tenu</span>`:`<span class="chip warn">Pas assez de cuirs d'une matière pour les 3 encoches</span>`);
+ $("#t0").hidden=T===DATA.tirage;$("#cp").href=DATA.compromis;
+ seg("#sN",[[10,"10 cuirs"],[12,"12 cuirs"],[15,"15 cuirs"]],N,"data-n");
+ seg("#sF",[["1","Couleurs retenues d'abord"],["0","Toutes à égalité"]],FAV?"1":"0","data-f");
+ seg("#sV",[["seul","Rendu seul"],["iphone","Sur iPhone"]],VUE,"data-v");
+ $("#encs").style.setProperty("--n",Math.max(4,...groupes.map(G=>G.g.length)));$("#encs").innerHTML=groupes.map(G=>`<section><div class="enc-tete"><p class="eyebrow">Encoche</p><h2>${esc(G.e.nom)}<small>${pl(G.g.length,"cuir")} · ${detail(G)}</small></h2></div><div class="coul">${G.g.map(carte).join("")}</div></section>`).join("");
+ $("#verif").innerHTML=`<p class="eyebrow">Vérification</p><table><thead><tr><th>Encoche</th><th class="n">Lisse</th><th class="n">Grainé</th><th class="n">Total</th></tr></thead><tbody>${groupes.map(G=>`<tr><td>${esc(G.e.nom)}</td><td class="n">${G.napa}</td><td class="n">${G.pebble}</td><td class="n">${G.g.length}</td></tr>`).join("")}<tr><td style="color:var(--fg-3)">Les ${n} cuirs</td><td class="n">${R.cnt.napa}</td><td class="n">${R.cnt.pebble}</td><td class="n">${n}</td></tr></tbody></table>
+  <p style="font-size:14px">${Tg.ok?"Aucune encoche n'a qu'une seule matière.":"Une encoche n'a qu'une matière : il manque des likes dans l'autre."} D, E, A sous chaque rendu : qui a liké le cuir (Damien, Emilio, Alexi).</p>`;
+ $("#regles").innerHTML=`<p class="eyebrow">Comment on l'a fait</p><ul class="liste">
+  <li><b>Les cuirs ne changent pas :</b> ce sont ceux de la page Compromis, calculés avec les mêmes likes et les mêmes règles.</li>
+  <li><b>L'encoche est tirée au hasard,</b> avec autant de cuirs par encoche${n%ENC.length?" (à un près)":""}.</li>
+  <li><b>Un seul critère :</b> chaque encoche a au moins un cuir lisse et un cuir grainé. ${Tg.jetes?`${pl(Tg.jetes,"tirage")} qui ne le respectai${Tg.jetes>1?"en":""}t pas ${Tg.jetes>1?"ont été jetés":"a été jeté"} avant celui-ci.`:"Le premier tirage le respectait."}</li>
+  <li><b>Tirage n° ${T} :</b> tout le monde voit le même avec ce lien. « Retirer au hasard » en fait un autre ; « Copier le lien de ce tirage » permet de le montrer.</li>
+  <li><b>Si un like change sur la page d'Emilio,</b> les cuirs peuvent changer, et le tirage avec. Likes lus ${LIVE?"à l'instant":"le "+STAMP}.</li></ul>`;
+ $("#res").textContent=S;
+ document.querySelectorAll("[data-n]").forEach(b=>b.onclick=()=>{N=+b.dataset.n;rendu()});
+ document.querySelectorAll("[data-f]").forEach(b=>b.onclick=()=>{FAV=b.dataset.f==="1";rendu()});
+ document.querySelectorAll("[data-v]").forEach(b=>b.onclick=()=>{VUE=b.dataset.v;sauve();rendu()});
+ $("#rt").onclick=()=>{let t=T;while(t===T){try{t=1000+crypto.getRandomValues(new Uint32Array(1))[0]%9000}catch(e){t=1000+Math.floor(Math.random()*9000)}}T=t;rendu();toast("Nouveau tirage n° "+T)};
+ $("#t0").onclick=()=>{T=DATA.tirage;rendu();toast("Premier tirage n° "+T)};
+ $("#cl").onclick=()=>copie(lien(),"Lien du tirage n° "+T+" copié.");
+ $("#ac").onclick=lire;$("#pt").onclick=()=>partage(S);$("#c0").onclick=()=>copie(S,"Résumé copié.")}
+async function lire(){try{const r=await fetch(API,{cache:"no-store"});if(!r.ok)throw 0;const j=await r.json();if(j&&j.likes){LK=j.likes;LIVE=true;STAMP=new Date().toLocaleString("fr-FR");rendu()}}catch(e){toast("Lecture des likes impossible : ceux du "+STAMP)}}
+document.addEventListener("click",ev=>{const i=ev.target.closest&&ev.target.closest("[data-big]");if(i){ev.preventDefault();const x=$("#voir");x.innerHTML=`<img src="${i.dataset.big}" alt=""><span class="eyebrow">${esc(i.dataset.leg||"")}</span><span class="eyebrow">Touche pour fermer</span>`;x.style.display="flex";x.onclick=()=>{x.style.display="none";x.innerHTML=""}}});
+document.addEventListener("error",e=>{const i=e.target;if(i&&i.tagName==="IMG"){const n=+i.dataset.r||0;if(n<3){i.dataset.r=n+1;setTimeout(()=>{i.src=i.src.split("?")[0]+"?r="+(n+1)},700*(n+1))}}},true);
+window.addEventListener("hashchange",()=>{lisAdresse();rendu()});
+lisAdresse();rendu();lire();
+</script></body></html>
