@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-27T12:40:24",
- "n_actifs": 2004,
- "n_total": 3276,
+ "maj": "2026-12-27T15:40:25",
+ "n_actifs": 2003,
+ "n_total": 3275,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,8 +10,8 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 117,
-  "nike_total_site": 1155,
+  "nike": 116,
+  "nike_total_site": 1152,
   "footshop": 0,
   "4elementos.com": 163,
   "4elementos.com_total": 163,
@@ -42,7 +42,7 @@
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
   "Footshop/Diggeur : HTTP Error 406: Not Acceptable",
-  "Filtre marques du cœur + homme/unisexe : 5775 → 3276 (1499 hors marques, 1000 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5774 → 3275 (1499 hors marques, 1000 femme/enfant)",
   "Liens SMI créés en fin de passage : 0/95",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
@@ -262,10 +262,10 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5775,
+  "avant": 5774,
   "hors_marques": 1499,
   "femme_enfant": 1000,
-  "apres": 3276,
+  "apres": 3275,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
    "hors marques · Street · Street Cartel Extend - Homme Hoodies",
