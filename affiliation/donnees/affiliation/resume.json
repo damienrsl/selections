@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-27T22:31:24",
- "n_actifs": 1768,
- "n_total": 3040,
+ "maj": "2026-12-28T00:40:25",
+ "n_actifs": 1998,
+ "n_total": 3270,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -9,8 +9,9 @@
  },
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
-  "uniqlo": 0,
-  "nike": 0,
+  "uniqlo": 172,
+  "nike": 118,
+  "nike_total_site": 1148,
   "footshop": 0,
   "4elementos.com": 162,
   "4elementos.com_total": 162,
@@ -39,10 +40,9 @@
   "tout_boutiques": 76
  },
  "notes": [
-  "Uniqlo : Connection reset by 5.223.39.238 port 22\nConnection closed by UNKNOWN port 65535",
-  "Nike : Command '['/Users/damienroussel/.local/share/damienprime/cerveau/ssh', 'python3 ~/tokn/outils/nike-wall.py 8']' timed out after 300 seconds",
+  "Nike : HTTP Error 400: Bad Request",
   "Footshop/Diggeur : HTTP Error 406: Not Acceptable",
-  "Filtre marques du cœur + homme/unisexe : 5485 → 3040 (1506 hors marques, 939 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5775 → 3270 (1506 hors marques, 999 femme/enfant)",
   "Liens SMI créés en fin de passage : 0/95",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
@@ -248,6 +248,7 @@
   "Michele Franzese Moda",
   "Mous",
   "New Era Cap FR",
+  "Nike",
   "Padel Market",
   "Reebok",
   "Reebok FR",
@@ -257,24 +258,25 @@
   "Stadium Goods FR",
   "The DoubleF",
   "The Jacket Maker",
+  "Uniqlo",
   "solebox"
  ],
  "filtres": {
-  "avant": 5485,
+  "avant": 5775,
   "hors_marques": 1506,
-  "femme_enfant": 939,
-  "apres": 3040,
+  "femme_enfant": 999,
+  "apres": 3270,
   "exemples_retires": [
-   "hors marques · CREP · CREP Crep Protect Shoe Laces Round White",
-   "femme/enfant · Converse · Converse x Collina Strada Chuck 70 Low Femme",
-   "hors marques · Karl Kani · Street Slide PRM",
-   "femme/enfant · adidas Originals · Wmns Adistar Control 5 Sneaker",
-   "hors marques · Soulland · Margaret pants",
-   "femme/enfant · Adidas · Adidas Taekwondo Mei W",
-   "hors marques · 771 ABRAMS & CHRONICLE · Smithstreet - Livre 1000 Deadstock Sneakers",
-   "femme/enfant · tentree · Women's Mini Mystery Box (3 Items)",
-   "hors marques · Trunk · Trunk Trebeck Merino Half Zip Sweater: Charcoal",
-   "hors marques · KEEN · All Gender UNEEK PLT Mary Jane Sneaker  |  Black Smooth Lea"
+   "femme/enfant · Uniqlo · Legging en polaire",
+   "hors marques · Street · Street Cartel Extend - Homme Hoodies",
+   "hors marques · Karl Kani · Kani Jeans Cropped Rinsed Denim Jacket",
+   "femme/enfant · Autry · Wmns Medalist Low Sneaker",
+   "hors marques · OAMC Peacemaker · Men's Long Liner Forest Night",
+   "hors marques · Brain Dead · Brain Dead Skull Climber Short - Natural",
+   "femme/enfant · Adidas · Campus 00s W Crystal White / Core Black / Off White",
+   "hors marques · YEHUAFAN · Brushed Wool Coat",
+   "hors marques · 2100 GAZEX · Merci x Caramel - Housse De Couette En Gaze De Coton - Gris Fusain",
+   "hors marques · KEEN · Men's Koven Waterproof Hiking Boot  |  Bison/Mars Red"
   ]
  }
 }
