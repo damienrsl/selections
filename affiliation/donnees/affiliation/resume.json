@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-27T00:40:22",
- "n_actifs": 1987,
- "n_total": 3259,
+ "maj": "2026-12-27T04:21:28",
+ "n_actifs": 1780,
+ "n_total": 3052,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,11 +10,9 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 116,
-  "nike_total_site": 1157,
+  "nike": 0,
   "footshop": 0,
-  "4elementos.com": 163,
-  "4elementos.com_total": 163,
+  "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -32,16 +30,17 @@
   "nuit_footpatrol.fr": 198,
   "nuit_sizeofficial.fr": 394,
   "snipes.com": 400,
-  "snipes.com_total": 1282,
+  "snipes.com_total": 1267,
   "solebox.com": 400,
-  "solebox.com_total": 2759,
+  "solebox.com_total": 2753,
   "scrap_revendeurs": 10,
   "tout_scrap": 2500,
   "tout_boutiques": 76
  },
  "notes": [
-  "Nike : HTTP Error 400: Bad Request",
-  "Filtre marques du cœur + homme/unisexe : 5774 → 3259 (1510 hors marques, 1005 femme/enfant)",
+  "Nike : ssh_dispatch_run_fatal: Connection to 5.223.39.238 port 22: Operation timed out\nConnection closed by UNKNOWN port 65535",
+  "4 Elementos : Connection timed out during banner exchange\nConnection to UNKNOWN port 65535 timed out",
+  "Filtre marques du cœur + homme/unisexe : 5495 → 3052 (1490 hors marques, 953 femme/enfant)",
   "Liens SMI créés en fin de passage : 0/95",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
@@ -236,7 +235,6 @@
   }
  ],
  "revendeurs_actifs": [
-  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -247,7 +245,6 @@
   "Michele Franzese Moda",
   "Mous",
   "New Era Cap FR",
-  "Nike",
   "Padel Market",
   "Reebok",
   "Reebok FR",
@@ -261,21 +258,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5774,
-  "hors_marques": 1510,
-  "femme_enfant": 1005,
-  "apres": 3259,
+  "avant": 5495,
+  "hors_marques": 1490,
+  "femme_enfant": 953,
+  "apres": 3052,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · adidas · adidas Samba OG - Femme Chaussures",
-   "femme/enfant · Nike · Sportswear Woven Shorts",
-   "hors marques · GR10K · Replicated Pants Apparel",
-   "hors marques · Guess USA · Two Tone Hooded Sweatshirt Brown",
-   "hors marques · SC24 · Luggage Tag Hoodie - Jet Black",
-   "hors marques · MP5 · Calot Black / Silver",
-   "hors marques · CLAE · DEANE",
-   "hors marques · 2100 GAZEX · Merci x Caramel - Housse De Couette En Gaze De Coton - Blanc De Meudon",
-   "femme/enfant · KEEN · Women's Vista Energy (Carbon Toe)  |  Magnet/Rhubarb"
+   "femme/enfant · adidas · adidas Originals Japan Lux Women's",
+   "femme/enfant · Nike · Sportswear Trend Football Crop Top",
+   "femme/enfant · adidas Originals · Wmns Adistar Control 5 Sneaker",
+   "hors marques · Chimi Eyewear · Joel Ighe Red",
+   "hors marques · Crocs · Crocs Trailbreak 2",
+   "hors marques · 2042 DIAMA FIBRETIC · Diama - Plaid Dimo - Indigo",
+   "hors marques · lemontsaintmichel.fr · CLOVIS – LIGHT CORDUROY SHIRT",
+   "hors marques · Trunk · Trunk Welbeck Flat Front Cotton Trousers: Greige",
+   "hors marques · KEEN · All Gender UNEEK PLT Sneaker  |  Birch Smooth Lea"
   ]
  }
 }
