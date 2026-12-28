@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-28T18:40:23",
- "n_actifs": 1952,
- "n_total": 3222,
+ "maj": "2026-12-28T21:40:33",
+ "n_actifs": 1953,
+ "n_total": 3223,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,8 +10,8 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 116,
-  "nike_total_site": 1154,
+  "nike": 117,
+  "nike_total_site": 1146,
   "footshop": 0,
   "4elementos.com": 161,
   "4elementos.com_total": 161,
@@ -42,7 +42,7 @@
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
   "Footshop/Diggeur : HTTP Error 406: Not Acceptable",
-  "Filtre marques du cœur + homme/unisexe : 5726 → 3222 (1500 hors marques, 1004 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5727 → 3223 (1500 hors marques, 1004 femme/enfant)",
   "Liens SMI créés en fin de passage : 0/87",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
@@ -262,10 +262,10 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5726,
+  "avant": 5727,
   "hors_marques": 1500,
   "femme_enfant": 1004,
-  "apres": 3222,
+  "apres": 3223,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
    "femme/enfant · New Balance · New Balance 740 - Femme Chaussures",
