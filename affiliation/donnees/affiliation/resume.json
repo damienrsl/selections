@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-28T00:40:25",
- "n_actifs": 1998,
- "n_total": 3270,
+ "maj": "2026-12-28T03:40:33",
+ "n_actifs": 1993,
+ "n_total": 3265,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,8 +10,8 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 118,
-  "nike_total_site": 1148,
+  "nike": 119,
+  "nike_total_site": 1147,
   "footshop": 0,
   "4elementos.com": 162,
   "4elementos.com_total": 162,
@@ -32,9 +32,9 @@
   "nuit_footpatrol.fr": 198,
   "nuit_sizeofficial.fr": 394,
   "snipes.com": 400,
-  "snipes.com_total": 1284,
+  "snipes.com_total": 1265,
   "solebox.com": 400,
-  "solebox.com_total": 2722,
+  "solebox.com_total": 2718,
   "scrap_revendeurs": 10,
   "tout_scrap": 2500,
   "tout_boutiques": 76
@@ -42,7 +42,7 @@
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
   "Footshop/Diggeur : HTTP Error 406: Not Acceptable",
-  "Filtre marques du cœur + homme/unisexe : 5775 → 3270 (1506 hors marques, 999 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5776 → 3265 (1510 hors marques, 1001 femme/enfant)",
   "Liens SMI créés en fin de passage : 0/95",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
@@ -262,21 +262,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5775,
-  "hors_marques": 1506,
-  "femme_enfant": 999,
-  "apres": 3270,
+  "avant": 5776,
+  "hors_marques": 1510,
+  "femme_enfant": 1001,
+  "apres": 3265,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "hors marques · Street · Street Cartel Extend - Homme Hoodies",
-   "hors marques · Karl Kani · Kani Jeans Cropped Rinsed Denim Jacket",
-   "femme/enfant · Autry · Wmns Medalist Low Sneaker",
-   "hors marques · OAMC Peacemaker · Men's Long Liner Forest Night",
-   "hors marques · Brain Dead · Brain Dead Skull Climber Short - Natural",
+   "hors marques · Street · Street Cartel Russo - Homme Pantalons",
+   "femme/enfant · Nike · Sportswear Woven Shorts",
+   "hors marques · Sunnei · Compact Jersey Buco Hoodie Apparel",
+   "hors marques · Guess USA · Two Tone Hooded Sweatshirt Red",
+   "hors marques · Coming Of Age · Coming Of Age Short Sleeve Hoodie - White",
    "femme/enfant · Adidas · Campus 00s W Crystal White / Core Black / Off White",
-   "hors marques · YEHUAFAN · Brushed Wool Coat",
-   "hors marques · 2100 GAZEX · Merci x Caramel - Housse De Couette En Gaze De Coton - Gris Fusain",
-   "hors marques · KEEN · Men's Koven Waterproof Hiking Boot  |  Bison/Mars Red"
+   "femme/enfant · KUNDO · K- 39 Alzir Diamond Band Ring",
+   "hors marques · 2100 GAZEX · Merci x Caramel - Drap-Housse En Gaze De Coton - Vert 77 Rue De Varenne",
+   "femme/enfant · KEEN · Women's Koven Waterproof Shoe  |  Magnet/Violet Quartz"
   ]
  }
 }
