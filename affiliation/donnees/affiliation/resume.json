@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-28T15:40:22",
- "n_actifs": 1820,
- "n_total": 3090,
+ "maj": "2026-12-28T18:40:23",
+ "n_actifs": 1952,
+ "n_total": 3222,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,9 +11,10 @@
  "sources": {
   "uniqlo": 172,
   "nike": 116,
-  "nike_total_site": 1155,
+  "nike_total_site": 1154,
   "footshop": 0,
-  "4elementos.com": 0,
+  "4elementos.com": 161,
+  "4elementos.com_total": 161,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -31,9 +32,9 @@
   "nuit_footpatrol.fr": 198,
   "nuit_sizeofficial.fr": 394,
   "snipes.com": 400,
-  "snipes.com_total": 1246,
+  "snipes.com_total": 1245,
   "solebox.com": 400,
-  "solebox.com_total": 2699,
+  "solebox.com_total": 2679,
   "scrap_revendeurs": 10,
   "tout_scrap": 2500,
   "tout_boutiques": 76
@@ -41,8 +42,7 @@
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
   "Footshop/Diggeur : HTTP Error 406: Not Acceptable",
-  "4 Elementos : Expecting value: line 1 column 1 (char 0)",
-  "Filtre marques du cœur + homme/unisexe : 5565 → 3090 (1477 hors marques, 998 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5726 → 3222 (1500 hors marques, 1004 femme/enfant)",
   "Liens SMI créés en fin de passage : 0/87",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
@@ -237,6 +237,7 @@
   }
  ],
  "revendeurs_actifs": [
+  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -261,21 +262,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5565,
-  "hors_marques": 1477,
-  "femme_enfant": 998,
-  "apres": 3090,
+  "avant": 5726,
+  "hors_marques": 1500,
+  "femme_enfant": 1004,
+  "apres": 3222,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Nike · Nike Shox Z Calistra Women's",
-   "femme/enfant · adidas Originals · Samba Jane",
-   "femme/enfant · Autry · Wmns Easknit Low Sneaker",
-   "hors marques · Jil Sander · Jil Sander Short Sleeve Stripe Shirt White / Black",
-   "hors marques · SC24 · Permanent Vacation Cap - Antique White",
-   "hors marques · Coperni · Coperni Zip Ankle Boot - Black",
-   "hors marques · Wax London · Kimpton - Beige Washed Linen Jacket",
-   "hors marques · Trunk · Trunk Welbeck Flat Front Cotton Trousers: Navy",
-   "femme/enfant · KEEN · Women's Koven Waterproof Shoe  |  Magnet/Violet Quartz"
+   "femme/enfant · New Balance · New Balance 740 - Femme Chaussures",
+   "hors marques · Karl Kani · Signature Camo Mesh Layered Longsleeve",
+   "hors marques · Ambush · Hand Drawn Emblem T-Shirt Apparel",
+   "hors marques · OAMC Peacemaker · Men's Bird Loose Fit Crewneck Sweatshirt Snow White",
+   "hors marques · DALA · DALA Alley Jean - Salt",
+   "hors marques · Awake NY · Canvas Logo Messenger Bag Camo",
+   "femme/enfant · KUNDO · K- 39 Alzir Diamond Band Ring",
+   "hors marques · 2100 GAZEX · Merci - Drap-Housse En Gaze De Coton - Brun Haussmann",
+   "hors marques · KEEN · Men's Koven Waterproof Hiking Shoe  |  Dark Olive/Symphonic Sunset"
   ]
  }
 }
