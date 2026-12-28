@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-28T12:40:21",
- "n_actifs": 1818,
- "n_total": 3088,
+ "maj": "2026-12-28T15:40:22",
+ "n_actifs": 1820,
+ "n_total": 3090,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,7 +11,7 @@
  "sources": {
   "uniqlo": 172,
   "nike": 116,
-  "nike_total_site": 1156,
+  "nike_total_site": 1155,
   "footshop": 0,
   "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
@@ -42,7 +42,7 @@
   "Nike : HTTP Error 400: Bad Request",
   "Footshop/Diggeur : HTTP Error 406: Not Acceptable",
   "4 Elementos : Expecting value: line 1 column 1 (char 0)",
-  "Filtre marques du cœur + homme/unisexe : 5565 → 3088 (1477 hors marques, 1000 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5565 → 3090 (1477 hors marques, 998 femme/enfant)",
   "Liens SMI créés en fin de passage : 0/87",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
@@ -263,19 +263,19 @@
  "filtres": {
   "avant": 5565,
   "hors_marques": 1477,
-  "femme_enfant": 1000,
-  "apres": 3088,
+  "femme_enfant": 998,
+  "apres": 3090,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Nike · Nike Moon Shoe Women's",
-   "hors marques · Prohibited · Vortex Knit Sweater",
-   "hors marques · Aspesi · Bruce Shirt Apparel",
-   "hors marques · Très Bien · TRÈS BIEN everywear Shopper XL Technical Nylon Print",
-   "hors marques · Soulland · Soulland Eden Polo T-Shirt - Grey",
-   "hors marques · The Attico · The Attico Devon Mule 115mm - Raso Pink",
-   "hors marques · Wax London · Kurt - Black Washed Linen Shorts",
-   "hors marques · Trunk · Trunk Duke Cotton 5 Pocket Trousers: Navy",
-   "hors marques · KEEN · Men's Koven Waterproof Hiking Shoe  |  Dark Olive/Symphonic Sunset"
+   "femme/enfant · Nike · Nike Shox Z Calistra Women's",
+   "femme/enfant · adidas Originals · Samba Jane",
+   "femme/enfant · Autry · Wmns Easknit Low Sneaker",
+   "hors marques · Jil Sander · Jil Sander Short Sleeve Stripe Shirt White / Black",
+   "hors marques · SC24 · Permanent Vacation Cap - Antique White",
+   "hors marques · Coperni · Coperni Zip Ankle Boot - Black",
+   "hors marques · Wax London · Kimpton - Beige Washed Linen Jacket",
+   "hors marques · Trunk · Trunk Welbeck Flat Front Cotton Trousers: Navy",
+   "femme/enfant · KEEN · Women's Koven Waterproof Shoe  |  Magnet/Violet Quartz"
   ]
  }
 }
