@@ -1,0 +1,321 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>LEST · 15 samples · A · L&#x27;accord</title>
+<meta name="theme-color" content="#0A0A0B">
+<meta name="robots" content="noindex">
+<meta name="description" content="Version A sur 3 : La version qui garde le plus de cuirs likés par deux d&#x27;entre vous : 8 sur 15. Une palette sombre et profonde, avec 3 couleurs vives.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="LEST · 15 samples · A · L&#x27;accord">
+<meta property="og:description" content="Version A sur 3 : La version qui garde le plus de cuirs likés par deux d&#x27;entre vous : 8 sur 15. Une palette sombre et profonde, avec 3 couleurs vives.">
+<meta property="og:url" content="https://damienrsl.github.io/selections/lest-15-accord-57q4/">
+<meta property="og:image" content="https://damienrsl.github.io/selections/lest-15-accord-57q4/apercu.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* Mio OS — jetons et composants pour les pages montrées à côté des consoles (board.sh show) et les artefacts.
+   Même DA que Mio OS (public/os/tokens.css) : noir doux, cartes arrondies, Geist, petites capitales mono, un seul accent.
+   Less is more : peu de couleurs, peu de bordures, de l'air, pas de fond à points, pas d'ombre, pas de dégradé décoratif.
+   Copier ce bloc en haut du <style> de la page, avec :
+   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+   L'accent d'Emilio est dans ~/.config/mio-os/accent : si le fichier existe, mets sa valeur dans --accent. */
+:root{
+  color-scheme:dark;
+  --bg:#0A0A0B; --panel:#131315; --panel-2:#1A1A1D;
+  --line:#242428; --line-2:#2E2E33;
+  --fg:#F4F4F5; --fg-2:#A1A1A8; --fg-3:#8B8B93;
+  --accent:#F4F4F5;
+  /* Les états, pas un de plus : à toi / attention, fini / bon, en panne / mauvais */
+  --warn:#F5C451; --ok:#4FE0B0; --bad:#F7A8D0;
+  --ui:"Geist","Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; --mono:"Geist Mono","SF Mono",ui-monospace,Menlo,monospace;
+  --r:28px; --r-2:14px; --doux:cubic-bezier(.3,0,.2,1);
+  /* anciens noms (pages faites avec le look Agent Board) : ils pointent sur la DA de Mio OS */
+  --panel-solid:var(--panel); --tile:var(--panel); --tile-head:var(--panel-2); --line-3:#3A3A40; --dot:transparent;
+  --accent-2:var(--accent); --accent-soft:color-mix(in srgb,var(--accent) 14%,transparent);
+  --ok-soft:color-mix(in srgb,var(--ok) 14%,transparent); --bad-soft:color-mix(in srgb,var(--bad) 14%,transparent); --paused:var(--fg-3); --shadow:none;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg)}
+body{color:var(--fg);font:400 16px/1.5 var(--ui);-webkit-font-smoothing:antialiased}
+h1{margin:0;font-size:40px;line-height:1.05;font-weight:500;letter-spacing:-.03em}
+h2{margin:0;font-size:22px;line-height:1.2;font-weight:500;letter-spacing:-.02em}
+h3{margin:0;font-size:17px;line-height:1.3;font-weight:500;letter-spacing:-.01em}
+p{margin:0;color:var(--fg-2)}
+a{color:inherit;text-underline-offset:3px;text-decoration-color:var(--fg-3)}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;padding:0}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* Mise en page : une colonne centrée, de l'air entre les blocs */
+.page{max-width:1080px;margin:0 auto;padding:40px 24px 96px;display:flex;flex-direction:column;gap:36px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+.eyebrow{font:500 12px/1.2 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--fg-3)}
+.big{font-size:88px;line-height:.9;font-weight:500;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+
+/* Cartes et lignes */
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:22px;display:flex;flex-direction:column;gap:14px;min-width:0}
+.rows{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:6px 22px}
+.row{display:flex;align-items:center;gap:14px;min-height:56px}
+.rows .row + .row{border-top:1px solid var(--line)}
+
+/* Boutons : pilules ; le principal est clair sur fond sombre */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:44px;padding:0 20px;border-radius:999px;border:1px solid var(--line-2);font-size:15px;font-weight:500;text-decoration:none;color:var(--fg);white-space:nowrap;transition:transform .15s,background .2s,border-color .2s}
+.btn:hover{background:var(--panel-2);border-color:var(--fg-3)}
+.btn:active{transform:scale(.96)}
+.btn.primary{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.btn.primary:hover{background:color-mix(in srgb,var(--fg) 86%,var(--bg))}
+.btn.ghost{border-color:transparent;color:var(--fg-2)}
+
+/* Pastilles d'état */
+.chip{display:inline-flex;align-items:center;align-self:flex-start;gap:8px;height:28px;padding:0 12px;border-radius:14px;border:1px solid var(--line-2);font-size:13px;font-weight:500;color:var(--fg-2);white-space:nowrap}
+.chip .ld{width:7px;height:7px;border-radius:50%;background:var(--accent)}
+.chip.accent{border-color:color-mix(in srgb,var(--accent) 45%,transparent);color:var(--accent)}
+.chip.ok{color:var(--ok)} .chip.warn{color:var(--warn)} .chip.bad{color:var(--bad)}
+
+/* Tableaux et code */
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;font:500 12px/1.2 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--fg-3);padding:10px 12px 10px 0}
+td{padding:14px 12px 14px 0;border-top:1px solid var(--line)}
+code,.mono{font-family:var(--mono);font-size:13px}
+pre{margin:0;background:var(--bg);border:1px solid var(--line);border-radius:var(--r-2);padding:14px;overflow-x:auto}
+@media (max-width:760px){h1{font-size:32px}.big{font-size:64px}.page{padding:24px 16px 80px;gap:28px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.tete{display:flex;flex-direction:column;gap:12px}
+.tete p{max-width:760px}
+.reglages{display:flex;flex-direction:column;gap:10px;position:sticky;top:0;z-index:6;background:var(--bg);
+  padding:12px 0;margin:-12px 0}
+.barre{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center}
+.seg{display:inline-flex;flex-wrap:wrap;border:1px solid var(--line-2);border-radius:22px;padding:3px;gap:2px}
+.seg button{height:34px;padding:0 13px;border-radius:999px;font-size:14px;font-weight:500;color:var(--fg-2);
+  display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.seg button[aria-pressed=true]{background:var(--fg);color:var(--bg)}
+.seg button small{font:500 11px/1 var(--mono);opacity:.7}
+.compte{color:var(--fg-3)}
+.barre .lp-moi{margin-left:auto}
+.coul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px 14px}
+.c{margin:0;display:flex;flex-direction:column;gap:8px;min-width:0}
+.c a{display:block;border-radius:var(--r-2);overflow:hidden;background:#fff;outline:2px solid transparent;
+  outline-offset:2px;transition:outline-color .2s var(--doux);aspect-ratio:4/5;position:relative}
+.c img{display:block;width:100%;height:100%;object-fit:cover}
+.c .attente{position:absolute;inset:0;display:flex;align-items:flex-end;justify-content:center;padding:14px;
+  font:500 11px/1.2 var(--mono);letter-spacing:.08em;text-transform:uppercase}
+.c .attente i{position:absolute;left:22%;right:22%;top:14%;bottom:20%;border-radius:12px}
+.c.gardee a{outline-color:var(--fg)}
+.c figcaption{display:grid;grid-template-columns:auto 1fr auto;align-items:center;column-gap:9px;row-gap:1px}
+.ech{grid-row:1/3;width:46px;height:30px;border-radius:7px;background-size:cover;background-position:center;
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.14)}
+.c h3{font:500 14px/1.2 var(--mono);letter-spacing:.02em;min-width:0}
+.info{color:var(--fg-3);font-size:12px;line-height:1.3;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+.garder{grid-row:1/3;grid-column:3;width:36px;height:36px;border-radius:18px;border:1px solid var(--line-2);
+  color:var(--fg-3);font-size:17px;line-height:1;display:flex;align-items:center;justify-content:center}
+.garder[aria-pressed=true]{background:var(--fg);border-color:var(--fg);color:var(--bg)}
+.fam{grid-column:1/-1;margin-top:18px}
+.fam:first-child{margin-top:0}
+.choix{position:sticky;bottom:14px;z-index:5;flex-direction:row;flex-wrap:wrap;align-items:center;gap:10px 14px;
+  padding:12px 14px 12px 22px;border-radius:999px;background:var(--panel-2);border-color:var(--line-2)}
+.choix[hidden]{display:none}
+.choix p{flex:1;min-width:200px;color:var(--fg);font-size:14px}
+.choix .btn{height:40px;padding:0 16px;font-size:14px}
+.choix .btn[aria-pressed=true]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.vide{color:var(--fg-3);padding:40px 0}
+.vis{position:fixed;inset:0;z-index:50;background:var(--bg);display:none;flex-direction:column}
+.vis.ouverte{display:flex}
+.vis-scene{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;gap:14px;padding:56px 64px 8px}
+.vis-scene figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:8px;flex:none;
+  width:min(calc((100vw - 156px) / 3),calc((100vh - 190px) * .8));width:min(calc((100vw - 156px) / 3),calc((100dvh - 190px) * .8))}
+.vis-scene img,.vis-scene .cadre{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:contain;
+  border-radius:var(--r-2);background:#fff}
+.vis-scene .cadre{position:relative}
+.vis-scene .cadre i{position:absolute;left:22%;right:22%;top:14%;bottom:20%;border-radius:12px}
+.vis-scene figcaption{font:500 11px/1.2 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--fg-3)}
+.vis-bas{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px 16px;padding:8px 16px 18px}
+.vis-bas .ech{width:120px;height:60px;border-radius:10px}
+.vis-bas h3{font:500 15px/1.2 var(--mono)}
+.vis-bas p{font-size:13px}
+.vis-bas .garder{width:40px;height:40px;border-radius:20px;font-size:18px}
+.vis-bouton{position:absolute;width:44px;height:44px;border-radius:22px;border:1px solid var(--line-2);
+  background:var(--panel);color:var(--fg);font-size:22px;line-height:1;display:flex;align-items:center;justify-content:center}
+.vis-fermer{top:12px;right:12px}
+.vis-prec{left:12px;top:50%;transform:translateY(-50%)}
+.vis-suiv{right:12px;top:50%;transform:translateY(-50%)}
+@media (max-width:900px){.coul{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (min-width:641px){.vis-bas .seg-m{display:none}}
+@media (max-width:640px){.reglages{position:static;z-index:auto}.coul{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 10px}
+ .seg button{padding:0 9px;font-size:13px}.choix{border-radius:var(--r-2);padding:12px}.choix p{min-width:100%}
+ .vis-scene{padding:56px 8px 4px}.vis-scene figure:not(.actif){display:none}
+ .vis-scene figure{width:min(calc(100vw - 16px),calc((100vh - 270px) * .8));width:min(calc(100vw - 16px),calc((100dvh - 270px) * .8))}
+ .vis-prec,.vis-suiv{display:none}.c figcaption{grid-template-columns:auto 1fr auto;column-gap:7px}
+ .ech{width:34px;height:24px}}
+/* grand écran (34 pouces, 3440 px) : toute la largeur, vignettes d'environ 13 % de l'écran (7 par rangée en 3440) */
+@media (min-width:2200px){
+ .page{max-width:none;padding-left:48px;padding-right:48px}
+ .coul{grid-template-columns:repeat(auto-fill,minmax(max(240px,13.5vw),1fr))}
+ .choix{width:min(100%,1200px);align-self:center}
+}
+
+[hidden]{display:none!important}
+.lp-qui{position:absolute;left:8px;bottom:8px;display:flex;gap:3px;pointer-events:none;z-index:1}
+.lp-qui b{width:22px;height:22px;border-radius:11px;background:#0A0A0B;color:#F4F4F5;font:600 11px/22px var(--ui);text-align:center}
+.lp-qui b.moi{background:var(--accent);color:#0A0A0B}
+.lp-moi{height:34px;padding:0 13px;border-radius:999px;border:1px solid var(--line-2);font-size:14px;font-weight:500;
+  color:var(--fg-2);display:inline-flex;align-items:center;gap:5px;white-space:nowrap}
+.lp-moi b{color:var(--fg);font-weight:500}
+.lp-par button small{font:500 11px/1 var(--mono);opacity:.7}
+.lp-vis{color:var(--fg-2)}
+.lp-fond{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.62);display:flex;align-items:center;justify-content:center;padding:16px}
+.lp-carte{width:min(100%,440px);background:var(--panel);border:1px solid var(--line-2);border-radius:var(--r);padding:24px;
+  display:flex;flex-direction:column;gap:14px}
+.lp-carte:focus{outline:none}
+.lp-carte p:not(.eyebrow){font-size:15px}
+.lp-noms{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.lp-noms .btn{padding:0 10px}
+.lp-noms .btn[aria-pressed=true]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.lp-carte .ghost{align-self:center}
+.lp-msg{position:fixed;left:50%;bottom:96px;transform:translateX(-50%);z-index:70;background:var(--fg);color:var(--bg);
+  padding:10px 18px;border-radius:999px;font-size:14px;width:max-content;max-width:calc(100vw - 32px)}
+@media (max-width:640px){.lp-fond{align-items:flex-end;padding:0}.lp-carte{border-radius:var(--r) var(--r) 0 0;padding:22px 18px 30px}}
+
+/* ajouts « 15 samples » : uniquement avec les jetons et les composants d'Emilio */
+.seg{border-radius:24px}.seg button{height:40px}
+.seg a{height:40px;padding:0 13px;border-radius:999px;font-size:14px;font-weight:500;color:var(--fg-2);display:inline-flex;align-items:center;gap:6px;white-space:nowrap;text-decoration:none}
+.seg a[aria-current=page]{background:var(--fg);color:var(--bg)}
+.pal{display:grid;grid-template-columns:repeat(15,minmax(0,1fr));gap:4px}
+.pal i{display:block;aspect-ratio:1/1.5;border-radius:7px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.14)}
+.encs{display:flex;flex-direction:column;gap:44px}
+.enc-tete{display:flex;flex-direction:column;gap:6px;margin-bottom:18px}
+.enc-tete h2 small{font:500 13px/1 var(--mono);color:var(--fg-3);letter-spacing:.02em;margin-left:10px;white-space:nowrap}
+.encs .coul{grid-template-columns:repeat(5,minmax(0,1fr))}
+.coul .c figcaption{grid-template-columns:auto 1fr}
+.encs .info{white-space:normal}
+.tags{display:flex;flex-wrap:wrap;gap:3px 10px}
+.vf,.tg{font:500 11px/1.3 var(--mono);letter-spacing:.08em;text-transform:uppercase}
+.vf{color:var(--warn)}.tg{color:var(--fg-3)}
+.pers{display:flex;gap:14px;align-items:flex-start;padding:14px 0}
+.pers + .pers{border-top:1px solid var(--line)}
+.pers .ini{flex:none;width:36px;height:36px;border-radius:18px;background:var(--fg);color:var(--bg);font:600 15px/36px var(--ui);text-align:center}
+.pers div{display:flex;flex-direction:column;gap:4px;min-width:0}
+.pers p{font-size:15px}.pers .pp{font-size:13px;color:var(--fg-3)}
+.coches{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.coches li{display:grid;grid-template-columns:auto auto 1fr;gap:10px;align-items:baseline;padding:10px 0;font-size:15px}
+.coches li + li{border-top:1px solid var(--line)}
+.coches b{font-weight:500;color:var(--fg);white-space:nowrap}.coches span:last-child{color:var(--fg-3);font-size:13px;text-align:right}
+.ok-pt{width:7px;height:7px;border-radius:50%;background:var(--ok);align-self:center}
+.liste{margin:0;padding-left:18px;color:var(--fg-2);font-size:15px;line-height:1.55;display:flex;flex-direction:column;gap:6px}
+.note{font-size:13px;color:var(--fg-3)}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+td.n{font-family:var(--mono);font-size:14px}
+.t1 td:first-child,.t1 th:first-child{white-space:nowrap}.t1 th,.t1 td{padding-right:8px}.t1 th:last-child,.t1 td:last-child{padding-right:0}
+.v3{display:flex;flex-direction:column}
+.v3l{display:flex;flex-direction:column;gap:10px;padding:14px 0;text-decoration:none;color:var(--fg-2)}
+.v3l + .v3l{border-top:1px solid var(--line)}
+.v3t{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline}
+.v3t b{font-weight:500;font-size:17px;color:var(--fg-2)}.v3t span{font-size:13px;color:var(--fg-3)}
+.v3l.ici .v3t b{color:var(--fg)}
+.v3c{font-size:15px;color:var(--fg-2)}
+a.v3l .v3t b{text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--fg-3)}
+.v3 .pal i{aspect-ratio:1/1.1}
+pre#res{white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px;line-height:1.55;color:var(--fg)}
+.bloc2{display:flex;flex-wrap:wrap;gap:10px}
+#voir{position:fixed;inset:0;z-index:60;background:var(--bg);display:none;flex-direction:column;align-items:center;gap:10px;padding:16px;text-align:center;overflow-y:auto;-webkit-overflow-scrolling:touch}
+#voir > :first-child{margin-top:auto}#voir > :last-child{margin-bottom:auto}
+#voir img{flex:none;max-width:100%;max-height:64vh;object-fit:contain;border-radius:var(--r-2);background:#fff}
+.c .attente{color:#0A0A0B;background:#fff}
+#voir h3{font:500 15px/1.3 var(--mono)}#voir p{font-size:15px;max-width:520px}
+#toast{position:fixed;left:16px;right:16px;bottom:20px;max-width:420px;margin:0 auto;background:var(--fg);color:var(--bg);border-radius:999px;padding:12px 18px;font-size:15px;font-weight:500;z-index:70;display:none;text-align:center}
+@media (max-width:900px){.encs .coul{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:640px){.encs .coul{grid-template-columns:repeat(2,minmax(0,1fr))}.pal{gap:3px}.pal i{border-radius:5px}
+ .coches li{grid-template-columns:auto 1fr}.coches span:last-child{grid-column:2;text-align:left}
+ .enc-tete h2 small{display:block;margin:8px 0 0}}
+@media (min-width:2200px){.encs .coul{grid-template-columns:repeat(5,minmax(0,1fr))}}
+</style></head><body>
+<main class="page">
+<header class="tete">
+<p class="eyebrow">LEST · 15 samples · version A sur 3</p>
+<h1>L&#x27;accord</h1>
+<p style="color:var(--fg)">La version qui garde le plus de cuirs likés par deux d&#x27;entre vous : 8 sur 15. Une palette sombre et profonde, avec 3 couleurs vives.</p>
+<div class="barre"><span class="chip">8 cuirs likés à deux</span><span class="chip">Damien 9 · Emilio 7 · Alexi 6</span><span class="chip">12 ternes · 3 vifs</span></div>
+</header>
+<div class="reglages">
+<div class="barre"><nav class="seg" aria-label="Les 3 versions"><a aria-current="page">A · L&#x27;accord</a><a href="../lest-15-gamme-6vpj/">B · La gamme</a><a href="../lest-15-relief-utkj/">C · Le relief</a></nav></div>
+<div class="barre"><div class="seg" role="group" aria-label="Rangement"><button type="button" data-g="enc" aria-pressed="true">Par encoche</button><button type="button" data-g="coul" aria-pressed="false">Par couleur</button></div>
+<div class="seg" role="group" aria-label="Vue"><button type="button" data-v="seul" aria-pressed="true">Seul</button><button type="button" data-v="iphone" aria-pressed="false">Sur iPhone noir</button></div></div>
+</div>
+<div class="pal" role="img" aria-label="Les 15 teintes de la version, du noir et blanc aux accents vifs"><i style="background:#242527" title="ZD6109 chocolat"></i><i style="background:#E0DBC5" title="TO.667 blanc cassé"></i><i style="background:#ECEFE9" title="ZD6018 blanc pur"></i><i style="background:#3C353C" title="ZD6114 bourgogne foncé"></i><i style="background:#3E4750" title="TO.679 bleu nuit"></i><i style="background:#70554C" title="TO.800 chocolat"></i><i style="background:#4B2A33" title="SF.84 bordeaux"></i><i style="background:#3F223E" title="ZD6047 violet"></i><i style="background:#124860" title="ZD6082 bleu canard"></i><i style="background:#28312C" title="SF.78 vert olive"></i><i style="background:#29493C" title="TO.723 vert émeraude"></i><i style="background:#647145" title="SF.18 vert herbe"></i><i style="background:#762830" title="SF.6 rouge carmin"></i><i style="background:#C44C2A" title="TO.8005 orange couchant"></i><i style="background:#163576" title="SF.21 bleu électrique"></i></div>
+<div class="encs" id="v-enc"><section><div class="enc-tete"><p class="eyebrow">Encoche</p><h2>E · tech pack<small>1 lisse · 2 grainés · 2 saffiano</small></h2></div><div class="coul"><figure class="c" data-k="zd6109" data-m="E" data-h="#242527"><a href="https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/jpg/E_zd6109_grand.jpg" data-big data-leg="ZD6109 · chocolat · lisse · E · tech pack" data-pq="Le noir que Damien a liké. L&#x27;usine l&#x27;appelle « chocolat » : à vérifier sur le vrai nuancier de l&#x27;usine." data-qui="Liké par Damien"><img src="https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/jpg/E_zd6109.jpg" alt="ZD6109 · chocolat · lisse · E · tech pack" width="480" height="600" loading="lazy"><span class="lp-qui" title="Liké par Damien"><b>D</b></span></a><figcaption><span class="ech" style="background-image:url(https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/ech/zd6109.jpg)" title="Sur la photo du nuancier"></span><h3>ZD6109</h3><span class="info">chocolat · lisse</span></figcaption><div class="tags"><span class="vf">À vérifier</span><span class="tg">Dans les 3 versions</span></div></figure><figure class="c" data-k="to679" data-m="E" data-h="#3E4750"><a href="https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/jpg/E_to679_grand.jpg" data-big data-leg="TO.679 · bleu nuit · grainé · E · tech pack" data-pq="Liké par Emilio et Alexi. L&#x27;usine l&#x27;appelle bleu nuit ; à l&#x27;écran c&#x27;est un gris-bleu, un ton calme entre le noir et l&#x27;orange." data-qui="Liké par Emilio, Alexi"><img src="https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/jpg/E_to679.jpg" alt="TO.679 · bleu nuit · grainé · E · tech pack" width="480" height="600" loading="lazy"><span class="lp-qui" title="Liké par Emilio, Alexi"><b>E</b><b>A</b></span></a><figcaption><span class="ech" style="background-image:url(https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/ech/to679.jpg)" title="Sur la photo du nuancier"></span><h3>TO.679</h3><span class="info">bleu nuit · grainé</span></figcaption><div class="tags"><span class="tg">Dans les 3 versions</span></div></figure><figure class="c" data-k="sf84" data-m="E" data-h="#4B2A33"><a href="https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/jpg/E_sf84_grand.jpg" data-big data-leg="SF.84 · bordeaux · saffiano · E · tech pack" data-pq="Bordeaux liké par Damien et Alexi." data-qui="Liké par Damien, Alexi"><img src="https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/jpg/E_sf84.jpg" alt="SF.84 · bordeaux · saffiano · E · tech pack" width="480" height="600" loading="lazy"><span class="lp-qui" title="Liké par Damien, Alexi"><b>D</b><b>A</b></span></a><figcaption><span class="ech" style="background-image:url(https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/ech/sf84.jpg)" title="Sur la photo du nuancier"></span><h3>SF.84</h3><span class="info">bordeaux · saffiano</span></figcaption></figure><figure class="c" data-k="to8005" data-m="E" data-h="#C44C2A"><a href="https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/jpg/E_to8005_grand.jpg" data-big data-leg="TO.8005 · orange couchant · grainé · E · tech pack" data-pq="L&#x27;orange d&#x27;Alexi : la couleur vive et chaude de la rangée." data-qui="Liké par Alexi"><img src="https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/jpg/E_to8005.jpg" alt="TO.8005 · orange couchant · grainé · E · tech pack" width="480" height="600" loading="lazy"><span class="lp-qui" title="Liké par Alexi"><b>A</b></span></a><figcaption><span class="ech" style="background-image:url(https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/ech/to8005.jpg)" title="Sur la photo du nuancier"></span><h3>TO.8005</h3><span class="info">orange couchant · grainé</span></figcaption><div class="tags"><span class="tg">Dans les 3 versions</span></div></figure><figure class="c" data-k="sf18" data-m="E" data-h="#647145"><a href="https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/jpg/E_sf18_grand.jpg" data-big data-leg="SF.18 · vert herbe · saffiano · E · tech pack" data-pq="Vert herbe liké par Damien et Alexi : le vert le plus lumineux." data-qui="Liké par Damien, Alexi"><img src="https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/jpg/E_sf18.jpg" alt="SF.18 · vert herbe · saffiano · E · tech pack" width="480" height="600" loading="lazy"><span class="lp-qui" title="Liké par Damien, Alexi"><b>D</b><b>A</b></span></a><figcaption><span class="ech" style="background-image:url(https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/ech/sf18.jpg)" title="Sur la photo du nuancier"></span><h3>SF.18</h3><span class="info">vert herbe · saffiano</span></figcaption></figure></div></section><section><div class="enc-tete"><p class="eyebrow">Encoche</p><h2>E arrondie<small>2 lisses · 1 grainé · 2 saffiano</small></h2></div><div class="coul"><figure class="c" data-k="to667" data-m="E2" data-h="#E0DBC5"><a href="https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/jpg/E2_to667_grand.jpg" data-big data-leg="TO.667 · blanc cassé · grainé · E arrondie" data-pq="Le blanc cassé de Damien : sur du clair, la forme de l&#x27;encoche se voit bien." data-qui="Liké par Damien"><img src="https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/jpg/E2_to667.jpg" alt="TO.667 · blanc cassé · grainé · E arrondie" width="480" height="600" loading="lazy"><span class="lp-qui" title="Liké par Damien"><b>D</b></span></a><figcaption><span class="ech" style="background-image:url(https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/ech/to667.jpg)" title="Sur la photo du nuancier"></span><h3>TO.667</h3><span class="info">blanc cassé · grainé</span></figcaption></figure><figure class="c" data-k="sf6" data-m="E2" data-h="#762830"><a href="https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/jpg/E2_sf6_grand.jpg" data-big data-leg="SF.6 · rouge carmin · saffiano · E arrondie" data-pq="Rouge carmin liké par Damien et Emilio : la couleur vive de la rangée." data-qui="Liké par Damien, Emilio"><img src="https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/jpg/E2_sf6.jpg" alt="SF.6 · rouge carmin · saffiano · E arrondie" width="480" height="600" loading="lazy"><span class="lp-qui" title="Liké par Damien, Emilio"><b>D</b><b>E</b></span></a><figcaption><span class="ech" style="background-image:url(https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/ech/sf6.jpg)" title="Sur la photo du nuancier"></span><h3>SF.6</h3><span class="info">rouge carmin · saffiano</span></figcaption></figure><figure class="c" data-k="zd6047" data-m="E2" data-h="#3F223E"><a href="https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/jpg/E2_zd6047_grand.jpg" data-big data-leg="ZD6047 · violet · lisse · E arrondie" data-pq="Le violet de Damien, celui qui se lit le mieux." data-qui="Liké par Damien"><img src="https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/jpg/E2_zd6047.jpg" alt="ZD6047 · violet · lisse · E arrondie" width="480" height="600" loading="lazy"><span class="lp-qui" title="Liké par Damien"><b>D</b></span></a><figcaption><span class="ech" style="background-image:url(https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/ech/zd6047.jpg)" title="Sur la photo du nuancier"></span><h3>ZD6047</h3><span class="info">violet · lisse</span></figcaption></figure><figure class="c" data-k="zd6082" data-m="E2" data-h="#124860"><a href="https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/jpg/E2_zd6082_grand.jpg" data-big data-leg="ZD6082 · bleu canard · lisse · E arrondie" data-pq="Le bleu canard d&#x27;Emilio : entre le bleu et le vert." data-qui="Liké par Emilio"><img src="https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/jpg/E2_zd6082.jpg" alt="ZD6082 · bleu canard · lisse · E arrondie" width="480" height="600" loading="lazy"><span class="lp-qui" title="Liké par Emilio"><b>E</b></span></a><figcaption><span class="ech" style="background-image:url(https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/ech/zd6082.jpg)" title="Sur la photo du nuancier"></span><h3>ZD6082</h3><span class="info">bleu canard · lisse</span></figcaption></figure><figure class="c" data-k="sf78" data-m="E2" data-h="#28312C"><a href="https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/jpg/E2_sf78_grand.jpg" data-big data-leg="SF.78 · vert olive · saffiano · E arrondie" data-pq="Vert olive très sombre, liké par Emilio et Alexi." data-qui="Liké par Emilio, Alexi"><img src="https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/jpg/E2_sf78.jpg" alt="SF.78 · vert olive · saffiano · E arrondie" width="480" height="600" loading="lazy"><span class="lp-qui" title="Liké par Emilio, Alexi"><b>E</b><b>A</b></span></a><figcaption><span class="ech" style="background-image:url(https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/ech/sf78.jpg)" title="Sur la photo du nuancier"></span><h3>SF.78</h3><span class="info">vert olive · saffiano</span></figcaption><div class="tags"><span class="tg">Dans les 3 versions</span></div></figure></div></section><section><div class="enc-tete"><p class="eyebrow">Encoche</p><h2>Encoche 3<small>2 lisses · 2 grainés · 1 saffiano</small></h2></div><div class="coul"><figure class="c" data-k="zd6018" data-m="E3" data-h="#ECEFE9"><a href="https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/jpg/E3_zd6018_grand.jpg" data-big data-leg="ZD6018 · blanc pur · lisse · Encoche 3" data-pq="Blanc pur, liké par personne : ajouté pour avoir un vrai blanc à côté du blanc cassé." data-qui=""><img src="https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/jpg/E3_zd6018.jpg" alt="ZD6018 · blanc pur · lisse · Encoche 3" width="480" height="600" loading="lazy"></a><figcaption><span class="ech" style="background-image:url(https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/ech/zd6018.jpg)" title="Sur la photo du nuancier"></span><h3>ZD6018</h3><span class="info">blanc pur · lisse</span></figcaption><div class="tags"><span class="tg">Sans like</span></div></figure><figure class="c" data-k="zd6114" data-m="E3" data-h="#3C353C"><a href="https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/jpg/E3_zd6114_grand.jpg" data-big data-leg="ZD6114 · bourgogne foncé · lisse · Encoche 3" data-pq="Bourgogne très foncé, liké par Damien et Emilio." data-qui="Liké par Damien, Emilio"><img src="https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/jpg/E3_zd6114.jpg" alt="ZD6114 · bourgogne foncé · lisse · Encoche 3" width="480" height="600" loading="lazy"><span class="lp-qui" title="Liké par Damien, Emilio"><b>D</b><b>E</b></span></a><figcaption><span class="ech" style="background-image:url(https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/ech/zd6114.jpg)" title="Sur la photo du nuancier"></span><h3>ZD6114</h3><span class="info">bourgogne foncé · lisse</span></figcaption></figure><figure class="c" data-k="to800" data-m="E3" data-h="#70554C"><a href="https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/jpg/E3_to800_grand.jpg" data-big data-leg="TO.800 · chocolat · grainé · Encoche 3" data-pq="Le chocolat d&#x27;Emilio : le brun de cette version." data-qui="Liké par Emilio"><img src="https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/jpg/E3_to800.jpg" alt="TO.800 · chocolat · grainé · Encoche 3" width="480" height="600" loading="lazy"><span class="lp-qui" title="Liké par Emilio"><b>E</b></span></a><figcaption><span class="ech" style="background-image:url(https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/ech/to800.jpg)" title="Sur la photo du nuancier"></span><h3>TO.800</h3><span class="info">chocolat · grainé</span></figcaption></figure><figure class="c" data-k="sf21" data-m="E3" data-h="#163576"><a href="https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/jpg/E3_sf21_grand.jpg" data-big data-leg="SF.21 · bleu électrique · saffiano · Encoche 3" data-pq="Bleu électrique liké par Damien et Alexi : la couleur vive et froide." data-qui="Liké par Damien, Alexi"><img src="https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/jpg/E3_sf21.jpg" alt="SF.21 · bleu électrique · saffiano · Encoche 3" width="480" height="600" loading="lazy"><span class="lp-qui" title="Liké par Damien, Alexi"><b>D</b><b>A</b></span></a><figcaption><span class="ech" style="background-image:url(https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/ech/sf21.jpg)" title="Sur la photo du nuancier"></span><h3>SF.21</h3><span class="info">bleu électrique · saffiano</span></figcaption><div class="tags"><span class="tg">Dans les 3 versions</span></div></figure><figure class="c" data-k="to723" data-m="E3" data-h="#29493C"><a href="https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/jpg/E3_to723_grand.jpg" data-big data-leg="TO.723 · vert émeraude · grainé · Encoche 3" data-pq="Vert émeraude profond, liké par Damien et Emilio." data-qui="Liké par Damien, Emilio"><img src="https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/jpg/E3_to723.jpg" alt="TO.723 · vert émeraude · grainé · Encoche 3" width="480" height="600" loading="lazy"><span class="lp-qui" title="Liké par Damien, Emilio"><b>D</b><b>E</b></span></a><figcaption><span class="ech" style="background-image:url(https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/ech/to723.jpg)" title="Sur la photo du nuancier"></span><h3>TO.723</h3><span class="info">vert émeraude · grainé</span></figcaption></figure></div></section></div>
+<div class="encs" id="v-coul" hidden><section><div class="enc-tete"><p class="eyebrow">La section noir et blanc</p><h2>Noir et blanc<small>3 cuirs</small></h2></div><div class="coul"><figure class="c" data-k="zd6109" data-m="E" data-h="#242527"><a href="https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/jpg/E_zd6109_grand.jpg" data-big data-leg="ZD6109 · chocolat · lisse · E · tech pack" data-pq="Le noir que Damien a liké. L&#x27;usine l&#x27;appelle « chocolat » : à vérifier sur le vrai nuancier de l&#x27;usine." data-qui="Liké par Damien"><img src="https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/jpg/E_zd6109.jpg" alt="ZD6109 · chocolat · lisse · E · tech pack" width="480" height="600" loading="lazy"><span class="lp-qui" title="Liké par Damien"><b>D</b></span></a><figcaption><span class="ech" style="background-image:url(https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/ech/zd6109.jpg)" title="Sur la photo du nuancier"></span><h3>ZD6109</h3><span class="info">lisse · E · tech pack</span></figcaption><div class="tags"><span class="vf">À vérifier</span><span class="tg">Dans les 3 versions</span></div></figure><figure class="c" data-k="to667" data-m="E2" data-h="#E0DBC5"><a href="https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/jpg/E2_to667_grand.jpg" data-big data-leg="TO.667 · blanc cassé · grainé · E arrondie" data-pq="Le blanc cassé de Damien : sur du clair, la forme de l&#x27;encoche se voit bien." data-qui="Liké par Damien"><img src="https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/jpg/E2_to667.jpg" alt="TO.667 · blanc cassé · grainé · E arrondie" width="480" height="600" loading="lazy"><span class="lp-qui" title="Liké par Damien"><b>D</b></span></a><figcaption><span class="ech" style="background-image:url(https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/ech/to667.jpg)" title="Sur la photo du nuancier"></span><h3>TO.667</h3><span class="info">grainé · E arrondie</span></figcaption></figure><figure class="c" data-k="zd6018" data-m="E3" data-h="#ECEFE9"><a href="https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/jpg/E3_zd6018_grand.jpg" data-big data-leg="ZD6018 · blanc pur · lisse · Encoche 3" data-pq="Blanc pur, liké par personne : ajouté pour avoir un vrai blanc à côté du blanc cassé." data-qui=""><img src="https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/jpg/E3_zd6018.jpg" alt="ZD6018 · blanc pur · lisse · Encoche 3" width="480" height="600" loading="lazy"></a><figcaption><span class="ech" style="background-image:url(https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/ech/zd6018.jpg)" title="Sur la photo du nuancier"></span><h3>ZD6018</h3><span class="info">lisse · Encoche 3</span></figcaption><div class="tags"><span class="tg">Sans like</span></div></figure></div></section><section><div class="enc-tete"><p class="eyebrow">Gris, taupe, brun, kaki</p><h2>Neutres<small>3 cuirs</small></h2></div><div class="coul"><figure class="c" data-k="zd6114" data-m="E3" data-h="#3C353C"><a href="https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/jpg/E3_zd6114_grand.jpg" data-big data-leg="ZD6114 · bourgogne foncé · lisse · Encoche 3" data-pq="Bourgogne très foncé, liké par Damien et Emilio." data-qui="Liké par Damien, Emilio"><img src="https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/jpg/E3_zd6114.jpg" alt="ZD6114 · bourgogne foncé · lisse · Encoche 3" width="480" height="600" loading="lazy"><span class="lp-qui" title="Liké par Damien, Emilio"><b>D</b><b>E</b></span></a><figcaption><span class="ech" style="background-image:url(https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/ech/zd6114.jpg)" title="Sur la photo du nuancier"></span><h3>ZD6114</h3><span class="info">lisse · Encoche 3</span></figcaption></figure><figure class="c" data-k="to679" data-m="E" data-h="#3E4750"><a href="https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/jpg/E_to679_grand.jpg" data-big data-leg="TO.679 · bleu nuit · grainé · E · tech pack" data-pq="Liké par Emilio et Alexi. L&#x27;usine l&#x27;appelle bleu nuit ; à l&#x27;écran c&#x27;est un gris-bleu, un ton calme entre le noir et l&#x27;orange." data-qui="Liké par Emilio, Alexi"><img src="https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/jpg/E_to679.jpg" alt="TO.679 · bleu nuit · grainé · E · tech pack" width="480" height="600" loading="lazy"><span class="lp-qui" title="Liké par Emilio, Alexi"><b>E</b><b>A</b></span></a><figcaption><span class="ech" style="background-image:url(https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/ech/to679.jpg)" title="Sur la photo du nuancier"></span><h3>TO.679</h3><span class="info">grainé · E · tech pack</span></figcaption><div class="tags"><span class="tg">Dans les 3 versions</span></div></figure><figure class="c" data-k="to800" data-m="E3" data-h="#70554C"><a href="https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/jpg/E3_to800_grand.jpg" data-big data-leg="TO.800 · chocolat · grainé · Encoche 3" data-pq="Le chocolat d&#x27;Emilio : le brun de cette version." data-qui="Liké par Emilio"><img src="https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/jpg/E3_to800.jpg" alt="TO.800 · chocolat · grainé · Encoche 3" width="480" height="600" loading="lazy"><span class="lp-qui" title="Liké par Emilio"><b>E</b></span></a><figcaption><span class="ech" style="background-image:url(https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/ech/to800.jpg)" title="Sur la photo du nuancier"></span><h3>TO.800</h3><span class="info">grainé · Encoche 3</span></figcaption></figure></div></section><section><div class="enc-tete"><p class="eyebrow">Bleu, vert, bordeaux, violet, en terne</p><h2>Couleurs sourdes<small>6 cuirs</small></h2></div><div class="coul"><figure class="c" data-k="sf84" data-m="E" data-h="#4B2A33"><a href="https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/jpg/E_sf84_grand.jpg" data-big data-leg="SF.84 · bordeaux · saffiano · E · tech pack" data-pq="Bordeaux liké par Damien et Alexi." data-qui="Liké par Damien, Alexi"><img src="https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/jpg/E_sf84.jpg" alt="SF.84 · bordeaux · saffiano · E · tech pack" width="480" height="600" loading="lazy"><span class="lp-qui" title="Liké par Damien, Alexi"><b>D</b><b>A</b></span></a><figcaption><span class="ech" style="background-image:url(https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/ech/sf84.jpg)" title="Sur la photo du nuancier"></span><h3>SF.84</h3><span class="info">saffiano · E · tech pack</span></figcaption></figure><figure class="c" data-k="zd6047" data-m="E2" data-h="#3F223E"><a href="https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/jpg/E2_zd6047_grand.jpg" data-big data-leg="ZD6047 · violet · lisse · E arrondie" data-pq="Le violet de Damien, celui qui se lit le mieux." data-qui="Liké par Damien"><img src="https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/jpg/E2_zd6047.jpg" alt="ZD6047 · violet · lisse · E arrondie" width="480" height="600" loading="lazy"><span class="lp-qui" title="Liké par Damien"><b>D</b></span></a><figcaption><span class="ech" style="background-image:url(https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/ech/zd6047.jpg)" title="Sur la photo du nuancier"></span><h3>ZD6047</h3><span class="info">lisse · E arrondie</span></figcaption></figure><figure class="c" data-k="zd6082" data-m="E2" data-h="#124860"><a href="https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/jpg/E2_zd6082_grand.jpg" data-big data-leg="ZD6082 · bleu canard · lisse · E arrondie" data-pq="Le bleu canard d&#x27;Emilio : entre le bleu et le vert." data-qui="Liké par Emilio"><img src="https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/jpg/E2_zd6082.jpg" alt="ZD6082 · bleu canard · lisse · E arrondie" width="480" height="600" loading="lazy"><span class="lp-qui" title="Liké par Emilio"><b>E</b></span></a><figcaption><span class="ech" style="background-image:url(https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/ech/zd6082.jpg)" title="Sur la photo du nuancier"></span><h3>ZD6082</h3><span class="info">lisse · E arrondie</span></figcaption></figure><figure class="c" data-k="sf78" data-m="E2" data-h="#28312C"><a href="https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/jpg/E2_sf78_grand.jpg" data-big data-leg="SF.78 · vert olive · saffiano · E arrondie" data-pq="Vert olive très sombre, liké par Emilio et Alexi." data-qui="Liké par Emilio, Alexi"><img src="https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/jpg/E2_sf78.jpg" alt="SF.78 · vert olive · saffiano · E arrondie" width="480" height="600" loading="lazy"><span class="lp-qui" title="Liké par Emilio, Alexi"><b>E</b><b>A</b></span></a><figcaption><span class="ech" style="background-image:url(https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/ech/sf78.jpg)" title="Sur la photo du nuancier"></span><h3>SF.78</h3><span class="info">saffiano · E arrondie</span></figcaption><div class="tags"><span class="tg">Dans les 3 versions</span></div></figure><figure class="c" data-k="to723" data-m="E3" data-h="#29493C"><a href="https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/jpg/E3_to723_grand.jpg" data-big data-leg="TO.723 · vert émeraude · grainé · Encoche 3" data-pq="Vert émeraude profond, liké par Damien et Emilio." data-qui="Liké par Damien, Emilio"><img src="https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/jpg/E3_to723.jpg" alt="TO.723 · vert émeraude · grainé · Encoche 3" width="480" height="600" loading="lazy"><span class="lp-qui" title="Liké par Damien, Emilio"><b>D</b><b>E</b></span></a><figcaption><span class="ech" style="background-image:url(https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/ech/to723.jpg)" title="Sur la photo du nuancier"></span><h3>TO.723</h3><span class="info">grainé · Encoche 3</span></figcaption></figure><figure class="c" data-k="sf18" data-m="E" data-h="#647145"><a href="https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/jpg/E_sf18_grand.jpg" data-big data-leg="SF.18 · vert herbe · saffiano · E · tech pack" data-pq="Vert herbe liké par Damien et Alexi : le vert le plus lumineux." data-qui="Liké par Damien, Alexi"><img src="https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/jpg/E_sf18.jpg" alt="SF.18 · vert herbe · saffiano · E · tech pack" width="480" height="600" loading="lazy"><span class="lp-qui" title="Liké par Damien, Alexi"><b>D</b><b>A</b></span></a><figcaption><span class="ech" style="background-image:url(https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/ech/sf18.jpg)" title="Sur la photo du nuancier"></span><h3>SF.18</h3><span class="info">saffiano · E · tech pack</span></figcaption></figure></div></section><section><div class="enc-tete"><p class="eyebrow">Le peu de vif</p><h2>Accents vifs<small>3 cuirs</small></h2></div><div class="coul"><figure class="c" data-k="sf6" data-m="E2" data-h="#762830"><a href="https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/jpg/E2_sf6_grand.jpg" data-big data-leg="SF.6 · rouge carmin · saffiano · E arrondie" data-pq="Rouge carmin liké par Damien et Emilio : la couleur vive de la rangée." data-qui="Liké par Damien, Emilio"><img src="https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/jpg/E2_sf6.jpg" alt="SF.6 · rouge carmin · saffiano · E arrondie" width="480" height="600" loading="lazy"><span class="lp-qui" title="Liké par Damien, Emilio"><b>D</b><b>E</b></span></a><figcaption><span class="ech" style="background-image:url(https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/ech/sf6.jpg)" title="Sur la photo du nuancier"></span><h3>SF.6</h3><span class="info">saffiano · E arrondie</span></figcaption></figure><figure class="c" data-k="to8005" data-m="E" data-h="#C44C2A"><a href="https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/jpg/E_to8005_grand.jpg" data-big data-leg="TO.8005 · orange couchant · grainé · E · tech pack" data-pq="L&#x27;orange d&#x27;Alexi : la couleur vive et chaude de la rangée." data-qui="Liké par Alexi"><img src="https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/jpg/E_to8005.jpg" alt="TO.8005 · orange couchant · grainé · E · tech pack" width="480" height="600" loading="lazy"><span class="lp-qui" title="Liké par Alexi"><b>A</b></span></a><figcaption><span class="ech" style="background-image:url(https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/ech/to8005.jpg)" title="Sur la photo du nuancier"></span><h3>TO.8005</h3><span class="info">grainé · E · tech pack</span></figcaption><div class="tags"><span class="tg">Dans les 3 versions</span></div></figure><figure class="c" data-k="sf21" data-m="E3" data-h="#163576"><a href="https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/jpg/E3_sf21_grand.jpg" data-big data-leg="SF.21 · bleu électrique · saffiano · Encoche 3" data-pq="Bleu électrique liké par Damien et Alexi : la couleur vive et froide." data-qui="Liké par Damien, Alexi"><img src="https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/jpg/E3_sf21.jpg" alt="SF.21 · bleu électrique · saffiano · Encoche 3" width="480" height="600" loading="lazy"><span class="lp-qui" title="Liké par Damien, Alexi"><b>D</b><b>A</b></span></a><figcaption><span class="ech" style="background-image:url(https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/ech/sf21.jpg)" title="Sur la photo du nuancier"></span><h3>SF.21</h3><span class="info">saffiano · Encoche 3</span></figcaption><div class="tags"><span class="tg">Dans les 3 versions</span></div></figure></div></section></div>
+<section class="card"><p class="eyebrow">Chacun y trouve son compte</p><div><div class="pers"><b class="ini">D</b><div><h3>Damien · 9 de ses 30 likes</h3><p>Il retrouve son noir, son violet, son blanc cassé, son bordeaux, son bourgogne foncé, le carmin, deux verts et le bleu électrique. Il n&#x27;a pas, entre autres, son brun cognac ni ses deux autres violets.</p><p class="pp">Plus 1 cuir voisin d'un de ses likes : SF.78.</p></div></div><div class="pers"><b class="ini">E</b><div><h3>Emilio · 7 de ses 24 likes</h3><p>Il retrouve son bleu canard, son chocolat, le vert émeraude, le carmin, le bourgogne foncé, le bleu nuit grainé (TO.679) et le vert olive. Il n&#x27;a pas, entre autres, ses bleus marine ni son vert velours.</p><p class="pp">Plus 2 cuirs voisins d'un de ses likes : ZD6109, SF.84.</p></div></div><div class="pers"><b class="ini">A</b><div><h3>Alexi · 6 de ses 10 likes</h3><p>Il retrouve son orange, le bleu électrique, le bordeaux, le vert herbe, le vert olive et le bleu nuit grainé (TO.679). Il n&#x27;a pas son taupe (ZD6117), son kaki (SF.75), son gris anthracite (SF.54) ni son bleu nuit en saffiano (SF.3).</p><p class="pp">Plus 2 cuirs voisins d'un de ses likes : ZD6109, ZD6114.</p></div></div></div>
+<p class="note">D, E, A sur chaque photo&nbsp;: qui a liké le cuir (Damien, Emilio, Alexi).</p></section>
+<section class="card"><p class="eyebrow">Les règles, vérifiées</p>
+<table class="t1"><thead><tr><th>Encoche</th><th class="n">Lisse</th><th class="n">Grainé</th><th class="n">Saffiano</th></tr></thead><tbody><tr><td>E · tech pack</td><td class="n">1</td><td class="n">2</td><td class="n">2</td></tr><tr><td>E arrondie</td><td class="n">2</td><td class="n">1</td><td class="n">2</td></tr><tr><td>Encoche 3</td><td class="n">2</td><td class="n">2</td><td class="n">1</td></tr><tr><td style="color:var(--fg-3)">Les 15</td><td class="n">5</td><td class="n">5</td><td class="n">5</td></tr></tbody></table>
+<ul class="coches"><li><span class="ok-pt"></span><b>Noir</b><span>ZD6109</span></li><li><span class="ok-pt"></span><b>Blanc</b><span>TO.667, ZD6018</span></li><li><span class="ok-pt"></span><b>Violet</b><span>ZD6047</span></li><li><span class="ok-pt"></span><b>Vert</b><span>SF.18, TO.723 · très sombre : SF.78</span></li><li><span class="ok-pt"></span><b>Bleu</b><span>ZD6082, SF.21</span></li><li><span class="ok-pt"></span><b>12 ternes, 3 vifs</b><span>TO.8005, SF.6, SF.21 sont les vifs</span></li></ul>
+<p class="note">Teinte approchée : elle vient d'une photo du nuancier. Le nom d'usine et le rendu ne disent pas la même couleur pour ZD6109 : à regarder sur le vrai nuancier avant de commander. Si ZD6109 est brun en vrai, prends à sa place ZD6001 : c&#x27;est le lisse que l&#x27;usine appelle « noir ». À l&#x27;écran, il sort gris-bleu : à regarder aussi.</p></section>
+<section class="card"><p class="eyebrow">Comment elle est construite</p><ul class="liste"><li>On part des 13 cuirs likés par deux personnes. 8 entrent. Les 5 autres ressemblent trop à un cuir déjà pris, ou auraient ajouté une couleur vive de trop.</li><li>Le noir, le blanc et le violet n&#x27;ont été likés que par Damien : on prend les siens. On ajoute un blanc pur que personne n&#x27;a liké, pour avoir deux blancs.</li><li>Seulement 3 couleurs vives (orange, carmin, bleu électrique), une par encoche. Tout le reste est terne.</li><li>Chaque encoche a un noir ou un blanc, une couleur vive et les 3 matières. Les trois cuirs presque noirs sont séparés : un par encoche.</li><li>Le 10 décembre, vous aviez retenu 5 couleurs : noir, bordeaux, vert, marine, lilas. Ici il manque le lilas et un vrai marine.</li><li>Attention au noir : l&#x27;usine appelle ZD6109 « chocolat », alors que son rendu est noir. À vérifier sur le vrai nuancier de l&#x27;usine. S&#x27;il est brun, le lisse que l&#x27;usine appelle « noir » est ZD6001 (à l&#x27;écran, lui sort gris-bleu : à regarder aussi).</li></ul></section>
+<section class="card"><p class="eyebrow">Les 3 versions d'un coup d'œil</p>
+<div class="v3"><div class="v3l ici"><span class="v3t"><b>A · L&#x27;accord</b><span>8 likés à deux · D 9 · E 7 · A 6 · 3 vifs</span></span><span class="v3c">Le plus de likes en commun. Sombre et profonde.</span><span class="pal"><i style="background:#242527"></i><i style="background:#E0DBC5"></i><i style="background:#ECEFE9"></i><i style="background:#3C353C"></i><i style="background:#3E4750"></i><i style="background:#70554C"></i><i style="background:#4B2A33"></i><i style="background:#3F223E"></i><i style="background:#124860"></i><i style="background:#28312C"></i><i style="background:#29493C"></i><i style="background:#647145"></i><i style="background:#762830"></i><i style="background:#C44C2A"></i><i style="background:#163576"></i></span></div><a class="v3l" href="../lest-15-gamme-6vpj/"><span class="v3t"><b>B · La gamme</b><span>5 likés à deux · D 6 · E 6 · A 6 · 3 vifs</span></span><span class="v3c">Les classiques du cuir : deux noirs et les bruns.</span><span class="pal"><i style="background:#1B242D"></i><i style="background:#242527"></i><i style="background:#E0E0E0"></i><i style="background:#453737"></i><i style="background:#3E4750"></i><i style="background:#584E44"></i><i style="background:#4B282E"></i><i style="background:#3F223E"></i><i style="background:#1C2E44"></i><i style="background:#28312C"></i><i style="background:#214F45"></i><i style="background:#647145"></i><i style="background:#6D3E20"></i><i style="background:#C44C2A"></i><i style="background:#163576"></i></span></a><a class="v3l" href="../lest-15-relief-utkj/"><span class="v3t"><b>C · Le relief</b><span>5 likés à deux · D 6 · E 6 · A 6 · 4 vifs</span></span><span class="v3c">La plus claire et la plus colorée.</span><span class="pal"><i style="background:#242527"></i><i style="background:#CFC1A6"></i><i style="background:#E0E0E0"></i><i style="background:#3E4750"></i><i style="background:#584E44"></i><i style="background:#4B2A33"></i><i style="background:#98869C"></i><i style="background:#203342"></i><i style="background:#3B4D65"></i><i style="background:#28312C"></i><i style="background:#696C52"></i><i style="background:#762830"></i><i style="background:#C44C2A"></i><i style="background:#163576"></i><i style="background:#769462"></i></span></a></div>
+<p class="note">D, E, A&nbsp;: combien de ses propres likes chacun retrouve dans les 15. En commun avec B : 7 cuirs. En commun avec C : 7 cuirs. Dans les 3 versions : 5 cuirs (TO.8005 orange couchant, SF.21 bleu électrique, TO.679 bleu nuit, SF.78 vert olive, ZD6109 chocolat). 4 sont des likes d'Alexi : il n'a liké que 10 cuirs, et chaque version en garde au moins 6. Le noir ZD6109 est aussi dans les trois.</p></section>
+<section class="tete"><p class="eyebrow">Résumé à partager</p><h2>La liste, prête à coller dans le groupe</h2></section>
+<section class="card">
+<pre id="res">LEST · 15 samples · version A « L&#x27;accord » (28/12/2026)
+5 lisses + 5 grainés + 5 saffiano · 12 ternes, 3 vifs · likes : Damien 9, Emilio 7, Alexi 6 · 8 cuirs likés à deux
+
+E · TECH PACK
+- ZD6109 chocolat · lisse · Damien (à vérifier)
+- TO.8005 orange couchant · grainé · Alexi
+- TO.679 bleu nuit · grainé · Emilio + Alexi
+- SF.84 bordeaux · saffiano · Damien + Alexi
+- SF.18 vert herbe · saffiano · Damien + Alexi
+
+E ARRONDIE
+- ZD6082 bleu canard · lisse · Emilio
+- ZD6047 violet · lisse · Damien
+- TO.667 blanc cassé · grainé · Damien
+- SF.78 vert olive · saffiano · Emilio + Alexi
+- SF.6 rouge carmin · saffiano · Damien + Emilio
+
+ENCOCHE 3
+- ZD6114 bourgogne foncé · lisse · Damien + Emilio
+- ZD6018 blanc pur · lisse · sans like
+- TO.800 chocolat · grainé · Emilio
+- TO.723 vert émeraude · grainé · Damien + Emilio
+- SF.21 bleu électrique · saffiano · Damien + Alexi
+
+À vérifier sur le nuancier (nom d&#x27;usine ≠ rendu) : ZD6109.
+Le vrai cuir fait foi.
+La page : https://damienrsl.github.io/selections/lest-15-accord-57q4/</pre>
+<div class="bloc2"><button class="btn primary" id="pt" type="button">Partager</button><button class="btn" id="c0" type="button">Copier la liste</button><button class="btn" id="c1" type="button">Copier pour l'usine</button></div>
+<p class="note">Rendus et likes&nbsp;: page d'Emilio, lue sans rien y changer. Rien n'est envoyé à l'usine depuis cette page.</p>
+</section>
+</main>
+<div id="toast" role="status"></div><div id="voir" role="dialog" aria-modal="true" aria-label="Cuir en grand"></div>
+<script>
+const DATA={"vues":{"zd6109":"E","to8005":"E","to679":"E","sf84":"E","sf18":"E","zd6082":"E2","zd6047":"E2","to667":"E2","sf78":"E2","sf6":"E2","zd6114":"E3","zd6018":"E3","to800":"E3","to723":"E3","sf21":"E3"},"resume":"LEST · 15 samples · version A « L'accord » (28/12/2026)\n5 lisses + 5 grainés + 5 saffiano · 12 ternes, 3 vifs · likes : Damien 9, Emilio 7, Alexi 6 · 8 cuirs likés à deux\n\nE · TECH PACK\n- ZD6109 chocolat · lisse · Damien (à vérifier)\n- TO.8005 orange couchant · grainé · Alexi\n- TO.679 bleu nuit · grainé · Emilio + Alexi\n- SF.84 bordeaux · saffiano · Damien + Alexi\n- SF.18 vert herbe · saffiano · Damien + Alexi\n\nE ARRONDIE\n- ZD6082 bleu canard · lisse · Emilio\n- ZD6047 violet · lisse · Damien\n- TO.667 blanc cassé · grainé · Damien\n- SF.78 vert olive · saffiano · Emilio + Alexi\n- SF.6 rouge carmin · saffiano · Damien + Emilio\n\nENCOCHE 3\n- ZD6114 bourgogne foncé · lisse · Damien + Emilio\n- ZD6018 blanc pur · lisse · sans like\n- TO.800 chocolat · grainé · Emilio\n- TO.723 vert émeraude · grainé · Damien + Emilio\n- SF.21 bleu électrique · saffiano · Damien + Alexi\n\nÀ vérifier sur le nuancier (nom d'usine ≠ rendu) : ZD6109.\nLe vrai cuir fait foi.\nLa page : https://damienrsl.github.io/selections/lest-15-accord-57q4/","usine":"LEST MagSafe wallet · 15 samples (1 leather + 1 notch shape each)\n\nNotch E (tech pack)\n1. ZD6109 巧克力色 · smooth napa\n2. TO.8005 落日橘 · pebble grain\n3. TO.679 午夜蓝 · pebble grain\n4. SF.84 酒红 · saffiano cross grain\n5. SF.18 草绿 · saffiano cross grain\n\nNotch E2 (rounded E)\n6. ZD6082 鸭子蓝 · smooth napa\n7. ZD6047 罗兰紫色 · smooth napa\n8. TO.667 米白色 · pebble grain\n9. SF.78 橄榄绿 · saffiano cross grain\n10. SF.6 红 · saffiano cross grain\n\nNotch 3\n11. ZD6114 深勃艮第红 · smooth napa\n12. ZD6018 纯白色 · smooth napa\n13. TO.800 巧克力色 · pebble grain\n14. TO.723 祖母绿 · pebble grain\n15. SF.21 电光蓝 · saffiano cross grain","src":"https://rendus-magsafe.2.28.200.94.sslip.io/nuanciers/jpg/"};
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+let G="enc",VUE="seul";
+try{const s=JSON.parse(localStorage.getItem("lest-15-v1")||"{}");if(["enc","coul"].includes(s.G))G=s.G;if(["seul","iphone"].includes(s.VUE))VUE=s.VUE}catch(e){}
+const sauve=()=>{try{localStorage.setItem("lest-15-v1",JSON.stringify({G,VUE}))}catch(e){}};
+const src=(k,m,grand)=>DATA.src+m+"_"+k+(VUE==="iphone"?"_iphone":"")+(grand?"_grand":"")+".jpg";
+function toast(t){const x=$("#toast");x.textContent=t;x.style.display="block";clearTimeout(window._t);window._t=setTimeout(()=>x.style.display="none",2600)}
+function rendu(){
+ $("#v-enc").hidden=G!=="enc";$("#v-coul").hidden=G!=="coul";
+ $$("[data-g]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.g===G));
+ $$("[data-v]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===VUE));
+ $$("figure.c").forEach(f=>{const k=f.dataset.k,m=f.dataset.m,i=f.querySelector("img"),a=f.querySelector("a"),u=src(k,m);
+  if(i.getAttribute("src")!==u){i.dataset.r=0;i.src=u}a.href=src(k,m,true)})}
+$$("[data-g]").forEach(b=>b.onclick=()=>{G=b.dataset.g;sauve();rendu()});
+$$("[data-v]").forEach(b=>b.onclick=()=>{VUE=b.dataset.v;sauve();rendu()});
+async function copie(t,msg){let ok=false;try{if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(t);ok=true}}catch(e){}
+ if(!ok){const ta=document.createElement("textarea");ta.value=t;ta.style.position="fixed";ta.style.opacity="0";document.body.appendChild(ta);ta.focus();ta.select();ta.setSelectionRange(0,1e6);try{ok=document.execCommand("copy")}catch(e){}ta.remove()}
+ toast(ok?msg:"Copie impossible ici : sélectionne le texte et copie à la main.")}
+$("#pt").onclick=()=>{if(navigator.share){navigator.share({text:DATA.resume}).catch(()=>{})}else copie(DATA.resume,"Copié : colle-le dans le groupe.")};
+$("#c0").onclick=()=>copie(DATA.resume,"Liste copiée.");
+$("#c1").onclick=()=>copie(DATA.usine,"Liste pour l'usine copiée (en anglais).");
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+document.addEventListener("click",ev=>{const a=ev.target.closest&&ev.target.closest("[data-big]");if(!a)return;ev.preventDefault();
+ const x=$("#voir");x.innerHTML=`<img src="${a.href}" alt=""><h3>${esc(a.dataset.leg||"")}</h3>`+(a.dataset.pq?`<p>${esc(a.dataset.pq)}</p>`:"")+(a.dataset.qui?`<p class="note">${esc(a.dataset.qui)}</p>`:"")+`<span class="eyebrow">Touche pour fermer</span>`;
+ x.style.display="flex";document.body.style.overflow="hidden";x.onclick=()=>{x.style.display="none";x.innerHTML="";document.body.style.overflow=""}});
+document.addEventListener("keydown",ev=>{if(ev.key==="Escape"){const x=$("#voir");if(x.style.display==="flex")x.click()}});
+document.addEventListener("error",e=>{const i=e.target;if(!i||i.tagName!=="IMG")return;const n=+i.dataset.r||0;
+ if(n<3){i.dataset.r=n+1;setTimeout(()=>{i.src=i.src.split("?")[0]+"?r="+(n+1)},700*(n+1));return}
+ const f=i.closest("figure.c"),a=i.closest("a");if(!f||!a||a.querySelector(".attente"))return;
+ const s=document.createElement("span");s.className="attente";s.innerHTML=`<i style="background:${esc(f.dataset.h||"#ccc")}"></i>Image non chargée`;a.appendChild(s)},true);
+document.addEventListener("load",e=>{const i=e.target;if(!i||i.tagName!=="IMG")return;const s=i.parentNode&&i.parentNode.querySelector&&i.parentNode.querySelector(".attente");if(s)s.remove()},true);
+rendu();
+</script></body></html>
