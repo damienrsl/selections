@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-28T03:40:33",
- "n_actifs": 1993,
- "n_total": 3265,
+ "maj": "2026-12-28T06:40:37",
+ "n_actifs": 1957,
+ "n_total": 3227,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,8 +10,8 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 119,
-  "nike_total_site": 1147,
+  "nike": 115,
+  "nike_total_site": 1150,
   "footshop": 0,
   "4elementos.com": 162,
   "4elementos.com_total": 162,
@@ -25,10 +25,10 @@
   "smi_shopify_stadiumgoods.com": 14,
   "smi_shopify_thedoublef.com": 7,
   "smi_shopify_thejacketmaker.com": 6,
-  "nuit_carhartt.com": 104,
+  "nuit_carhartt.com": 102,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 141,
+  "nuit_footlocker.fr": 97,
   "nuit_footpatrol.fr": 198,
   "nuit_sizeofficial.fr": 394,
   "snipes.com": 400,
@@ -42,8 +42,8 @@
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
   "Footshop/Diggeur : HTTP Error 406: Not Acceptable",
-  "Filtre marques du cœur + homme/unisexe : 5776 → 3265 (1510 hors marques, 1001 femme/enfant)",
-  "Liens SMI créés en fin de passage : 0/95",
+  "Filtre marques du cœur + homme/unisexe : 5726 → 3227 (1500 hors marques, 999 femme/enfant)",
+  "Liens SMI créés en fin de passage : 0/87",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -262,21 +262,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5776,
-  "hors_marques": 1510,
-  "femme_enfant": 1001,
-  "apres": 3265,
+  "avant": 5726,
+  "hors_marques": 1500,
+  "femme_enfant": 999,
+  "apres": 3227,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "hors marques · Street · Street Cartel Russo - Homme Pantalons",
-   "femme/enfant · Nike · Sportswear Woven Shorts",
-   "hors marques · Sunnei · Compact Jersey Buco Hoodie Apparel",
-   "hors marques · Guess USA · Two Tone Hooded Sweatshirt Red",
-   "hors marques · Coming Of Age · Coming Of Age Short Sleeve Hoodie - White",
+   "femme/enfant · Crocs · Crocs Unfurgettable Vegan Suede Clog - Femme Tongues et Sandales",
+   "femme/enfant · Nike · Sportswear Loose Mid-Rise 3\" Fleece Shorts",
+   "hors marques · Phipps · Star Cactus T Apparel",
+   "hors marques · Brain Dead · Brooks Brothers California Pleated Corduroy Trousers Midnight Blue",
+   "hors marques · DALA · DALA Alley Jean - Salt",
    "femme/enfant · Adidas · Campus 00s W Crystal White / Core Black / Off White",
-   "femme/enfant · KUNDO · K- 39 Alzir Diamond Band Ring",
-   "hors marques · 2100 GAZEX · Merci x Caramel - Drap-Housse En Gaze De Coton - Vert 77 Rue De Varenne",
-   "femme/enfant · KEEN · Women's Koven Waterproof Shoe  |  Magnet/Violet Quartz"
+   "femme/enfant · Brixton · Porto Straw Fedora - Natural",
+   "hors marques · 2100 GAZEX · Merci x Caramel - Housse De Couette En Gaze De Coton - Blanc De Meudon",
+   "hors marques · KEEN · Men's PNW Hoodie  |  Black"
   ]
  }
 }
