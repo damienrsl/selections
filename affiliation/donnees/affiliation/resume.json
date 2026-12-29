@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-29T03:40:34",
- "n_actifs": 1949,
- "n_total": 3219,
+ "maj": "2026-12-29T06:40:34",
+ "n_actifs": 1954,
+ "n_total": 3224,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,7 +11,7 @@
  "sources": {
   "uniqlo": 172,
   "nike": 115,
-  "nike_total_site": 1153,
+  "nike_total_site": 1157,
   "footshop": 0,
   "4elementos.com": 160,
   "4elementos.com_total": 160,
@@ -28,7 +28,7 @@
   "nuit_carhartt.com": 102,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 97,
+  "nuit_footlocker.fr": 101,
   "nuit_footpatrol.fr": 198,
   "nuit_sizeofficial.fr": 394,
   "snipes.com": 400,
@@ -42,8 +42,8 @@
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
   "Footshop/Diggeur : HTTP Error 406: Not Acceptable",
-  "Filtre marques du cœur + homme/unisexe : 5724 → 3219 (1500 hors marques, 1005 femme/enfant)",
-  "Liens SMI créés en fin de passage : 0/87",
+  "Filtre marques du cœur + homme/unisexe : 5728 → 3224 (1500 hors marques, 1004 femme/enfant)",
+  "Liens SMI créés en fin de passage : 0/86",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -262,21 +262,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5724,
+  "avant": 5728,
   "hors_marques": 1500,
-  "femme_enfant": 1005,
-  "apres": 3219,
+  "femme_enfant": 1004,
+  "apres": 3224,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Crocs · Crocs Unfurgettable Vegan Suede Clog - Femme Tongues et Sandales",
-   "hors marques · Karl Kani · Signature Camo Mesh Layered Longsleeve",
-   "hors marques · Phipps · Star Cactus T Apparel",
-   "hors marques · OAMC Peacemaker · Men's Long Liner Forest Night",
-   "hors marques · Brain Dead · Brain Dead Skull Climber Short - Natural",
-   "femme/enfant · Adidas · Campus 00s W Crystal White / Core Black / Off White",
-   "hors marques · YEHUAFAN · Brushed Wool Coat",
-   "hors marques · 2100 GAZEX · Merci x Caramel - Housse De Couette En Gaze De Coton - Gris Fusain",
-   "hors marques · KEEN · Men's Koven Waterproof Hiking Boot  |  Bison/Mars Red"
+   "femme/enfant · Nike · Nike P-6000 - Femme Chaussures",
+   "hors marques · Pegador · Jovren Structured Shorts",
+   "hors marques · Ambush · Hand Drawn Emblem T-Shirt Apparel",
+   "hors marques · OAMC Peacemaker · Men's Bird Loose Fit Crewneck Sweatshirt Snow White",
+   "hors marques · DALA · DALA Alley Jean - Salt",
+   "hors marques · Awake NY · Canvas Logo Messenger Bag Camo",
+   "femme/enfant · KUNDO · K- 39 Alzir Diamond Band Ring",
+   "hors marques · 2100 GAZEX · Merci - Drap-Housse En Gaze De Coton - Brun Haussmann",
+   "hors marques · KEEN · Men's Koven Waterproof Hiking Shoe  |  Dark Olive/Symphonic Sunset"
   ]
  }
 }
