@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-30T03:40:33",
- "n_actifs": 1964,
- "n_total": 3234,
+ "maj": "2026-12-30T06:40:38",
+ "n_actifs": 1827,
+ "n_total": 3097,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,10 +11,9 @@
  "sources": {
   "uniqlo": 172,
   "nike": 113,
-  "nike_total_site": 1149,
+  "nike_total_site": 1155,
   "footshop": 0,
-  "4elementos.com": 160,
-  "4elementos.com_total": 160,
+  "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
   "smi_shopify_grifo210.com": 9,
   "smi_shopify_kappa.fr": 99,
@@ -28,7 +27,7 @@
   "nuit_carhartt.com": 102,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
-  "nuit_footlocker.fr": 101,
+  "nuit_footlocker.fr": 96,
   "nuit_footpatrol.fr": 198,
   "nuit_sizeofficial.fr": 394,
   "snipes.com": 400,
@@ -42,8 +41,9 @@
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
   "Footshop/Diggeur : HTTP Error 406: Not Acceptable",
-  "Filtre marques du cœur + homme/unisexe : 5726 → 3234 (1495 hors marques, 997 femme/enfant)",
-  "Liens SMI créés en fin de passage : 0/86",
+  "4 Elementos : Expecting value: line 1 column 1 (char 0)",
+  "Filtre marques du cœur + homme/unisexe : 5561 → 3097 (1472 hors marques, 992 femme/enfant)",
+  "Liens SMI créés en fin de passage : 0/115",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -237,7 +237,6 @@
   }
  ],
  "revendeurs_actifs": [
-  "4 Elementos",
   "Billionaire Boys Club",
   "Citadium",
   "Dockers",
@@ -262,21 +261,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5726,
-  "hors_marques": 1495,
-  "femme_enfant": 997,
-  "apres": 3234,
+  "avant": 5561,
+  "hors_marques": 1472,
+  "femme_enfant": 992,
+  "apres": 3097,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · Nike · Nike P-6000 - Femme Chaussures",
-   "hors marques · Karl Kani · Heritage Emblem Shadow Pinstripe Soccer Jersey",
-   "hors marques · GR10K · Waffle T-Shirt Apparel Male Red",
-   "hors marques · PUMA · PUMA Mostro Fey PRM Warm White / Vapor Grey",
-   "hors marques · 247 · 247 Pant - Taupe",
-   "hors marques · CDG Play · CT70 Hi Big Heart Grey",
-   "hors marques · Wax London · Naples - Ecru Retro Diamond Knitted Polo",
-   "hors marques · Trunk · Trunk Wigmore Wool Flannel Suit Jacket: Charcoal",
-   "femme/enfant · KEEN · Women's UNEEK 360 Sneaker  |  Vapor/Star White"
+   "femme/enfant · ASICS · ASICS Hypersync Femme",
+   "hors marques · Another Cotton Lab · Another Signature Knit Sweater",
+   "hors marques · Opening Ceremony · TD 4 Boxes Print Reg. T-Shirt black multicolor Apparel",
+   "hors marques · ALIS ApS · Okie Icon",
+   "femme/enfant · Girls Of Dust · Girls Of Dust Sultan Pants - Wheat",
+   "hors marques · Yume Yume · Yume Yume Tyre Slide Shiny - Black / Lilac",
+   "hors marques · Wax London · Kyle - Light Khaki Organic Cotton Twill Shorts",
+   "hors marques · Merz b. Schwanen · Merz b. Schwanen Relaxed Fit Cotton Pyjama Top: Striped Chambray",
+   "hors marques · KEEN · All Gender UNEEK Leather Sneaker  |  Oak Buff/Plaza Taupe"
   ]
  }
 }
