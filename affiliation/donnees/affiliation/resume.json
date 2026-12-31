@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-30T09:40:32",
- "n_actifs": 1826,
- "n_total": 3096,
+ "maj": "2026-12-30T22:07:27",
+ "n_actifs": 1634,
+ "n_total": 2904,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,8 +10,8 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 114,
-  "nike_total_site": 1152,
+  "nike": 116,
+  "nike_total_site": 1112,
   "footshop": 0,
   "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
@@ -30,19 +30,19 @@
   "nuit_footlocker.fr": 96,
   "nuit_footpatrol.fr": 198,
   "nuit_sizeofficial.fr": 394,
-  "snipes.com": 400,
-  "snipes.com_total": 1269,
+  "snipes.com": 0,
   "solebox.com": 400,
-  "solebox.com_total": 2741,
+  "solebox.com_total": 2709,
   "scrap_revendeurs": 10,
   "tout_scrap": 2500,
   "tout_boutiques": 76
  },
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
-  "Footshop/Diggeur : HTTP Error 406: Not Acceptable",
-  "4 Elementos : Expecting value: line 1 column 1 (char 0)",
-  "Filtre marques du cœur + homme/unisexe : 5562 → 3096 (1473 hors marques, 993 femme/enfant)",
+  "Footshop/Diggeur : The read operation timed out",
+  "4 Elementos : Read from remote host 5.223.39.238: Connection reset by peer\nclient_loop: send disconnect: Broken pipe\nConnection closed",
+  "Snipes (flux Awin) : [Errno 54] Connection reset by peer",
+  "Filtre marques du cœur + homme/unisexe : 5164 → 2904 (1384 hors marques, 876 femme/enfant)",
   "Liens SMI créés en fin de passage : 0/115",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
@@ -253,7 +253,6 @@
   "Reebok FR",
   "Size Official",
   "Sneakersnstuff",
-  "Snipes",
   "Stadium Goods FR",
   "The DoubleF",
   "The Jacket Maker",
@@ -261,21 +260,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5562,
-  "hors_marques": 1473,
-  "femme_enfant": 993,
-  "apres": 3096,
+  "avant": 5164,
+  "hors_marques": 1384,
+  "femme_enfant": 876,
+  "apres": 2904,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · adidas · adidas x Wales Bonner Gazelle Women's",
-   "hors marques · Karl Kani · 89 Tailor",
-   "femme/enfant · adidas Originals · x Bad Bunny Mercedes Wmns Adiracer GT Sneaker",
-   "hors marques · Soulland · Marion Shorts",
-   "femme/enfant · CLOT · Kids Chinese Shirt (Blue)",
-   "hors marques · The Attico · The Attico Cheope Mule - Degrade Blue",
-   "hors marques · Wax London · Aldred - Natural Linen-Cotton Revere Overshirt",
-   "hors marques · Doppiaa · Doppiaa Aalghero Moleskin Pleated Trousers: Navy",
-   "femme/enfant · KEEN · Women's Koven Waterproof Shoe  |  Magnet/Violet Quartz"
+   "femme/enfant · On · On Cloudtilt - Femme Chaussures",
+   "hors marques · Ambush · Striped Armhole Open Shirt Apparel",
+   "femme/enfant · Reebok · Women's High-Rise Leggings",
+   "femme/enfant · Prototypes · Women's Dirndl Cut Up Tee Black",
+   "femme/enfant · BoTT · BoTT Paneled Training Shirt W - Light Blue",
+   "hors marques · Deus Ex Machina · Washed Away Shirt - Caviar",
+   "femme/enfant · Nude Project · Kairo Long-Sleeve Tee Grey",
+   "femme/enfant · Carhartt WIP · Carhartt WIP Women's Cargo Skirt Long - Duck Green",
+   "hors marques · KEEN · Men's KNX T-Toe Sneaker  |  Birch/Plaza Taupe"
   ]
  }
 }
