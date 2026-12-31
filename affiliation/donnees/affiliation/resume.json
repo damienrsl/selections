@@ -1,7 +1,7 @@
 {
- "maj": "2026-12-30T22:07:27",
- "n_actifs": 1634,
- "n_total": 2904,
+ "maj": "2026-12-31T06:58:08",
+ "n_actifs": 1405,
+ "n_total": 2675,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -9,9 +9,8 @@
  },
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
-  "uniqlo": 172,
-  "nike": 116,
-  "nike_total_site": 1112,
+  "uniqlo": 0,
+  "nike": 0,
   "footshop": 0,
   "4elementos.com": 0,
   "smi_shopify_bbcicecream.eu": 56,
@@ -32,17 +31,18 @@
   "nuit_sizeofficial.fr": 394,
   "snipes.com": 0,
   "solebox.com": 400,
-  "solebox.com_total": 2709,
+  "solebox.com_total": 2715,
   "scrap_revendeurs": 10,
   "tout_scrap": 2500,
   "tout_boutiques": 76
  },
  "notes": [
-  "Nike : HTTP Error 400: Bad Request",
-  "Footshop/Diggeur : The read operation timed out",
+  "Uniqlo : kex_exchange_identification: read: Connection reset by peer\nConnection reset by 5.223.39.238 port 22\nConnection closed by UNKNOWN port 65535",
+  "Nike : Read from remote host 5.223.39.238: Connection reset by peer\nclient_loop: send disconnect: Broken pipe\nConnection to 100.125.157.100 closed by remote host.\nclient_loop: send disconnect: Broken pipe",
+  "Footshop/Diggeur : HTTP Error 406: Not Acceptable",
   "4 Elementos : Read from remote host 5.223.39.238: Connection reset by peer\nclient_loop: send disconnect: Broken pipe\nConnection closed",
   "Snipes (flux Awin) : [Errno 54] Connection reset by peer",
-  "Filtre marques du cœur + homme/unisexe : 5164 → 2904 (1384 hors marques, 876 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 4876 → 2675 (1384 hors marques, 817 femme/enfant)",
   "Liens SMI créés en fin de passage : 0/115",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
@@ -247,7 +247,6 @@
   "Michele Franzese Moda",
   "Mous",
   "New Era Cap FR",
-  "Nike",
   "Padel Market",
   "Reebok",
   "Reebok FR",
@@ -256,25 +255,24 @@
   "Stadium Goods FR",
   "The DoubleF",
   "The Jacket Maker",
-  "Uniqlo",
   "solebox"
  ],
  "filtres": {
-  "avant": 5164,
+  "avant": 4876,
   "hors_marques": 1384,
-  "femme_enfant": 876,
-  "apres": 2904,
+  "femme_enfant": 817,
+  "apres": 2675,
   "exemples_retires": [
-   "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · On · On Cloudtilt - Femme Chaussures",
-   "hors marques · Ambush · Striped Armhole Open Shirt Apparel",
-   "femme/enfant · Reebok · Women's High-Rise Leggings",
-   "femme/enfant · Prototypes · Women's Dirndl Cut Up Tee Black",
-   "femme/enfant · BoTT · BoTT Paneled Training Shirt W - Light Blue",
-   "hors marques · Deus Ex Machina · Washed Away Shirt - Caviar",
-   "femme/enfant · Nude Project · Kairo Long-Sleeve Tee Grey",
-   "femme/enfant · Carhartt WIP · Carhartt WIP Women's Cargo Skirt Long - Duck Green",
-   "hors marques · KEEN · Men's KNX T-Toe Sneaker  |  Birch/Plaza Taupe"
+   "femme/enfant · Carhartt · Veste isolée décontractée Carhartt Montana",
+   "femme/enfant · New Balance · New Balance 204L Femme",
+   "hors marques · GR10K · Replicated Pants Apparel",
+   "femme/enfant · Nike · Nike WMNS Air Footscape Woven",
+   "hors marques · Adsum · Adsum Men's Yogi Jacket - Met Orange",
+   "femme/enfant · adidas · Ghost Sprint W",
+   "hors marques · PALLADIUM-US · 74447-384-M | PALLA ACE CVS ORG | SEA GREEN",
+   "femme/enfant · lemontsaintmichel.fr · JOHA – JUPE WORKWEAR",
+   "hors marques · Womens Shorts · Grid Swim Short",
+   "hors marques · PALLADIUM-US · 94664-217-M | ACE CHUKKA FLOWER | TROPISAND"
   ]
  }
 }
