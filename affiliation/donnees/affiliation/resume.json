@@ -1,7 +1,7 @@
 {
- "maj": "2027-01-01T21:40:27",
- "n_actifs": 1971,
- "n_total": 3241,
+ "maj": "2027-01-02T00:40:32",
+ "n_actifs": 1966,
+ "n_total": 3236,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,7 +11,7 @@
  "sources": {
   "uniqlo": 172,
   "nike": 117,
-  "nike_total_site": 1098,
+  "nike_total_site": 1099,
   "footshop": 0,
   "4elementos.com": 160,
   "4elementos.com_total": 160,
@@ -32,9 +32,9 @@
   "nuit_footpatrol.fr": 198,
   "nuit_sizeofficial.fr": 394,
   "snipes.com": 400,
-  "snipes.com_total": 1321,
+  "snipes.com_total": 1284,
   "solebox.com": 400,
-  "solebox.com_total": 2684,
+  "solebox.com_total": 2669,
   "scrap_revendeurs": 10,
   "tout_scrap": 2500,
   "tout_boutiques": 76
@@ -42,7 +42,7 @@
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
   "Footshop/Diggeur : HTTP Error 406: Not Acceptable",
-  "Filtre marques du cœur + homme/unisexe : 5725 → 3241 (1489 hors marques, 995 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5725 → 3236 (1493 hors marques, 996 femme/enfant)",
   "Liens SMI créés en fin de passage : 0/115",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
@@ -263,20 +263,20 @@
  ],
  "filtres": {
   "avant": 5725,
-  "hors_marques": 1489,
-  "femme_enfant": 995,
-  "apres": 3241,
+  "hors_marques": 1493,
+  "femme_enfant": 996,
+  "apres": 3236,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
    "femme/enfant · New Balance · New Balance 740 - Femme Chaussures",
-   "femme/enfant · True Religion · Contrast Raglan Baby Tee",
-   "femme/enfant · Autry · Wmns Windspin Low Sneaker Female Pink",
-   "hors marques · PUMA · PUMA King Indoor Puma Black / Warm White",
-   "hors marques · Aries · Aries Who Knows SS Ringer Tee  - Pink",
-   "femme/enfant · Jordan · Jordan WMNS Air Jordan 2 Retro - Off Noir / Sky J Mauve / Guava",
-   "hors marques · Wax London · Kurt - Black Washed Linen Shorts",
-   "hors marques · Trunk · Trunk Wigmore Wool Flannel Suit Jacket: Charcoal",
-   "femme/enfant · KEEN · Women's Koven Waterproof Shoe  |  Magnet/Violet Quartz"
+   "femme/enfant · Decibel · Sherpa Jacket",
+   "hors marques · Ambush · Graphic T-Shirt Apparel",
+   "hors marques · PUMA · PUMA Mostro Fey Launch Cool Weather / Puma Black",
+   "hors marques · MSFTSrep · Gilet Uomo/workwear Vest 85",
+   "hors marques · Magic Castles · Crochet Knit Shirt Cacao Gradien",
+   "femme/enfant · KUNDO · K- 56 Eta Raw Uncut Diamond Ring",
+   "hors marques · 2100 GAZEX · Merci x Caramel - Housse De Couette En Gaze De Coton - Gris Fusain",
+   "hors marques · KEEN · Men's Hike More Hoodie  |  Blue Spruce"
   ]
  }
 }
