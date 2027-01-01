@@ -1,7 +1,7 @@
 {
- "maj": "2027-01-01T18:40:25",
- "n_actifs": 1973,
- "n_total": 3243,
+ "maj": "2027-01-01T21:40:27",
+ "n_actifs": 1971,
+ "n_total": 3241,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -10,8 +10,8 @@
  "seuils_tout": "−30 % et plus, 20 € min, 40 par boutique, 2 500 max",
  "sources": {
   "uniqlo": 172,
-  "nike": 120,
-  "nike_total_site": 1099,
+  "nike": 117,
+  "nike_total_site": 1098,
   "footshop": 0,
   "4elementos.com": 160,
   "4elementos.com_total": 160,
@@ -42,7 +42,7 @@
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
   "Footshop/Diggeur : HTTP Error 406: Not Acceptable",
-  "Filtre marques du cœur + homme/unisexe : 5728 → 3243 (1489 hors marques, 996 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5725 → 3241 (1489 hors marques, 995 femme/enfant)",
   "Liens SMI créés en fin de passage : 0/115",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
@@ -262,21 +262,21 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5728,
+  "avant": 5725,
   "hors_marques": 1489,
-  "femme_enfant": 996,
-  "apres": 3243,
+  "femme_enfant": 995,
+  "apres": 3241,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
    "femme/enfant · New Balance · New Balance 740 - Femme Chaussures",
-   "femme/enfant · True Religion · Crystal Short Sleeve Baby Tee",
-   "hors marques · Daily Paper · Football Knit Sweater Apparel",
-   "hors marques · PUMA · PUMA Mostro Fey Gorp Clyde Royal",
-   "hors marques · Rhodolirion · RhodolirioN Strings Pants - Olive",
-   "femme/enfant · Nike · Nike WMNS Dunk Low - Sail / Cacao Wow / Coconut Milk",
-   "hors marques · Wax London · Naples - Ecru Retro Diamond Knitted Polo",
-   "hors marques · Trunk · Trunk Duke Cotton 5 Pocket Trousers: Navy",
-   "femme/enfant · KEEN · Women's Koven Waterproof Boot  |  Chipmunk/Violet Quartz"
+   "femme/enfant · True Religion · Contrast Raglan Baby Tee",
+   "femme/enfant · Autry · Wmns Windspin Low Sneaker Female Pink",
+   "hors marques · PUMA · PUMA King Indoor Puma Black / Warm White",
+   "hors marques · Aries · Aries Who Knows SS Ringer Tee  - Pink",
+   "femme/enfant · Jordan · Jordan WMNS Air Jordan 2 Retro - Off Noir / Sky J Mauve / Guava",
+   "hors marques · Wax London · Kurt - Black Washed Linen Shorts",
+   "hors marques · Trunk · Trunk Wigmore Wool Flannel Suit Jacket: Charcoal",
+   "femme/enfant · KEEN · Women's Koven Waterproof Shoe  |  Magnet/Violet Quartz"
   ]
  }
 }
