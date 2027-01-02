@@ -1,7 +1,7 @@
 {
- "maj": "2027-01-02T03:40:43",
- "n_actifs": 1966,
- "n_total": 3236,
+ "maj": "2027-01-02T06:40:41",
+ "n_actifs": 1976,
+ "n_total": 3245,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -11,7 +11,7 @@
  "sources": {
   "uniqlo": 172,
   "nike": 117,
-  "nike_total_site": 1098,
+  "nike_total_site": 1096,
   "footshop": 0,
   "4elementos.com": 160,
   "4elementos.com_total": 160,
@@ -25,11 +25,11 @@
   "smi_shopify_stadiumgoods.com": 14,
   "smi_shopify_thedoublef.com": 7,
   "smi_shopify_thejacketmaker.com": 6,
-  "nuit_carhartt.com": 102,
+  "nuit_carhartt.com": 101,
   "nuit_citadium.com": 251,
   "nuit_courir.com": 200,
   "nuit_footlocker.fr": 96,
-  "nuit_footpatrol.fr": 198,
+  "nuit_footpatrol.fr": 208,
   "nuit_sizeofficial.fr": 394,
   "snipes.com": 400,
   "snipes.com_total": 1284,
@@ -42,8 +42,8 @@
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
   "Footshop/Diggeur : HTTP Error 406: Not Acceptable",
-  "Filtre marques du cœur + homme/unisexe : 5725 → 3236 (1493 hors marques, 996 femme/enfant)",
-  "Liens SMI créés en fin de passage : 0/115",
+  "Filtre marques du cœur + homme/unisexe : 5734 → 3245 (1494 hors marques, 995 femme/enfant)",
+  "Liens SMI créés en fin de passage : 0/86",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
  "a_activer": [
@@ -262,13 +262,13 @@
   "solebox"
  ],
  "filtres": {
-  "avant": 5725,
-  "hors_marques": 1493,
-  "femme_enfant": 996,
-  "apres": 3236,
+  "avant": 5734,
+  "hors_marques": 1494,
+  "femme_enfant": 995,
+  "apres": 3245,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · New Balance · New Balance 740 - Femme Chaussures",
+   "femme/enfant · On · On Cloudtilt - Femme Chaussures",
    "femme/enfant · Decibel · Sherpa Jacket",
    "hors marques · Ambush · Graphic T-Shirt Apparel",
    "hors marques · PUMA · PUMA Mostro Fey Launch Cool Weather / Puma Black",
