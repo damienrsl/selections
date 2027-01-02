@@ -1,7 +1,7 @@
 {
- "maj": "2027-01-02T06:40:41",
- "n_actifs": 1976,
- "n_total": 3245,
+ "maj": "2027-01-02T09:40:38",
+ "n_actifs": 1973,
+ "n_total": 3242,
  "n_tout": 2500,
  "smi": {
   "marques": 1231,
@@ -32,9 +32,9 @@
   "nuit_footpatrol.fr": 208,
   "nuit_sizeofficial.fr": 394,
   "snipes.com": 400,
-  "snipes.com_total": 1284,
+  "snipes.com_total": 1270,
   "solebox.com": 400,
-  "solebox.com_total": 2669,
+  "solebox.com_total": 2662,
   "scrap_revendeurs": 10,
   "tout_scrap": 2500,
   "tout_boutiques": 76
@@ -42,7 +42,7 @@
  "notes": [
   "Nike : HTTP Error 400: Bad Request",
   "Footshop/Diggeur : HTTP Error 406: Not Acceptable",
-  "Filtre marques du cœur + homme/unisexe : 5734 → 3245 (1494 hors marques, 995 femme/enfant)",
+  "Filtre marques du cœur + homme/unisexe : 5734 → 3242 (1497 hors marques, 995 femme/enfant)",
   "Liens SMI créés en fin de passage : 0/86",
   "Photos locales Citadium/Courir : 194 (manquantes 172)"
  ],
@@ -263,20 +263,20 @@
  ],
  "filtres": {
   "avant": 5734,
-  "hors_marques": 1494,
+  "hors_marques": 1497,
   "femme_enfant": 995,
-  "apres": 3245,
+  "apres": 3242,
   "exemples_retires": [
    "femme/enfant · Uniqlo · Legging en polaire",
-   "femme/enfant · On · On Cloudtilt - Femme Chaussures",
-   "femme/enfant · Decibel · Sherpa Jacket",
+   "femme/enfant · adidas · adidas Samba OG - Femme Chaussures",
+   "hors marques · Karl Kani · Signature Camo Mesh Layered Longsleeve",
    "hors marques · Ambush · Graphic T-Shirt Apparel",
-   "hors marques · PUMA · PUMA Mostro Fey Launch Cool Weather / Puma Black",
-   "hors marques · MSFTSrep · Gilet Uomo/workwear Vest 85",
-   "hors marques · Magic Castles · Crochet Knit Shirt Cacao Gradien",
-   "femme/enfant · KUNDO · K- 56 Eta Raw Uncut Diamond Ring",
-   "hors marques · 2100 GAZEX · Merci x Caramel - Housse De Couette En Gaze De Coton - Gris Fusain",
-   "hors marques · KEEN · Men's Hike More Hoodie  |  Blue Spruce"
+   "hors marques · PUMA · PUMA Mostro Fey PRM Warm White / Vapor Grey",
+   "hors marques · 247 · 247 Pant - Taupe",
+   "hors marques · CDG Play · CT70 Hi Big Heart Grey",
+   "hors marques · Wax London · Naples - Ecru Retro Diamond Knitted Polo",
+   "hors marques · Trunk · Trunk Wigmore Wool Flannel Suit Jacket: Charcoal",
+   "femme/enfant · KEEN · Women's UNEEK 360 Sneaker  |  Vapor/Star White"
   ]
  }
 }
